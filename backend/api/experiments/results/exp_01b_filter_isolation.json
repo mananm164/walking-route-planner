@@ -1,0 +1,1531 @@
+{
+  "experiment": "exp_01b_filter_isolation",
+  "description": "Each filter applied independently to the same raw unfiltered route pool. Tested across Greater Manchester, Merseyside, and Cheshire at three graph-density levels (city-centre / suburban / sparse) per region.",
+  "parameters": {
+    "raw_pool_size": 20,
+    "k": 5,
+    "jaccard_threshold": 0.5,
+    "frechet_threshold_m": 150.0,
+    "min_angular_separation": 30.0
+  },
+  "filters": {
+    "NO_FILTER": "Baseline \u2014 first K routes in score order, no filtering",
+    "JACCARD_ONLY": "Accept if Jaccard similarity to all accepted < threshold",
+    "FRECHET_ONLY": "Accept if Fr\u00e9chet distance to all accepted > threshold",
+    "ANGULAR_ONLY": "Select by sector/bearing spread, no path-level filter"
+  },
+  "trials": [
+    {
+      "trial": "manchester_piccadilly_2400m",
+      "origin": "manchester_piccadilly",
+      "region": "greater_manchester",
+      "lat": 53.4808,
+      "lon": -2.2426,
+      "target_distance_m": 2400,
+      "pool_size": 12,
+      "pool_bearing_spread_deg": 91.1,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 7,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 2420.0,
+          "min_frechet_m": 55.2,
+          "max_frechet_m": 4000.1,
+          "mean_jaccard": 0.2984,
+          "bearing_std_deg": 64.1,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 3,
+          "n_rejected": 9,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 4056.0,
+          "min_frechet_m": 3967.4,
+          "max_frechet_m": 4173.4,
+          "mean_jaccard": 0.0,
+          "bearing_std_deg": 120.5,
+          "n_routes": 3
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 4,
+          "n_rejected": 8,
+          "rejection_rate": 0.667,
+          "mean_frechet_m": 3388.8,
+          "min_frechet_m": 164.1,
+          "max_frechet_m": 4173.4,
+          "mean_jaccard": 0.1098,
+          "bearing_std_deg": 116.4,
+          "n_routes": 4
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 7,
+          "rejection_rate": 0.583,
+          "mean_frechet_m": 3226.8,
+          "min_frechet_m": 55.2,
+          "max_frechet_m": 4173.4,
+          "mean_jaccard": 0.1819,
+          "bearing_std_deg": 100.5,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "manchester_piccadilly_4800m",
+      "origin": "manchester_piccadilly",
+      "region": "greater_manchester",
+      "lat": 53.4808,
+      "lon": -2.2426,
+      "target_distance_m": 4800,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 92.6,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 5786.4,
+          "min_frechet_m": 228.7,
+          "max_frechet_m": 9253.5,
+          "mean_jaccard": 0.1534,
+          "bearing_std_deg": 96.1,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 1,
+          "rejection_rate": 0.05,
+          "mean_frechet_m": 6694.1,
+          "min_frechet_m": 855.6,
+          "max_frechet_m": 9328.6,
+          "mean_jaccard": 0.0514,
+          "bearing_std_deg": 114.5,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 5786.4,
+          "min_frechet_m": 228.7,
+          "max_frechet_m": 9253.5,
+          "mean_jaccard": 0.1534,
+          "bearing_std_deg": 96.1,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 6694.1,
+          "min_frechet_m": 855.6,
+          "max_frechet_m": 9328.6,
+          "mean_jaccard": 0.0514,
+          "bearing_std_deg": 114.5,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "manchester_piccadilly_8000m",
+      "origin": "manchester_piccadilly",
+      "region": "greater_manchester",
+      "lat": 53.4808,
+      "lon": -2.2426,
+      "target_distance_m": 8000,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 112.6,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 9710.0,
+          "min_frechet_m": 238.0,
+          "max_frechet_m": 15389.2,
+          "mean_jaccard": 0.0965,
+          "bearing_std_deg": 127.7,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 1,
+          "rejection_rate": 0.05,
+          "mean_frechet_m": 9769.9,
+          "min_frechet_m": 879.9,
+          "max_frechet_m": 15553.1,
+          "mean_jaccard": 0.0776,
+          "bearing_std_deg": 122.5,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 9710.0,
+          "min_frechet_m": 238.0,
+          "max_frechet_m": 15389.2,
+          "mean_jaccard": 0.0965,
+          "bearing_std_deg": 127.7,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 11732.0,
+          "min_frechet_m": 4568.2,
+          "max_frechet_m": 15725.6,
+          "mean_jaccard": 0.0019,
+          "bearing_std_deg": 100.7,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "didsbury_suburban_2400m",
+      "origin": "didsbury_suburban",
+      "region": "greater_manchester",
+      "lat": 53.4115,
+      "lon": -2.2184,
+      "target_distance_m": 2400,
+      "pool_size": 9,
+      "pool_bearing_spread_deg": 3.9,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 4,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 302.0,
+          "min_frechet_m": 127.3,
+          "max_frechet_m": 516.7,
+          "mean_jaccard": 0.5843,
+          "bearing_std_deg": 4.2,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 2,
+          "n_rejected": 7,
+          "rejection_rate": 0.778,
+          "mean_frechet_m": 504.4,
+          "min_frechet_m": 504.4,
+          "max_frechet_m": 504.4,
+          "mean_jaccard": 0.1765,
+          "bearing_std_deg": 5.9,
+          "n_routes": 2
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 3,
+          "n_rejected": 6,
+          "rejection_rate": 0.667,
+          "mean_frechet_m": 389.8,
+          "min_frechet_m": 148.4,
+          "max_frechet_m": 516.7,
+          "mean_jaccard": 0.3718,
+          "bearing_std_deg": 4.5,
+          "n_routes": 3
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 4,
+          "rejection_rate": 0.444,
+          "mean_frechet_m": 302.0,
+          "min_frechet_m": 127.3,
+          "max_frechet_m": 516.7,
+          "mean_jaccard": 0.5843,
+          "bearing_std_deg": 4.2,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "didsbury_suburban_4800m",
+      "origin": "didsbury_suburban",
+      "region": "greater_manchester",
+      "lat": 53.4115,
+      "lon": -2.2184,
+      "target_distance_m": 4800,
+      "pool_size": 18,
+      "pool_bearing_spread_deg": 28.0,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 13,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 2632.1,
+          "min_frechet_m": 66.2,
+          "max_frechet_m": 6359.1,
+          "mean_jaccard": 0.5309,
+          "bearing_std_deg": 37.5,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 3,
+          "n_rejected": 15,
+          "rejection_rate": 0.833,
+          "mean_frechet_m": 4630.8,
+          "min_frechet_m": 674.2,
+          "max_frechet_m": 6862.5,
+          "mean_jaccard": 0.1453,
+          "bearing_std_deg": 51.3,
+          "n_routes": 3
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 7,
+          "rejection_rate": 0.389,
+          "mean_frechet_m": 3885.6,
+          "min_frechet_m": 150.2,
+          "max_frechet_m": 6425.8,
+          "mean_jaccard": 0.3324,
+          "bearing_std_deg": 46.2,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 13,
+          "rejection_rate": 0.722,
+          "mean_frechet_m": 2632.1,
+          "min_frechet_m": 66.2,
+          "max_frechet_m": 6359.1,
+          "mean_jaccard": 0.5309,
+          "bearing_std_deg": 37.5,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "didsbury_suburban_8000m",
+      "origin": "didsbury_suburban",
+      "region": "greater_manchester",
+      "lat": 53.4115,
+      "lon": -2.2184,
+      "target_distance_m": 8000,
+      "pool_size": 12,
+      "pool_bearing_spread_deg": 42.3,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 7,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 6778.1,
+          "min_frechet_m": 478.6,
+          "max_frechet_m": 13751.8,
+          "mean_jaccard": 0.1737,
+          "bearing_std_deg": 49.3,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 4,
+          "n_rejected": 8,
+          "rejection_rate": 0.667,
+          "mean_frechet_m": 8065.2,
+          "min_frechet_m": 3327.8,
+          "max_frechet_m": 13751.8,
+          "mean_jaccard": 0.0802,
+          "bearing_std_deg": 55.2,
+          "n_routes": 4
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 6778.1,
+          "min_frechet_m": 478.6,
+          "max_frechet_m": 13751.8,
+          "mean_jaccard": 0.1737,
+          "bearing_std_deg": 49.3,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 7,
+          "rejection_rate": 0.583,
+          "mean_frechet_m": 6778.1,
+          "min_frechet_m": 478.6,
+          "max_frechet_m": 13751.8,
+          "mean_jaccard": 0.1737,
+          "bearing_std_deg": 49.3,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "worsley_sparse_2400m",
+      "origin": "worsley_sparse",
+      "region": "greater_manchester",
+      "lat": 53.5029,
+      "lon": -2.3884,
+      "target_distance_m": 2400,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 97.7,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 2734.2,
+          "min_frechet_m": 227.1,
+          "max_frechet_m": 4718.2,
+          "mean_jaccard": 0.1513,
+          "bearing_std_deg": 88.4,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 1,
+          "rejection_rate": 0.05,
+          "mean_frechet_m": 3369.5,
+          "min_frechet_m": 231.3,
+          "max_frechet_m": 4642.9,
+          "mean_jaccard": 0.0636,
+          "bearing_std_deg": 108.4,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 2734.2,
+          "min_frechet_m": 227.1,
+          "max_frechet_m": 4718.2,
+          "mean_jaccard": 0.1513,
+          "bearing_std_deg": 88.4,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 2734.2,
+          "min_frechet_m": 227.1,
+          "max_frechet_m": 4718.2,
+          "mean_jaccard": 0.1513,
+          "bearing_std_deg": 88.4,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "worsley_sparse_4800m",
+      "origin": "worsley_sparse",
+      "region": "greater_manchester",
+      "lat": 53.5029,
+      "lon": -2.3884,
+      "target_distance_m": 4800,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 105.7,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 6421.3,
+          "min_frechet_m": 194.8,
+          "max_frechet_m": 9240.0,
+          "mean_jaccard": 0.062,
+          "bearing_std_deg": 99.0,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 1,
+          "rejection_rate": 0.05,
+          "mean_frechet_m": 6800.4,
+          "min_frechet_m": 1395.8,
+          "max_frechet_m": 9361.5,
+          "mean_jaccard": 0.0356,
+          "bearing_std_deg": 106.6,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 6421.3,
+          "min_frechet_m": 194.8,
+          "max_frechet_m": 9240.0,
+          "mean_jaccard": 0.062,
+          "bearing_std_deg": 99.0,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 6421.3,
+          "min_frechet_m": 194.8,
+          "max_frechet_m": 9240.0,
+          "mean_jaccard": 0.062,
+          "bearing_std_deg": 99.0,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "worsley_sparse_8000m",
+      "origin": "worsley_sparse",
+      "region": "greater_manchester",
+      "lat": 53.5029,
+      "lon": -2.3884,
+      "target_distance_m": 8000,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 87.8,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 9100.9,
+          "min_frechet_m": 310.8,
+          "max_frechet_m": 15700.3,
+          "mean_jaccard": 0.1333,
+          "bearing_std_deg": 109.9,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 4,
+          "rejection_rate": 0.2,
+          "mean_frechet_m": 11073.6,
+          "min_frechet_m": 3363.7,
+          "max_frechet_m": 15700.3,
+          "mean_jaccard": 0.0257,
+          "bearing_std_deg": 124.9,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 9100.9,
+          "min_frechet_m": 310.8,
+          "max_frechet_m": 15700.3,
+          "mean_jaccard": 0.1333,
+          "bearing_std_deg": 109.9,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 9100.9,
+          "min_frechet_m": 310.8,
+          "max_frechet_m": 15700.3,
+          "mean_jaccard": 0.1333,
+          "bearing_std_deg": 109.9,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "liverpool_centre_2400m",
+      "origin": "liverpool_centre",
+      "region": "merseyside",
+      "lat": 53.4084,
+      "lon": -2.9916,
+      "target_distance_m": 2400,
+      "pool_size": 19,
+      "pool_bearing_spread_deg": 67.4,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 14,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 2149.3,
+          "min_frechet_m": 141.7,
+          "max_frechet_m": 4602.3,
+          "mean_jaccard": 0.1381,
+          "bearing_std_deg": 93.8,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 2149.3,
+          "min_frechet_m": 141.7,
+          "max_frechet_m": 4602.3,
+          "mean_jaccard": 0.1381,
+          "bearing_std_deg": 93.8,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 2149.3,
+          "min_frechet_m": 141.7,
+          "max_frechet_m": 4602.3,
+          "mean_jaccard": 0.1381,
+          "bearing_std_deg": 93.8,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 14,
+          "rejection_rate": 0.737,
+          "mean_frechet_m": 2149.3,
+          "min_frechet_m": 141.7,
+          "max_frechet_m": 4602.3,
+          "mean_jaccard": 0.1381,
+          "bearing_std_deg": 93.8,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "liverpool_centre_4800m",
+      "origin": "liverpool_centre",
+      "region": "merseyside",
+      "lat": 53.4084,
+      "lon": -2.9916,
+      "target_distance_m": 4800,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 101.6,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 3657.8,
+          "min_frechet_m": 611.1,
+          "max_frechet_m": 7549.9,
+          "mean_jaccard": 0.0943,
+          "bearing_std_deg": 123.3,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 3657.8,
+          "min_frechet_m": 611.1,
+          "max_frechet_m": 7549.9,
+          "mean_jaccard": 0.0943,
+          "bearing_std_deg": 123.3,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 3657.8,
+          "min_frechet_m": 611.1,
+          "max_frechet_m": 7549.9,
+          "mean_jaccard": 0.0943,
+          "bearing_std_deg": 123.3,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 4900.8,
+          "min_frechet_m": 755.6,
+          "max_frechet_m": 9156.4,
+          "mean_jaccard": 0.0394,
+          "bearing_std_deg": 117.9,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "liverpool_centre_8000m",
+      "origin": "liverpool_centre",
+      "region": "merseyside",
+      "lat": 53.4084,
+      "lon": -2.9916,
+      "target_distance_m": 8000,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 111.6,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 6188.6,
+          "min_frechet_m": 235.3,
+          "max_frechet_m": 12739.6,
+          "mean_jaccard": 0.1082,
+          "bearing_std_deg": 140.1,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 1,
+          "rejection_rate": 0.05,
+          "mean_frechet_m": 8557.3,
+          "min_frechet_m": 3000.8,
+          "max_frechet_m": 14667.7,
+          "mean_jaccard": 0.0125,
+          "bearing_std_deg": 130.9,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 6188.6,
+          "min_frechet_m": 235.3,
+          "max_frechet_m": 12739.6,
+          "mean_jaccard": 0.1082,
+          "bearing_std_deg": 140.1,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 6188.6,
+          "min_frechet_m": 235.3,
+          "max_frechet_m": 12739.6,
+          "mean_jaccard": 0.1082,
+          "bearing_std_deg": 140.1,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "wavertree_suburban_2400m",
+      "origin": "wavertree_suburban",
+      "region": "merseyside",
+      "lat": 53.405,
+      "lon": -2.931,
+      "target_distance_m": 2400,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 106.0,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 2740.5,
+          "min_frechet_m": 40.1,
+          "max_frechet_m": 4605.0,
+          "mean_jaccard": 0.1929,
+          "bearing_std_deg": 118.1,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 2,
+          "rejection_rate": 0.1,
+          "mean_frechet_m": 2989.6,
+          "min_frechet_m": 113.8,
+          "max_frechet_m": 4675.4,
+          "mean_jaccard": 0.0914,
+          "bearing_std_deg": 113.8,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 7,
+          "rejection_rate": 0.35,
+          "mean_frechet_m": 3037.9,
+          "min_frechet_m": 177.3,
+          "max_frechet_m": 4675.4,
+          "mean_jaccard": 0.0855,
+          "bearing_std_deg": 108.7,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 2740.5,
+          "min_frechet_m": 40.1,
+          "max_frechet_m": 4605.0,
+          "mean_jaccard": 0.1929,
+          "bearing_std_deg": 118.1,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "wavertree_suburban_4800m",
+      "origin": "wavertree_suburban",
+      "region": "merseyside",
+      "lat": 53.405,
+      "lon": -2.931,
+      "target_distance_m": 4800,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 16.3,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 1459.6,
+          "min_frechet_m": 194.2,
+          "max_frechet_m": 2839.7,
+          "mean_jaccard": 0.1787,
+          "bearing_std_deg": 15.9,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 3,
+          "rejection_rate": 0.15,
+          "mean_frechet_m": 1919.9,
+          "min_frechet_m": 194.2,
+          "max_frechet_m": 3932.1,
+          "mean_jaccard": 0.1188,
+          "bearing_std_deg": 18.7,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 1459.6,
+          "min_frechet_m": 194.2,
+          "max_frechet_m": 2839.7,
+          "mean_jaccard": 0.1787,
+          "bearing_std_deg": 15.9,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 1459.6,
+          "min_frechet_m": 194.2,
+          "max_frechet_m": 2839.7,
+          "mean_jaccard": 0.1787,
+          "bearing_std_deg": 15.9,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "wavertree_suburban_8000m",
+      "origin": "wavertree_suburban",
+      "region": "merseyside",
+      "lat": 53.405,
+      "lon": -2.931,
+      "target_distance_m": 8000,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 24.3,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 1732.1,
+          "min_frechet_m": 0.0,
+          "max_frechet_m": 2820.4,
+          "mean_jaccard": 0.385,
+          "bearing_std_deg": 10.6,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 13,
+          "rejection_rate": 0.65,
+          "mean_frechet_m": 4296.2,
+          "min_frechet_m": 997.8,
+          "max_frechet_m": 8398.3,
+          "mean_jaccard": 0.0813,
+          "bearing_std_deg": 24.2,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 1732.1,
+          "min_frechet_m": 0.0,
+          "max_frechet_m": 2820.4,
+          "mean_jaccard": 0.385,
+          "bearing_std_deg": 10.6,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 4059.1,
+          "min_frechet_m": 0.0,
+          "max_frechet_m": 8398.3,
+          "mean_jaccard": 0.2843,
+          "bearing_std_deg": 27.5,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "crosby_sparse_2400m",
+      "origin": "crosby_sparse",
+      "region": "merseyside",
+      "lat": 53.477,
+      "lon": -3.033,
+      "target_distance_m": 2400,
+      "pool_size": 16,
+      "pool_bearing_spread_deg": 7.1,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 11,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 286.7,
+          "min_frechet_m": 14.8,
+          "max_frechet_m": 624.9,
+          "mean_jaccard": 0.5633,
+          "bearing_std_deg": 5.0,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 3,
+          "n_rejected": 13,
+          "rejection_rate": 0.812,
+          "mean_frechet_m": 430.7,
+          "min_frechet_m": 322.6,
+          "max_frechet_m": 624.9,
+          "mean_jaccard": 0.4099,
+          "bearing_std_deg": 7.0,
+          "n_routes": 3
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 9,
+          "rejection_rate": 0.562,
+          "mean_frechet_m": 568.8,
+          "min_frechet_m": 223.8,
+          "max_frechet_m": 1030.6,
+          "mean_jaccard": 0.4533,
+          "bearing_std_deg": 10.2,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 11,
+          "rejection_rate": 0.688,
+          "mean_frechet_m": 286.7,
+          "min_frechet_m": 14.8,
+          "max_frechet_m": 624.9,
+          "mean_jaccard": 0.5633,
+          "bearing_std_deg": 5.0,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "crosby_sparse_4800m",
+      "origin": "crosby_sparse",
+      "region": "merseyside",
+      "lat": 53.477,
+      "lon": -3.033,
+      "target_distance_m": 4800,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 87.6,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 5817.2,
+          "min_frechet_m": 352.9,
+          "max_frechet_m": 9542.1,
+          "mean_jaccard": 0.1852,
+          "bearing_std_deg": 103.6,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 8,
+          "rejection_rate": 0.4,
+          "mean_frechet_m": 5797.4,
+          "min_frechet_m": 135.0,
+          "max_frechet_m": 9509.4,
+          "mean_jaccard": 0.1266,
+          "bearing_std_deg": 103.3,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 5817.2,
+          "min_frechet_m": 352.9,
+          "max_frechet_m": 9542.1,
+          "mean_jaccard": 0.1852,
+          "bearing_std_deg": 103.6,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 5817.2,
+          "min_frechet_m": 352.9,
+          "max_frechet_m": 9542.1,
+          "mean_jaccard": 0.1852,
+          "bearing_std_deg": 103.6,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "crosby_sparse_8000m",
+      "origin": "crosby_sparse",
+      "region": "merseyside",
+      "lat": 53.477,
+      "lon": -3.033,
+      "target_distance_m": 8000,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 25.0,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 955.9,
+          "min_frechet_m": 325.2,
+          "max_frechet_m": 1791.4,
+          "mean_jaccard": 0.3282,
+          "bearing_std_deg": 5.2,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 2,
+          "rejection_rate": 0.1,
+          "mean_frechet_m": 2355.3,
+          "min_frechet_m": 393.5,
+          "max_frechet_m": 5128.3,
+          "mean_jaccard": 0.2424,
+          "bearing_std_deg": 14.9,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 955.9,
+          "min_frechet_m": 325.2,
+          "max_frechet_m": 1791.4,
+          "mean_jaccard": 0.3282,
+          "bearing_std_deg": 5.2,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 6230.6,
+          "min_frechet_m": 393.5,
+          "max_frechet_m": 12828.3,
+          "mean_jaccard": 0.1356,
+          "bearing_std_deg": 44.7,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "chester_centre_2400m",
+      "origin": "chester_centre",
+      "region": "cheshire",
+      "lat": 53.1905,
+      "lon": -2.891,
+      "target_distance_m": 2400,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 116.6,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 3380.7,
+          "min_frechet_m": 475.4,
+          "max_frechet_m": 4378.6,
+          "mean_jaccard": 0.0473,
+          "bearing_std_deg": 120.9,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 3380.7,
+          "min_frechet_m": 475.4,
+          "max_frechet_m": 4378.6,
+          "mean_jaccard": 0.0473,
+          "bearing_std_deg": 120.9,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 3380.7,
+          "min_frechet_m": 475.4,
+          "max_frechet_m": 4378.6,
+          "mean_jaccard": 0.0473,
+          "bearing_std_deg": 120.9,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 3122.2,
+          "min_frechet_m": 608.5,
+          "max_frechet_m": 4378.6,
+          "mean_jaccard": 0.1032,
+          "bearing_std_deg": 145.0,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "chester_centre_4800m",
+      "origin": "chester_centre",
+      "region": "cheshire",
+      "lat": 53.1905,
+      "lon": -2.891,
+      "target_distance_m": 4800,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 123.7,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 3987.6,
+          "min_frechet_m": 0.0,
+          "max_frechet_m": 6665.8,
+          "mean_jaccard": 0.1907,
+          "bearing_std_deg": 158.4,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 2,
+          "rejection_rate": 0.1,
+          "mean_frechet_m": 6539.7,
+          "min_frechet_m": 2826.7,
+          "max_frechet_m": 9007.1,
+          "mean_jaccard": 0.0336,
+          "bearing_std_deg": 126.9,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 1,
+          "rejection_rate": 0.05,
+          "mean_frechet_m": 5905.4,
+          "min_frechet_m": 632.2,
+          "max_frechet_m": 9128.0,
+          "mean_jaccard": 0.0773,
+          "bearing_std_deg": 132.2,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 6747.8,
+          "min_frechet_m": 0.0,
+          "max_frechet_m": 9007.1,
+          "mean_jaccard": 0.1146,
+          "bearing_std_deg": 124.5,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "chester_centre_8000m",
+      "origin": "chester_centre",
+      "region": "cheshire",
+      "lat": 53.1905,
+      "lon": -2.891,
+      "target_distance_m": 8000,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 147.3,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 1799.1,
+          "min_frechet_m": 362.6,
+          "max_frechet_m": 2773.9,
+          "mean_jaccard": 0.6913,
+          "bearing_std_deg": 189.0,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 3,
+          "n_rejected": 17,
+          "rejection_rate": 0.85,
+          "mean_frechet_m": 11917.9,
+          "min_frechet_m": 6039.3,
+          "max_frechet_m": 15298.2,
+          "mean_jaccard": 0.0015,
+          "bearing_std_deg": 155.4,
+          "n_routes": 3
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 1799.1,
+          "min_frechet_m": 362.6,
+          "max_frechet_m": 2773.9,
+          "mean_jaccard": 0.6913,
+          "bearing_std_deg": 189.0,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 7103.1,
+          "min_frechet_m": 362.6,
+          "max_frechet_m": 15486.8,
+          "mean_jaccard": 0.4056,
+          "bearing_std_deg": 152.0,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "wilmslow_suburban_2400m",
+      "origin": "wilmslow_suburban",
+      "region": "cheshire",
+      "lat": 53.329,
+      "lon": -2.231,
+      "target_distance_m": 2400,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 96.2,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 2921.7,
+          "min_frechet_m": 68.3,
+          "max_frechet_m": 4770.1,
+          "mean_jaccard": 0.2754,
+          "bearing_std_deg": 120.8,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 9,
+          "rejection_rate": 0.45,
+          "mean_frechet_m": 3578.0,
+          "min_frechet_m": 1327.3,
+          "max_frechet_m": 4763.2,
+          "mean_jaccard": 0.0451,
+          "bearing_std_deg": 104.4,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 2,
+          "rejection_rate": 0.1,
+          "mean_frechet_m": 3381.3,
+          "min_frechet_m": 68.3,
+          "max_frechet_m": 4770.1,
+          "mean_jaccard": 0.1087,
+          "bearing_std_deg": 113.1,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 3374.4,
+          "min_frechet_m": 104.7,
+          "max_frechet_m": 4763.2,
+          "mean_jaccard": 0.1178,
+          "bearing_std_deg": 112.5,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "wilmslow_suburban_4800m",
+      "origin": "wilmslow_suburban",
+      "region": "cheshire",
+      "lat": 53.329,
+      "lon": -2.231,
+      "target_distance_m": 4800,
+      "pool_size": 15,
+      "pool_bearing_spread_deg": 81.9,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 10,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 6167.5,
+          "min_frechet_m": 237.1,
+          "max_frechet_m": 9154.2,
+          "mean_jaccard": 0.1347,
+          "bearing_std_deg": 90.6,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 4,
+          "n_rejected": 11,
+          "rejection_rate": 0.733,
+          "mean_frechet_m": 6951.5,
+          "min_frechet_m": 3232.3,
+          "max_frechet_m": 9154.2,
+          "mean_jaccard": 0.0354,
+          "bearing_std_deg": 99.9,
+          "n_routes": 4
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 6167.5,
+          "min_frechet_m": 237.1,
+          "max_frechet_m": 9154.2,
+          "mean_jaccard": 0.1347,
+          "bearing_std_deg": 90.6,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 10,
+          "rejection_rate": 0.667,
+          "mean_frechet_m": 6167.5,
+          "min_frechet_m": 237.1,
+          "max_frechet_m": 9154.2,
+          "mean_jaccard": 0.1347,
+          "bearing_std_deg": 90.6,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "wilmslow_suburban_8000m",
+      "origin": "wilmslow_suburban",
+      "region": "cheshire",
+      "lat": 53.329,
+      "lon": -2.231,
+      "target_distance_m": 8000,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 5.2,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 590.9,
+          "min_frechet_m": 189.5,
+          "max_frechet_m": 1084.7,
+          "mean_jaccard": 0.8278,
+          "bearing_std_deg": 2.9,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 2,
+          "n_rejected": 18,
+          "rejection_rate": 0.9,
+          "mean_frechet_m": 937.5,
+          "min_frechet_m": 937.5,
+          "max_frechet_m": 937.5,
+          "mean_jaccard": 0.4356,
+          "bearing_std_deg": 6.2,
+          "n_routes": 2
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 590.9,
+          "min_frechet_m": 189.5,
+          "max_frechet_m": 1084.7,
+          "mean_jaccard": 0.8278,
+          "bearing_std_deg": 2.9,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 590.9,
+          "min_frechet_m": 189.5,
+          "max_frechet_m": 1084.7,
+          "mean_jaccard": 0.8278,
+          "bearing_std_deg": 2.9,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "tarporley_sparse_2400m",
+      "origin": "tarporley_sparse",
+      "region": "cheshire",
+      "lat": 53.168,
+      "lon": -2.66,
+      "target_distance_m": 2400,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 60.4,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 2939.4,
+          "min_frechet_m": 32.0,
+          "max_frechet_m": 4810.9,
+          "mean_jaccard": 0.3161,
+          "bearing_std_deg": 101.4,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 5,
+          "rejection_rate": 0.25,
+          "mean_frechet_m": 3004.4,
+          "min_frechet_m": 554.3,
+          "max_frechet_m": 4810.5,
+          "mean_jaccard": 0.072,
+          "bearing_std_deg": 71.5,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 3,
+          "rejection_rate": 0.15,
+          "mean_frechet_m": 3103.2,
+          "min_frechet_m": 270.0,
+          "max_frechet_m": 4810.5,
+          "mean_jaccard": 0.1212,
+          "bearing_std_deg": 77.2,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 3335.5,
+          "min_frechet_m": 42.2,
+          "max_frechet_m": 4810.9,
+          "mean_jaccard": 0.1619,
+          "bearing_std_deg": 92.8,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "tarporley_sparse_4800m",
+      "origin": "tarporley_sparse",
+      "region": "cheshire",
+      "lat": 53.168,
+      "lon": -2.66,
+      "target_distance_m": 4800,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 87.6,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 6388.5,
+          "min_frechet_m": 1403.3,
+          "max_frechet_m": 9287.9,
+          "mean_jaccard": 0.0337,
+          "bearing_std_deg": 96.0,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 6388.5,
+          "min_frechet_m": 1403.3,
+          "max_frechet_m": 9287.9,
+          "mean_jaccard": 0.0337,
+          "bearing_std_deg": 96.0,
+          "n_routes": 5
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 0,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 6388.5,
+          "min_frechet_m": 1403.3,
+          "max_frechet_m": 9287.9,
+          "mean_jaccard": 0.0337,
+          "bearing_std_deg": 96.0,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 6388.5,
+          "min_frechet_m": 1403.3,
+          "max_frechet_m": 9287.9,
+          "mean_jaccard": 0.0337,
+          "bearing_std_deg": 96.0,
+          "n_routes": 5
+        }
+      }
+    },
+    {
+      "trial": "tarporley_sparse_8000m",
+      "origin": "tarporley_sparse",
+      "region": "cheshire",
+      "lat": 53.168,
+      "lon": -2.66,
+      "target_distance_m": 8000,
+      "pool_size": 20,
+      "pool_bearing_spread_deg": 81.7,
+      "filters": {
+        "NO_FILTER": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.0,
+          "mean_frechet_m": 2979.3,
+          "min_frechet_m": 272.8,
+          "max_frechet_m": 6964.1,
+          "mean_jaccard": 0.3752,
+          "bearing_std_deg": 21.8,
+          "n_routes": 5
+        },
+        "JACCARD_ONLY": {
+          "n_accepted": 4,
+          "n_rejected": 16,
+          "rejection_rate": 0.8,
+          "mean_frechet_m": 11227.3,
+          "min_frechet_m": 6180.6,
+          "max_frechet_m": 15148.6,
+          "mean_jaccard": 0.002,
+          "bearing_std_deg": 116.6,
+          "n_routes": 4
+        },
+        "FRECHET_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 2,
+          "rejection_rate": 0.1,
+          "mean_frechet_m": 3004.1,
+          "min_frechet_m": 272.8,
+          "max_frechet_m": 6964.1,
+          "mean_jaccard": 0.3574,
+          "bearing_std_deg": 22.0,
+          "n_routes": 5
+        },
+        "ANGULAR_ONLY": {
+          "n_accepted": 5,
+          "n_rejected": 15,
+          "rejection_rate": 0.75,
+          "mean_frechet_m": 6953.4,
+          "min_frechet_m": 313.3,
+          "max_frechet_m": 14813.1,
+          "mean_jaccard": 0.2048,
+          "bearing_std_deg": 116.5,
+          "n_routes": 5
+        }
+      }
+    }
+  ]
+}

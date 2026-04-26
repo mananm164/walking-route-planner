@@ -1,0 +1,2374 @@
+{
+  "experiment": "exp_01d_corridor_constrained",
+  "description": "Tests Fr\u00e9chet filter contribution when candidates are constrained to a narrow angular corridor (\u00b120\u00b0), simulating directional depletion from seen_poi_ids or POI clustering. In this scenario, multiple routes target nearby endpoints on parallel streets, creating the low-Jaccard low-Fr\u00e9chet pairs that the Fr\u00e9chet filter is designed to catch.",
+  "parameters": {
+    "jaccard_threshold": 0.5,
+    "frechet_threshold_m": 150.0,
+    "corridor_half_width_deg": 20.0,
+    "pool_target": 30,
+    "distance_factors": [
+      0.85,
+      1.15
+    ]
+  },
+  "summary": {
+    "total_tests": 13,
+    "frechet_contributed": 2,
+    "contribution_rate": 0.154
+  },
+  "results": [
+    {
+      "label": "mcr_ne_ancoats",
+      "region": "greater_manchester",
+      "lat": 53.4808,
+      "lon": -2.2426,
+      "target_m": 2400,
+      "bearing": 45,
+      "rationale": "NE toward Ancoats: Oldham St / Lever St / Great Ancoats St parallel corridor",
+      "pool_size": 30,
+      "corridor_width_deg": 40.0,
+      "NO_FILTER": {
+        "n": 5,
+        "mean_frechet": 121.0,
+        "min_frechet": 93.6,
+        "mean_jaccard": 0.8072,
+        "max_jaccard": 0.9857,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.9028,
+            "frechet_m": 93.6
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.6588,
+            "frechet_m": 164.1
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.8133,
+            "frechet_m": 93.6
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.9857,
+            "frechet_m": 95.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.7284,
+            "frechet_m": 177.1
+          },
+          {
+            "i": 1,
+            "j": 3,
+            "jaccard": 0.9014,
+            "frechet_m": 101.5
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.8904,
+            "frechet_m": 118.9
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.7375,
+            "frechet_m": 100.9
+          },
+          {
+            "i": 2,
+            "j": 4,
+            "jaccard": 0.6512,
+            "frechet_m": 172.2
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "jaccard": 0.8026,
+            "frechet_m": 93.6
+          }
+        ]
+      },
+      "JACCARD_ONLY": {
+        "n": 1,
+        "mean_frechet": null,
+        "min_frechet": null,
+        "mean_jaccard": null,
+        "min_jaccard": null
+      },
+      "FRECHET_ONLY": {
+        "n": 2,
+        "mean_frechet": 164.1,
+        "min_frechet": 164.1,
+        "mean_jaccard": 0.6588,
+        "max_jaccard": 0.6588,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.6588,
+            "frechet_m": 164.1
+          }
+        ]
+      },
+      "BOTH": {
+        "n": 1,
+        "mean_frechet": null,
+        "min_frechet": null,
+        "mean_jaccard": null,
+        "min_jaccard": null
+      },
+      "frechet_contributed": false
+    },
+    {
+      "label": "mcr_n_cheetham",
+      "region": "greater_manchester",
+      "lat": 53.4808,
+      "lon": -2.2426,
+      "target_m": 3200,
+      "bearing": 0,
+      "rationale": "N toward Cheetham Hill: parallel radial roads ~120m apart",
+      "pool_size": 30,
+      "corridor_width_deg": 40.0,
+      "NO_FILTER": {
+        "n": 5,
+        "mean_frechet": 100.5,
+        "min_frechet": 0.0,
+        "mean_jaccard": 0.8976,
+        "max_jaccard": 0.9918,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.9918,
+            "frechet_m": 87.5
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.837,
+            "frechet_m": 133.3
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.9677,
+            "frechet_m": 0.0
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.8496,
+            "frechet_m": 121.6
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.8433,
+            "frechet_m": 135.8
+          },
+          {
+            "i": 1,
+            "j": 3,
+            "jaccard": 0.9756,
+            "frechet_m": 87.5
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.8561,
+            "frechet_m": 121.5
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.837,
+            "frechet_m": 133.3
+          },
+          {
+            "i": 2,
+            "j": 4,
+            "jaccard": 0.9685,
+            "frechet_m": 62.6
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "jaccard": 0.8496,
+            "frechet_m": 121.6
+          }
+        ]
+      },
+      "JACCARD_ONLY": {
+        "n": 3,
+        "mean_frechet": 901.2,
+        "min_frechet": 708.9,
+        "mean_jaccard": 0.1846,
+        "max_jaccard": 0.3876,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 8,
+            "jaccard": 0.3876,
+            "frechet_m": 774.4
+          },
+          {
+            "i": 0,
+            "j": 10,
+            "jaccard": 0.0837,
+            "frechet_m": 708.9
+          },
+          {
+            "i": 8,
+            "j": 10,
+            "jaccard": 0.0825,
+            "frechet_m": 1220.4
+          }
+        ]
+      },
+      "FRECHET_ONLY": {
+        "n": 5,
+        "mean_frechet": 788.5,
+        "min_frechet": 153.0,
+        "mean_jaccard": 0.2805,
+        "max_jaccard": 0.7914,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 8,
+            "jaccard": 0.3876,
+            "frechet_m": 774.4
+          },
+          {
+            "i": 0,
+            "j": 10,
+            "jaccard": 0.0837,
+            "frechet_m": 708.9
+          },
+          {
+            "i": 0,
+            "j": 17,
+            "jaccard": 0.3898,
+            "frechet_m": 575.5
+          },
+          {
+            "i": 0,
+            "j": 21,
+            "jaccard": 0.1005,
+            "frechet_m": 706.9
+          },
+          {
+            "i": 8,
+            "j": 10,
+            "jaccard": 0.0825,
+            "frechet_m": 1220.4
+          },
+          {
+            "i": 8,
+            "j": 17,
+            "jaccard": 0.7914,
+            "frechet_m": 207.3
+          },
+          {
+            "i": 8,
+            "j": 21,
+            "jaccard": 0.0991,
+            "frechet_m": 1239.0
+          },
+          {
+            "i": 10,
+            "j": 17,
+            "jaccard": 0.0829,
+            "frechet_m": 1148.4
+          },
+          {
+            "i": 10,
+            "j": 21,
+            "jaccard": 0.6885,
+            "frechet_m": 153.0
+          },
+          {
+            "i": 17,
+            "j": 21,
+            "jaccard": 0.0995,
+            "frechet_m": 1150.9
+          }
+        ]
+      },
+      "BOTH": {
+        "n": 3,
+        "mean_frechet": 901.2,
+        "min_frechet": 708.9,
+        "mean_jaccard": 0.1846,
+        "max_jaccard": 0.3876,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 8,
+            "jaccard": 0.3876,
+            "frechet_m": 774.4
+          },
+          {
+            "i": 0,
+            "j": 10,
+            "jaccard": 0.0837,
+            "frechet_m": 708.9
+          },
+          {
+            "i": 8,
+            "j": 10,
+            "jaccard": 0.0825,
+            "frechet_m": 1220.4
+          }
+        ]
+      },
+      "frechet_contributed": false
+    },
+    {
+      "label": "mcr_s_oxford_rd",
+      "region": "greater_manchester",
+      "lat": 53.4808,
+      "lon": -2.2426,
+      "target_m": 4800,
+      "bearing": 190,
+      "rationale": "S toward Fallowfield: Oxford Rd / Wilmslow Rd / Upper Brook St",
+      "pool_size": 30,
+      "corridor_width_deg": 40.0,
+      "NO_FILTER": {
+        "n": 5,
+        "mean_frechet": 1533.8,
+        "min_frechet": 157.2,
+        "mean_jaccard": 0.2274,
+        "max_jaccard": 0.9936,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.0726,
+            "frechet_m": 995.2
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.0723,
+            "frechet_m": 995.2
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.9936,
+            "frechet_m": 260.1
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.0,
+            "frechet_m": 3096.3
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.9911,
+            "frechet_m": 157.2
+          },
+          {
+            "i": 1,
+            "j": 3,
+            "jaccard": 0.0723,
+            "frechet_m": 965.0
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.0,
+            "frechet_m": 2348.3
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.072,
+            "frechet_m": 988.8
+          },
+          {
+            "i": 2,
+            "j": 4,
+            "jaccard": 0.0,
+            "frechet_m": 2386.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "jaccard": 0.0,
+            "frechet_m": 3146.1
+          }
+        ]
+      },
+      "JACCARD_ONLY": {
+        "n": 4,
+        "mean_frechet": 1796.1,
+        "min_frechet": 266.0,
+        "mean_jaccard": 0.1067,
+        "max_jaccard": 0.447,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.0726,
+            "frechet_m": 995.2
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.0,
+            "frechet_m": 3096.3
+          },
+          {
+            "i": 0,
+            "j": 7,
+            "jaccard": 0.447,
+            "frechet_m": 266.0
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.0,
+            "frechet_m": 2348.3
+          },
+          {
+            "i": 1,
+            "j": 7,
+            "jaccard": 0.1203,
+            "frechet_m": 981.8
+          },
+          {
+            "i": 4,
+            "j": 7,
+            "jaccard": 0.0,
+            "frechet_m": 3089.1
+          }
+        ]
+      },
+      "FRECHET_ONLY": {
+        "n": 5,
+        "mean_frechet": 1533.8,
+        "min_frechet": 157.2,
+        "mean_jaccard": 0.2274,
+        "max_jaccard": 0.9936,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.0726,
+            "frechet_m": 995.2
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.0723,
+            "frechet_m": 995.2
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.9936,
+            "frechet_m": 260.1
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.0,
+            "frechet_m": 3096.3
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.9911,
+            "frechet_m": 157.2
+          },
+          {
+            "i": 1,
+            "j": 3,
+            "jaccard": 0.0723,
+            "frechet_m": 965.0
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.0,
+            "frechet_m": 2348.3
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.072,
+            "frechet_m": 988.8
+          },
+          {
+            "i": 2,
+            "j": 4,
+            "jaccard": 0.0,
+            "frechet_m": 2386.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "jaccard": 0.0,
+            "frechet_m": 3146.1
+          }
+        ]
+      },
+      "BOTH": {
+        "n": 4,
+        "mean_frechet": 1796.1,
+        "min_frechet": 266.0,
+        "mean_jaccard": 0.1067,
+        "max_jaccard": 0.447,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.0726,
+            "frechet_m": 995.2
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.0,
+            "frechet_m": 3096.3
+          },
+          {
+            "i": 0,
+            "j": 7,
+            "jaccard": 0.447,
+            "frechet_m": 266.0
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.0,
+            "frechet_m": 2348.3
+          },
+          {
+            "i": 1,
+            "j": 7,
+            "jaccard": 0.1203,
+            "frechet_m": 981.8
+          },
+          {
+            "i": 4,
+            "j": 7,
+            "jaccard": 0.0,
+            "frechet_m": 3089.1
+          }
+        ]
+      },
+      "frechet_contributed": false
+    },
+    {
+      "label": "mcr_e_ashton",
+      "region": "greater_manchester",
+      "lat": 53.4808,
+      "lon": -2.2426,
+      "target_m": 4800,
+      "bearing": 90,
+      "rationale": "E toward Openshaw: Ashton Old Rd / Ashton New Rd ~200m apart",
+      "pool_size": 30,
+      "corridor_width_deg": 40.0,
+      "NO_FILTER": {
+        "n": 5,
+        "mean_frechet": 217.2,
+        "min_frechet": 0.0,
+        "mean_jaccard": 0.8877,
+        "max_jaccard": 0.9924,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.9841,
+            "frechet_m": 0.0
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.8797,
+            "frechet_m": 157.5
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.8357,
+            "frechet_m": 281.3
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.8417,
+            "frechet_m": 281.3
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.8797,
+            "frechet_m": 157.5
+          },
+          {
+            "i": 1,
+            "j": 3,
+            "jaccard": 0.8357,
+            "frechet_m": 281.3
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.8417,
+            "frechet_m": 281.3
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.8897,
+            "frechet_m": 281.3
+          },
+          {
+            "i": 2,
+            "j": 4,
+            "jaccard": 0.8963,
+            "frechet_m": 281.3
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "jaccard": 0.9924,
+            "frechet_m": 169.1
+          }
+        ]
+      },
+      "JACCARD_ONLY": {
+        "n": 3,
+        "mean_frechet": 1854.6,
+        "min_frechet": 777.8,
+        "mean_jaccard": 0.1071,
+        "max_jaccard": 0.2888,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 6,
+            "jaccard": 0.016,
+            "frechet_m": 2131.5
+          },
+          {
+            "i": 0,
+            "j": 18,
+            "jaccard": 0.2888,
+            "frechet_m": 777.8
+          },
+          {
+            "i": 6,
+            "j": 18,
+            "jaccard": 0.0166,
+            "frechet_m": 2654.6
+          }
+        ]
+      },
+      "FRECHET_ONLY": {
+        "n": 5,
+        "mean_frechet": 1020.8,
+        "min_frechet": 157.5,
+        "mean_jaccard": 0.5399,
+        "max_jaccard": 0.9924,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.8797,
+            "frechet_m": 157.5
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.8357,
+            "frechet_m": 281.3
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.8417,
+            "frechet_m": 281.3
+          },
+          {
+            "i": 0,
+            "j": 6,
+            "jaccard": 0.016,
+            "frechet_m": 2131.5
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.8897,
+            "frechet_m": 281.3
+          },
+          {
+            "i": 2,
+            "j": 4,
+            "jaccard": 0.8963,
+            "frechet_m": 281.3
+          },
+          {
+            "i": 2,
+            "j": 6,
+            "jaccard": 0.016,
+            "frechet_m": 2120.6
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "jaccard": 0.9924,
+            "frechet_m": 169.1
+          },
+          {
+            "i": 3,
+            "j": 6,
+            "jaccard": 0.0156,
+            "frechet_m": 2267.3
+          },
+          {
+            "i": 4,
+            "j": 6,
+            "jaccard": 0.0156,
+            "frechet_m": 2236.8
+          }
+        ]
+      },
+      "BOTH": {
+        "n": 3,
+        "mean_frechet": 1854.6,
+        "min_frechet": 777.8,
+        "mean_jaccard": 0.1071,
+        "max_jaccard": 0.2888,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 6,
+            "jaccard": 0.016,
+            "frechet_m": 2131.5
+          },
+          {
+            "i": 0,
+            "j": 18,
+            "jaccard": 0.2888,
+            "frechet_m": 777.8
+          },
+          {
+            "i": 6,
+            "j": 18,
+            "jaccard": 0.0166,
+            "frechet_m": 2654.6
+          }
+        ]
+      },
+      "frechet_contributed": false
+    },
+    {
+      "label": "mcr_w_salford",
+      "region": "greater_manchester",
+      "lat": 53.4808,
+      "lon": -2.2426,
+      "target_m": 2400,
+      "bearing": 270,
+      "rationale": "W toward Salford: Deansgate / Liverpool Rd / Chapel St corridor",
+      "pool_size": 30,
+      "corridor_width_deg": 40.0,
+      "NO_FILTER": {
+        "n": 5,
+        "mean_frechet": 83.3,
+        "min_frechet": 53.2,
+        "mean_jaccard": 0.8687,
+        "max_jaccard": 0.9885,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.9885,
+            "frechet_m": 57.3
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.977,
+            "frechet_m": 101.9
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.69,
+            "frechet_m": 101.9
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.9655,
+            "frechet_m": 101.9
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.9884,
+            "frechet_m": 79.2
+          },
+          {
+            "i": 1,
+            "j": 3,
+            "jaccard": 0.697,
+            "frechet_m": 79.2
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.9767,
+            "frechet_m": 97.3
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.7041,
+            "frechet_m": 76.2
+          },
+          {
+            "i": 2,
+            "j": 4,
+            "jaccard": 0.9882,
+            "frechet_m": 53.2
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "jaccard": 0.7113,
+            "frechet_m": 84.8
+          }
+        ]
+      },
+      "JACCARD_ONLY": {
+        "n": 2,
+        "mean_frechet": 103.4,
+        "min_frechet": 103.4,
+        "mean_jaccard": 0.3983,
+        "max_jaccard": 0.3983,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 14,
+            "jaccard": 0.3983,
+            "frechet_m": 103.4
+          }
+        ]
+      },
+      "FRECHET_ONLY": {
+        "n": 2,
+        "mean_frechet": 158.8,
+        "min_frechet": 158.8,
+        "mean_jaccard": 0.4052,
+        "max_jaccard": 0.4052,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 20,
+            "jaccard": 0.4052,
+            "frechet_m": 158.8
+          }
+        ]
+      },
+      "BOTH": {
+        "n": 2,
+        "mean_frechet": 158.8,
+        "min_frechet": 158.8,
+        "mean_jaccard": 0.4052,
+        "max_jaccard": 0.4052,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 20,
+            "jaccard": 0.4052,
+            "frechet_m": 158.8
+          }
+        ]
+      },
+      "frechet_contributed": true,
+      "example_geojson": "/app/api/experiments/results/exp_01d_examples/mcr_w_salford_frechet_catch.geojson"
+    },
+    {
+      "label": "liv_ne_kensington",
+      "region": "merseyside",
+      "lat": 53.4084,
+      "lon": -2.9916,
+      "target_m": 3200,
+      "bearing": 50,
+      "rationale": "NE toward Kensington: London Rd / Prescot St parallel corridor",
+      "pool_size": 30,
+      "corridor_width_deg": 40.0,
+      "NO_FILTER": {
+        "n": 5,
+        "mean_frechet": 563.7,
+        "min_frechet": 98.1,
+        "mean_jaccard": 0.4508,
+        "max_jaccard": 0.9884,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.8404,
+            "frechet_m": 291.6
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.1409,
+            "frechet_m": 820.4
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.1419,
+            "frechet_m": 789.4
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.9881,
+            "frechet_m": 98.1
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.1364,
+            "frechet_m": 733.9
+          },
+          {
+            "i": 1,
+            "j": 3,
+            "jaccard": 0.1373,
+            "frechet_m": 734.2
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.8495,
+            "frechet_m": 352.6
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.9884,
+            "frechet_m": 138.7
+          },
+          {
+            "i": 2,
+            "j": 4,
+            "jaccard": 0.1419,
+            "frechet_m": 855.8
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "jaccard": 0.1429,
+            "frechet_m": 822.0
+          }
+        ]
+      },
+      "JACCARD_ONLY": {
+        "n": 3,
+        "mean_frechet": 1387.6,
+        "min_frechet": 820.4,
+        "mean_jaccard": 0.1606,
+        "max_jaccard": 0.1866,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.1409,
+            "frechet_m": 820.4
+          },
+          {
+            "i": 0,
+            "j": 8,
+            "jaccard": 0.1544,
+            "frechet_m": 2014.4
+          },
+          {
+            "i": 2,
+            "j": 8,
+            "jaccard": 0.1866,
+            "frechet_m": 1327.9
+          }
+        ]
+      },
+      "FRECHET_ONLY": {
+        "n": 5,
+        "mean_frechet": 1026.6,
+        "min_frechet": 158.9,
+        "mean_jaccard": 0.3733,
+        "max_jaccard": 0.9775,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.8404,
+            "frechet_m": 291.6
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.1409,
+            "frechet_m": 820.4
+          },
+          {
+            "i": 0,
+            "j": 8,
+            "jaccard": 0.1544,
+            "frechet_m": 2014.4
+          },
+          {
+            "i": 0,
+            "j": 13,
+            "jaccard": 0.8587,
+            "frechet_m": 160.8
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.1364,
+            "frechet_m": 733.9
+          },
+          {
+            "i": 1,
+            "j": 8,
+            "jaccard": 0.1489,
+            "frechet_m": 2014.4
+          },
+          {
+            "i": 1,
+            "j": 13,
+            "jaccard": 0.9775,
+            "frechet_m": 158.9
+          },
+          {
+            "i": 2,
+            "j": 8,
+            "jaccard": 0.1866,
+            "frechet_m": 1327.9
+          },
+          {
+            "i": 2,
+            "j": 13,
+            "jaccard": 0.1382,
+            "frechet_m": 729.3
+          },
+          {
+            "i": 8,
+            "j": 13,
+            "jaccard": 0.1511,
+            "frechet_m": 2014.8
+          }
+        ]
+      },
+      "BOTH": {
+        "n": 3,
+        "mean_frechet": 1387.6,
+        "min_frechet": 820.4,
+        "mean_jaccard": 0.1606,
+        "max_jaccard": 0.1866,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.1409,
+            "frechet_m": 820.4
+          },
+          {
+            "i": 0,
+            "j": 8,
+            "jaccard": 0.1544,
+            "frechet_m": 2014.4
+          },
+          {
+            "i": 2,
+            "j": 8,
+            "jaccard": 0.1866,
+            "frechet_m": 1327.9
+          }
+        ]
+      },
+      "frechet_contributed": false
+    },
+    {
+      "label": "liv_s_aigburth",
+      "region": "merseyside",
+      "target_m": 4800,
+      "bearing": 180,
+      "pool_size": 0,
+      "skipped": true,
+      "rationale": "S toward Aigburth: Park Rd / Aigburth Rd ~150m apart"
+    },
+    {
+      "label": "liv_n_everton",
+      "region": "merseyside",
+      "lat": 53.4084,
+      "lon": -2.9916,
+      "target_m": 2400,
+      "bearing": 5,
+      "rationale": "N toward Everton: Scotland Rd / Great Homer St parallel",
+      "pool_size": 30,
+      "corridor_width_deg": 40.0,
+      "NO_FILTER": {
+        "n": 5,
+        "mean_frechet": 216.2,
+        "min_frechet": 126.9,
+        "mean_jaccard": 0.402,
+        "max_jaccard": 0.9792,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.9792,
+            "frechet_m": 265.5
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.375,
+            "frechet_m": 256.6
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.4462,
+            "frechet_m": 188.2
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.24,
+            "frechet_m": 143.3
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.3797,
+            "frechet_m": 256.6
+          },
+          {
+            "i": 1,
+            "j": 3,
+            "jaccard": 0.4531,
+            "frechet_m": 126.9
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.2432,
+            "frechet_m": 244.4
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.1868,
+            "frechet_m": 256.6
+          },
+          {
+            "i": 2,
+            "j": 4,
+            "jaccard": 0.0918,
+            "frechet_m": 256.6
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "jaccard": 0.625,
+            "frechet_m": 167.0
+          }
+        ]
+      },
+      "JACCARD_ONLY": {
+        "n": 5,
+        "mean_frechet": 368.4,
+        "min_frechet": 138.4,
+        "mean_jaccard": 0.224,
+        "max_jaccard": 0.4844,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.375,
+            "frechet_m": 256.6
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.4462,
+            "frechet_m": 188.2
+          },
+          {
+            "i": 0,
+            "j": 5,
+            "jaccard": 0.1075,
+            "frechet_m": 599.1
+          },
+          {
+            "i": 0,
+            "j": 21,
+            "jaccard": 0.4844,
+            "frechet_m": 179.7
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.1868,
+            "frechet_m": 256.6
+          },
+          {
+            "i": 2,
+            "j": 5,
+            "jaccard": 0.0,
+            "frechet_m": 598.3
+          },
+          {
+            "i": 2,
+            "j": 21,
+            "jaccard": 0.1978,
+            "frechet_m": 256.6
+          },
+          {
+            "i": 3,
+            "j": 5,
+            "jaccard": 0.1099,
+            "frechet_m": 570.1
+          },
+          {
+            "i": 3,
+            "j": 21,
+            "jaccard": 0.2237,
+            "frechet_m": 138.4
+          },
+          {
+            "i": 5,
+            "j": 21,
+            "jaccard": 0.1087,
+            "frechet_m": 640.3
+          }
+        ]
+      },
+      "FRECHET_ONLY": {
+        "n": 5,
+        "mean_frechet": 388.9,
+        "min_frechet": 175.4,
+        "mean_jaccard": 0.3647,
+        "max_jaccard": 0.9792,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.9792,
+            "frechet_m": 265.5
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.375,
+            "frechet_m": 256.6
+          },
+          {
+            "i": 0,
+            "j": 5,
+            "jaccard": 0.1075,
+            "frechet_m": 599.1
+          },
+          {
+            "i": 0,
+            "j": 7,
+            "jaccard": 0.6441,
+            "frechet_m": 194.9
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.3797,
+            "frechet_m": 256.6
+          },
+          {
+            "i": 1,
+            "j": 5,
+            "jaccard": 0.1087,
+            "frechet_m": 601.9
+          },
+          {
+            "i": 1,
+            "j": 7,
+            "jaccard": 0.6552,
+            "frechet_m": 175.4
+          },
+          {
+            "i": 2,
+            "j": 5,
+            "jaccard": 0.0,
+            "frechet_m": 598.3
+          },
+          {
+            "i": 2,
+            "j": 7,
+            "jaccard": 0.2907,
+            "frechet_m": 261.7
+          },
+          {
+            "i": 5,
+            "j": 7,
+            "jaccard": 0.1064,
+            "frechet_m": 678.6
+          }
+        ]
+      },
+      "BOTH": {
+        "n": 5,
+        "mean_frechet": 683.6,
+        "min_frechet": 188.2,
+        "mean_jaccard": 0.1366,
+        "max_jaccard": 0.4462,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.375,
+            "frechet_m": 256.6
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.4462,
+            "frechet_m": 188.2
+          },
+          {
+            "i": 0,
+            "j": 5,
+            "jaccard": 0.1075,
+            "frechet_m": 599.1
+          },
+          {
+            "i": 0,
+            "j": 24,
+            "jaccard": 0.0476,
+            "frechet_m": 1229.6
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.1868,
+            "frechet_m": 256.6
+          },
+          {
+            "i": 2,
+            "j": 5,
+            "jaccard": 0.0,
+            "frechet_m": 598.3
+          },
+          {
+            "i": 2,
+            "j": 24,
+            "jaccard": 0.0,
+            "frechet_m": 1187.7
+          },
+          {
+            "i": 3,
+            "j": 5,
+            "jaccard": 0.1099,
+            "frechet_m": 570.1
+          },
+          {
+            "i": 3,
+            "j": 24,
+            "jaccard": 0.0485,
+            "frechet_m": 1249.1
+          },
+          {
+            "i": 5,
+            "j": 24,
+            "jaccard": 0.0446,
+            "frechet_m": 700.7
+          }
+        ]
+      },
+      "frechet_contributed": true,
+      "example_geojson": "/app/api/experiments/results/exp_01d_examples/liv_n_everton_frechet_catch.geojson"
+    },
+    {
+      "label": "chester_e_hoole",
+      "region": "cheshire",
+      "lat": 53.1905,
+      "lon": -2.891,
+      "target_m": 3200,
+      "bearing": 80,
+      "rationale": "E toward Hoole: parallel routes through/around city walls",
+      "pool_size": 30,
+      "corridor_width_deg": 40.0,
+      "NO_FILTER": {
+        "n": 5,
+        "mean_frechet": 511.9,
+        "min_frechet": 57.7,
+        "mean_jaccard": 0.5538,
+        "max_jaccard": 0.9851,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.2364,
+            "frechet_m": 1132.3
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.1947,
+            "frechet_m": 1091.0
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.193,
+            "frechet_m": 1083.9
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.193,
+            "frechet_m": 1141.5
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.6835,
+            "frechet_m": 104.2
+          },
+          {
+            "i": 1,
+            "j": 3,
+            "jaccard": 0.675,
+            "frechet_m": 127.0
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.8873,
+            "frechet_m": 127.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.9851,
+            "frechet_m": 127.0
+          },
+          {
+            "i": 2,
+            "j": 4,
+            "jaccard": 0.75,
+            "frechet_m": 127.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "jaccard": 0.7403,
+            "frechet_m": 57.7
+          }
+        ]
+      },
+      "JACCARD_ONLY": {
+        "n": 3,
+        "mean_frechet": 1446.5,
+        "min_frechet": 1042.1,
+        "mean_jaccard": 0.2213,
+        "max_jaccard": 0.2364,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.2364,
+            "frechet_m": 1132.3
+          },
+          {
+            "i": 0,
+            "j": 9,
+            "jaccard": 0.2119,
+            "frechet_m": 2165.0
+          },
+          {
+            "i": 1,
+            "j": 9,
+            "jaccard": 0.2155,
+            "frechet_m": 1042.1
+          }
+        ]
+      },
+      "FRECHET_ONLY": {
+        "n": 5,
+        "mean_frechet": 1150.0,
+        "min_frechet": 235.6,
+        "mean_jaccard": 0.3597,
+        "max_jaccard": 0.971,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.2364,
+            "frechet_m": 1132.3
+          },
+          {
+            "i": 0,
+            "j": 5,
+            "jaccard": 0.971,
+            "frechet_m": 235.6
+          },
+          {
+            "i": 0,
+            "j": 7,
+            "jaccard": 0.243,
+            "frechet_m": 994.4
+          },
+          {
+            "i": 0,
+            "j": 9,
+            "jaccard": 0.2119,
+            "frechet_m": 2165.0
+          },
+          {
+            "i": 1,
+            "j": 5,
+            "jaccard": 0.2407,
+            "frechet_m": 1138.9
+          },
+          {
+            "i": 1,
+            "j": 7,
+            "jaccard": 0.7945,
+            "frechet_m": 338.4
+          },
+          {
+            "i": 1,
+            "j": 9,
+            "jaccard": 0.2155,
+            "frechet_m": 1042.1
+          },
+          {
+            "i": 5,
+            "j": 7,
+            "jaccard": 0.2476,
+            "frechet_m": 993.7
+          },
+          {
+            "i": 5,
+            "j": 9,
+            "jaccard": 0.2155,
+            "frechet_m": 2139.1
+          },
+          {
+            "i": 7,
+            "j": 9,
+            "jaccard": 0.2212,
+            "frechet_m": 1320.8
+          }
+        ]
+      },
+      "BOTH": {
+        "n": 3,
+        "mean_frechet": 1446.5,
+        "min_frechet": 1042.1,
+        "mean_jaccard": 0.2213,
+        "max_jaccard": 0.2364,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.2364,
+            "frechet_m": 1132.3
+          },
+          {
+            "i": 0,
+            "j": 9,
+            "jaccard": 0.2119,
+            "frechet_m": 2165.0
+          },
+          {
+            "i": 1,
+            "j": 9,
+            "jaccard": 0.2155,
+            "frechet_m": 1042.1
+          }
+        ]
+      },
+      "frechet_contributed": false
+    },
+    {
+      "label": "chester_s_handbridge",
+      "region": "cheshire",
+      "lat": 53.1905,
+      "lon": -2.891,
+      "target_m": 2400,
+      "bearing": 190,
+      "rationale": "S toward Handbridge: river Dee creates corridor constraint",
+      "pool_size": 30,
+      "corridor_width_deg": 40.0,
+      "NO_FILTER": {
+        "n": 5,
+        "mean_frechet": 347.0,
+        "min_frechet": 98.6,
+        "mean_jaccard": 0.7025,
+        "max_jaccard": 0.9492,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.4286,
+            "frechet_m": 603.2
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.3882,
+            "frechet_m": 603.2
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.4337,
+            "frechet_m": 603.2
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.45,
+            "frechet_m": 589.8
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.8095,
+            "frechet_m": 115.0
+          },
+          {
+            "i": 1,
+            "j": 3,
+            "jaccard": 0.9492,
+            "frechet_m": 114.0
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.931,
+            "frechet_m": 289.3
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.8226,
+            "frechet_m": 98.6
+          },
+          {
+            "i": 2,
+            "j": 4,
+            "jaccard": 0.8644,
+            "frechet_m": 177.7
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "jaccard": 0.9474,
+            "frechet_m": 276.3
+          }
+        ]
+      },
+      "JACCARD_ONLY": {
+        "n": 3,
+        "mean_frechet": 1104.8,
+        "min_frechet": 603.2,
+        "mean_jaccard": 0.2576,
+        "max_jaccard": 0.4286,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.4286,
+            "frechet_m": 603.2
+          },
+          {
+            "i": 0,
+            "j": 15,
+            "jaccard": 0.1684,
+            "frechet_m": 1498.0
+          },
+          {
+            "i": 1,
+            "j": 15,
+            "jaccard": 0.1758,
+            "frechet_m": 1213.1
+          }
+        ]
+      },
+      "FRECHET_ONLY": {
+        "n": 5,
+        "mean_frechet": 378.2,
+        "min_frechet": 159.2,
+        "mean_jaccard": 0.7098,
+        "max_jaccard": 0.95,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.4286,
+            "frechet_m": 603.2
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.45,
+            "frechet_m": 589.8
+          },
+          {
+            "i": 0,
+            "j": 5,
+            "jaccard": 0.439,
+            "frechet_m": 530.4
+          },
+          {
+            "i": 0,
+            "j": 13,
+            "jaccard": 0.4235,
+            "frechet_m": 589.8
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.931,
+            "frechet_m": 289.3
+          },
+          {
+            "i": 1,
+            "j": 5,
+            "jaccard": 0.8387,
+            "frechet_m": 228.3
+          },
+          {
+            "i": 1,
+            "j": 13,
+            "jaccard": 0.95,
+            "frechet_m": 233.4
+          },
+          {
+            "i": 4,
+            "j": 5,
+            "jaccard": 0.8966,
+            "frechet_m": 159.2
+          },
+          {
+            "i": 4,
+            "j": 13,
+            "jaccard": 0.9153,
+            "frechet_m": 325.0
+          },
+          {
+            "i": 5,
+            "j": 13,
+            "jaccard": 0.8254,
+            "frechet_m": 233.4
+          }
+        ]
+      },
+      "BOTH": {
+        "n": 3,
+        "mean_frechet": 1104.8,
+        "min_frechet": 603.2,
+        "mean_jaccard": 0.2576,
+        "max_jaccard": 0.4286,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.4286,
+            "frechet_m": 603.2
+          },
+          {
+            "i": 0,
+            "j": 15,
+            "jaccard": 0.1684,
+            "frechet_m": 1498.0
+          },
+          {
+            "i": 1,
+            "j": 15,
+            "jaccard": 0.1758,
+            "frechet_m": 1213.1
+          }
+        ]
+      },
+      "frechet_contributed": false
+    },
+    {
+      "label": "mcr_short_ne",
+      "region": "greater_manchester",
+      "lat": 53.4808,
+      "lon": -2.2426,
+      "target_m": 1600,
+      "bearing": 40,
+      "rationale": "Short NE: tight grid, maximum parallel-street density",
+      "pool_size": 30,
+      "corridor_width_deg": 40.0,
+      "NO_FILTER": {
+        "n": 5,
+        "mean_frechet": 100.1,
+        "min_frechet": 76.5,
+        "mean_jaccard": 0.7672,
+        "max_jaccard": 0.9808,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.9808,
+            "frechet_m": 93.1
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.7586,
+            "frechet_m": 123.8
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.6452,
+            "frechet_m": 111.3
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.6557,
+            "frechet_m": 123.8
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.7458,
+            "frechet_m": 76.5
+          },
+          {
+            "i": 1,
+            "j": 3,
+            "jaccard": 0.6349,
+            "frechet_m": 97.0
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.6452,
+            "frechet_m": 97.0
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.8214,
+            "frechet_m": 97.0
+          },
+          {
+            "i": 2,
+            "j": 4,
+            "jaccard": 0.8036,
+            "frechet_m": 97.0
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "jaccard": 0.9804,
+            "frechet_m": 84.8
+          }
+        ]
+      },
+      "JACCARD_ONLY": {
+        "n": 2,
+        "mean_frechet": 431.8,
+        "min_frechet": 431.8,
+        "mean_jaccard": 0.16,
+        "max_jaccard": 0.16,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 28,
+            "jaccard": 0.16,
+            "frechet_m": 431.8
+          }
+        ]
+      },
+      "FRECHET_ONLY": {
+        "n": 3,
+        "mean_frechet": 326.1,
+        "min_frechet": 186.5,
+        "mean_jaccard": 0.2916,
+        "max_jaccard": 0.5286,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 21,
+            "jaccard": 0.5286,
+            "frechet_m": 186.5
+          },
+          {
+            "i": 0,
+            "j": 28,
+            "jaccard": 0.16,
+            "frechet_m": 431.8
+          },
+          {
+            "i": 21,
+            "j": 28,
+            "jaccard": 0.1863,
+            "frechet_m": 359.9
+          }
+        ]
+      },
+      "BOTH": {
+        "n": 2,
+        "mean_frechet": 431.8,
+        "min_frechet": 431.8,
+        "mean_jaccard": 0.16,
+        "max_jaccard": 0.16,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 28,
+            "jaccard": 0.16,
+            "frechet_m": 431.8
+          }
+        ]
+      },
+      "frechet_contributed": false
+    },
+    {
+      "label": "mcr_short_se",
+      "region": "greater_manchester",
+      "lat": 53.4808,
+      "lon": -2.2426,
+      "target_m": 1600,
+      "bearing": 140,
+      "rationale": "Short SE: Piccadilly / London Rd corridor",
+      "pool_size": 14,
+      "corridor_width_deg": 40.0,
+      "NO_FILTER": {
+        "n": 5,
+        "mean_frechet": 487.4,
+        "min_frechet": 48.8,
+        "mean_jaccard": 0.2518,
+        "max_jaccard": 0.9815,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.0168,
+            "frechet_m": 677.7
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.0167,
+            "frechet_m": 762.5
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.9815,
+            "frechet_m": 56.1
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.0171,
+            "frechet_m": 761.9
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.25,
+            "frechet_m": 185.1
+          },
+          {
+            "i": 1,
+            "j": 3,
+            "jaccard": 0.0169,
+            "frechet_m": 677.9
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.2571,
+            "frechet_m": 185.1
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.0168,
+            "frechet_m": 760.0
+          },
+          {
+            "i": 2,
+            "j": 4,
+            "jaccard": 0.9275,
+            "frechet_m": 48.8
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "jaccard": 0.0172,
+            "frechet_m": 758.7
+          }
+        ]
+      },
+      "JACCARD_ONLY": {
+        "n": 3,
+        "mean_frechet": 541.8,
+        "min_frechet": 185.1,
+        "mean_jaccard": 0.0945,
+        "max_jaccard": 0.25,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.0168,
+            "frechet_m": 677.7
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.0167,
+            "frechet_m": 762.5
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.25,
+            "frechet_m": 185.1
+          }
+        ]
+      },
+      "FRECHET_ONLY": {
+        "n": 4,
+        "mean_frechet": 533.8,
+        "min_frechet": 185.1,
+        "mean_jaccard": 0.1589,
+        "max_jaccard": 0.6377,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.0168,
+            "frechet_m": 677.7
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.0167,
+            "frechet_m": 762.5
+          },
+          {
+            "i": 0,
+            "j": 12,
+            "jaccard": 0.6377,
+            "frechet_m": 220.8
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.25,
+            "frechet_m": 185.1
+          },
+          {
+            "i": 1,
+            "j": 12,
+            "jaccard": 0.0161,
+            "frechet_m": 678.4
+          },
+          {
+            "i": 2,
+            "j": 12,
+            "jaccard": 0.016,
+            "frechet_m": 678.4
+          }
+        ]
+      },
+      "BOTH": {
+        "n": 3,
+        "mean_frechet": 541.8,
+        "min_frechet": 185.1,
+        "mean_jaccard": 0.0945,
+        "max_jaccard": 0.25,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.0168,
+            "frechet_m": 677.7
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.0167,
+            "frechet_m": 762.5
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.25,
+            "frechet_m": 185.1
+          }
+        ]
+      },
+      "frechet_contributed": false
+    },
+    {
+      "label": "liv_short_e",
+      "region": "merseyside",
+      "lat": 53.4084,
+      "lon": -2.9916,
+      "target_m": 1600,
+      "bearing": 90,
+      "rationale": "Short E: Liverpool grid, tight street spacing",
+      "pool_size": 30,
+      "corridor_width_deg": 40.0,
+      "NO_FILTER": {
+        "n": 5,
+        "mean_frechet": 196.3,
+        "min_frechet": 71.4,
+        "mean_jaccard": 0.5007,
+        "max_jaccard": 0.9808,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.2418,
+            "frechet_m": 250.9
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "jaccard": 0.234,
+            "frechet_m": 260.3
+          },
+          {
+            "i": 0,
+            "j": 3,
+            "jaccard": 0.2444,
+            "frechet_m": 250.9
+          },
+          {
+            "i": 0,
+            "j": 4,
+            "jaccard": 0.9091,
+            "frechet_m": 124.0
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "jaccard": 0.8136,
+            "frechet_m": 98.4
+          },
+          {
+            "i": 1,
+            "j": 3,
+            "jaccard": 0.9808,
+            "frechet_m": 71.4
+          },
+          {
+            "i": 1,
+            "j": 4,
+            "jaccard": 0.2316,
+            "frechet_m": 253.3
+          },
+          {
+            "i": 2,
+            "j": 3,
+            "jaccard": 0.8276,
+            "frechet_m": 141.5
+          },
+          {
+            "i": 2,
+            "j": 4,
+            "jaccard": 0.2903,
+            "frechet_m": 259.4
+          },
+          {
+            "i": 3,
+            "j": 4,
+            "jaccard": 0.234,
+            "frechet_m": 253.3
+          }
+        ]
+      },
+      "JACCARD_ONLY": {
+        "n": 4,
+        "mean_frechet": 416.6,
+        "min_frechet": 221.7,
+        "mean_jaccard": 0.1436,
+        "max_jaccard": 0.2418,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.2418,
+            "frechet_m": 250.9
+          },
+          {
+            "i": 0,
+            "j": 7,
+            "jaccard": 0.1905,
+            "frechet_m": 409.7
+          },
+          {
+            "i": 0,
+            "j": 26,
+            "jaccard": 0.1942,
+            "frechet_m": 554.9
+          },
+          {
+            "i": 1,
+            "j": 7,
+            "jaccard": 0.0,
+            "frechet_m": 425.4
+          },
+          {
+            "i": 1,
+            "j": 26,
+            "jaccard": 0.0,
+            "frechet_m": 637.1
+          },
+          {
+            "i": 7,
+            "j": 26,
+            "jaccard": 0.2353,
+            "frechet_m": 221.7
+          }
+        ]
+      },
+      "FRECHET_ONLY": {
+        "n": 5,
+        "mean_frechet": 299.1,
+        "min_frechet": 172.2,
+        "mean_jaccard": 0.3158,
+        "max_jaccard": 0.9455,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.2418,
+            "frechet_m": 250.9
+          },
+          {
+            "i": 0,
+            "j": 7,
+            "jaccard": 0.1905,
+            "frechet_m": 409.7
+          },
+          {
+            "i": 0,
+            "j": 10,
+            "jaccard": 0.6111,
+            "frechet_m": 194.9
+          },
+          {
+            "i": 0,
+            "j": 20,
+            "jaccard": 0.6377,
+            "frechet_m": 172.2
+          },
+          {
+            "i": 1,
+            "j": 7,
+            "jaccard": 0.0,
+            "frechet_m": 425.4
+          },
+          {
+            "i": 1,
+            "j": 10,
+            "jaccard": 0.0594,
+            "frechet_m": 250.9
+          },
+          {
+            "i": 1,
+            "j": 20,
+            "jaccard": 0.0612,
+            "frechet_m": 300.6
+          },
+          {
+            "i": 7,
+            "j": 10,
+            "jaccard": 0.202,
+            "frechet_m": 377.8
+          },
+          {
+            "i": 7,
+            "j": 20,
+            "jaccard": 0.2083,
+            "frechet_m": 377.8
+          },
+          {
+            "i": 10,
+            "j": 20,
+            "jaccard": 0.9455,
+            "frechet_m": 230.5
+          }
+        ]
+      },
+      "BOTH": {
+        "n": 4,
+        "mean_frechet": 416.6,
+        "min_frechet": 221.7,
+        "mean_jaccard": 0.1436,
+        "max_jaccard": 0.2418,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "jaccard": 0.2418,
+            "frechet_m": 250.9
+          },
+          {
+            "i": 0,
+            "j": 7,
+            "jaccard": 0.1905,
+            "frechet_m": 409.7
+          },
+          {
+            "i": 0,
+            "j": 26,
+            "jaccard": 0.1942,
+            "frechet_m": 554.9
+          },
+          {
+            "i": 1,
+            "j": 7,
+            "jaccard": 0.0,
+            "frechet_m": 425.4
+          },
+          {
+            "i": 1,
+            "j": 26,
+            "jaccard": 0.0,
+            "frechet_m": 637.1
+          },
+          {
+            "i": 7,
+            "j": 26,
+            "jaccard": 0.2353,
+            "frechet_m": 221.7
+          }
+        ]
+      },
+      "frechet_contributed": false
+    }
+  ]
+}

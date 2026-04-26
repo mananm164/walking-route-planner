@@ -1,0 +1,30 @@
+{
+  "name": "Route App Dev Container",
+  "dockerComposeFile": ["../docker-compose.dev.yml"],   // ← note the ../
+  "service": "backend",                                  // must match service name in compose
+  "workspaceFolder": "/app",                             // backend WORKDIR in your Dockerfile
+  "shutdownAction": "stopCompose",
+  "overrideCommand": false,
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "ms-python.black-formatter",
+        "ms-python.flake8",
+        "batisteo.vscode-django"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "/usr/local/bin/python",
+        "python.formatting.provider": "black",
+        "editor.formatOnSave": true
+      }
+    }
+  },
+
+  // Start all services so backend has db/redis available
+  "runServices": ["db", "redis", "backend", "frontend"],
+
+  "remoteUser": "root"
+}

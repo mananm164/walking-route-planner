@@ -1,0 +1,2660 @@
+{
+  "experiment": "01f_production_discovery_diversity",
+  "description": "Production discovery-mode diversity benchmark using category queries over cafes, restaurants and parks. This complements Experiment 01a, which isolates lower-level suggestion filters.",
+  "parameters": {
+    "k": 5,
+    "pace_m_per_min": 80.0,
+    "target_distances_m": [
+      2400,
+      4800,
+      8000
+    ],
+    "time_budgets_min": [
+      30.0,
+      60.0,
+      100.0
+    ],
+    "categories": [
+      "cafe",
+      "restaurant",
+      "park"
+    ],
+    "query_text": "cafes restaurants and parks near me"
+  },
+  "summary": {
+    "overall": {
+      "trials": 27,
+      "requested_routes": 135,
+      "returned_routes": 126,
+      "mean_routes_per_trial": 4.67,
+      "mean_route_yield": 0.933,
+      "mean_frechet_m": 1831.3,
+      "mean_min_frechet_m": 732.4,
+      "mean_deviation_pct": 25.05
+    },
+    "by_region": {
+      "cheshire": {
+        "trials": 9,
+        "returned_routes": 43,
+        "requested_routes": 45,
+        "mean_frechet_m": 2038.3,
+        "mean_route_yield": 0.956
+      },
+      "greater_manchester": {
+        "trials": 9,
+        "returned_routes": 39,
+        "requested_routes": 45,
+        "mean_frechet_m": 2151.9,
+        "mean_route_yield": 0.867
+      },
+      "merseyside": {
+        "trials": 9,
+        "returned_routes": 44,
+        "requested_routes": 45,
+        "mean_frechet_m": 1339.3,
+        "mean_route_yield": 0.978
+      }
+    },
+    "by_density": {
+      "dense": {
+        "trials": 9,
+        "returned_routes": 45,
+        "requested_routes": 45,
+        "mean_frechet_m": 1904.2,
+        "mean_route_yield": 1.0
+      },
+      "sparse": {
+        "trials": 9,
+        "returned_routes": 43,
+        "requested_routes": 45,
+        "mean_frechet_m": 1815.7,
+        "mean_route_yield": 0.956
+      },
+      "suburban": {
+        "trials": 9,
+        "returned_routes": 38,
+        "requested_routes": 45,
+        "mean_frechet_m": 1766.8,
+        "mean_route_yield": 0.844
+      }
+    },
+    "by_origin": {
+      "chester_centre": {
+        "trials": 3,
+        "returned_routes": 15,
+        "requested_routes": 15,
+        "mean_frechet_m": 2204.9,
+        "mean_route_yield": 1.0
+      },
+      "crosby_sparse": {
+        "trials": 3,
+        "returned_routes": 15,
+        "requested_routes": 15,
+        "mean_frechet_m": 1496.6,
+        "mean_route_yield": 1.0
+      },
+      "didsbury_suburban": {
+        "trials": 3,
+        "returned_routes": 9,
+        "requested_routes": 15,
+        "mean_frechet_m": 2380.2,
+        "mean_route_yield": 0.6
+      },
+      "liverpool_centre": {
+        "trials": 3,
+        "returned_routes": 15,
+        "requested_routes": 15,
+        "mean_frechet_m": 1464.2,
+        "mean_route_yield": 1.0
+      },
+      "manchester_piccadilly": {
+        "trials": 3,
+        "returned_routes": 15,
+        "requested_routes": 15,
+        "mean_frechet_m": 2043.6,
+        "mean_route_yield": 1.0
+      },
+      "tarporley_sparse": {
+        "trials": 3,
+        "returned_routes": 13,
+        "requested_routes": 15,
+        "mean_frechet_m": 1842.6,
+        "mean_route_yield": 0.867
+      },
+      "wavertree_suburban": {
+        "trials": 3,
+        "returned_routes": 14,
+        "requested_routes": 15,
+        "mean_frechet_m": 1057.2,
+        "mean_route_yield": 0.933
+      },
+      "wilmslow_suburban": {
+        "trials": 3,
+        "returned_routes": 15,
+        "requested_routes": 15,
+        "mean_frechet_m": 2067.5,
+        "mean_route_yield": 1.0
+      },
+      "worsley_sparse": {
+        "trials": 3,
+        "returned_routes": 15,
+        "requested_routes": 15,
+        "mean_frechet_m": 2108.0,
+        "mean_route_yield": 1.0
+      }
+    }
+  },
+  "comparison_baseline_exp01a_full": {
+    "source": "/app/api/experiments/results/exp_01_diversity_ablation.json",
+    "note": "Baseline is Experiment 01a FULL, which replicates the views_suggest non-loop diversity pipeline rather than production discovery mode.",
+    "returned_routes": 120,
+    "requested_routes": 135,
+    "mean_routes_per_trial": 4.44,
+    "mean_frechet_m": 5160.7
+  },
+  "trials": [
+    {
+      "trial": "manchester_piccadilly_2400m",
+      "origin": {
+        "label": "manchester_piccadilly",
+        "region": "greater_manchester",
+        "density_class": "dense",
+        "lat": 53.4808,
+        "lon": -2.2426
+      },
+      "target_distance_m": 2400,
+      "time_budget_min": 30.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 3.59,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 895.4,
+      "min_frechet_m": 111.0,
+      "max_frechet_m": 1202.2,
+      "mean_length_m": 2901.3,
+      "mean_deviation_pct": 20.89,
+      "mean_diversity_score": 0.39,
+      "mean_poi_score": 83.4,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 1127.9
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 1127.9
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 1183.8
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 1202.2
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 1056.9
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 1159.7
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 1178.0
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 396.7
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 410.2
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 111.0
+        }
+      ]
+    },
+    {
+      "trial": "manchester_piccadilly_4800m",
+      "origin": {
+        "label": "manchester_piccadilly",
+        "region": "greater_manchester",
+        "density_class": "dense",
+        "lat": 53.4808,
+        "lon": -2.2426
+      },
+      "target_distance_m": 4800,
+      "time_budget_min": 60.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.902,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 2052.9,
+      "min_frechet_m": 934.3,
+      "max_frechet_m": 2567.0,
+      "mean_length_m": 5789.3,
+      "mean_deviation_pct": 20.61,
+      "mean_diversity_score": 0.5,
+      "mean_poi_score": 83.6,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 2067.0
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 2567.0
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 2267.2
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 2567.0
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 2345.3
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 958.1
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 2345.3
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 2258.5
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 934.3
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 2219.8
+        }
+      ]
+    },
+    {
+      "trial": "manchester_piccadilly_8000m",
+      "origin": {
+        "label": "manchester_piccadilly",
+        "region": "greater_manchester",
+        "density_class": "dense",
+        "lat": 53.4808,
+        "lon": -2.2426
+      },
+      "target_distance_m": 8000,
+      "time_budget_min": 100.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.975,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 3182.4,
+      "min_frechet_m": 1899.1,
+      "max_frechet_m": 4331.7,
+      "mean_length_m": 9329.7,
+      "mean_deviation_pct": 16.62,
+      "mean_diversity_score": 0.66,
+      "mean_poi_score": 82.8,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 3391.5
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 1899.1
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 4331.7
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 2117.6
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 2162.7
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 4081.0
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 4014.4
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 3662.9
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 2811.6
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 3351.1
+        }
+      ]
+    },
+    {
+      "trial": "didsbury_suburban_2400m",
+      "origin": {
+        "label": "didsbury_suburban",
+        "region": "greater_manchester",
+        "density_class": "suburban",
+        "lat": 53.4115,
+        "lon": -2.2184
+      },
+      "target_distance_m": 2400,
+      "time_budget_min": 30.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 1.04,
+      "n_routes": 1,
+      "route_yield": 0.2,
+      "mean_frechet_m": null,
+      "min_frechet_m": null,
+      "max_frechet_m": null,
+      "mean_length_m": 3537.4,
+      "mean_deviation_pct": 47.39,
+      "mean_diversity_score": null,
+      "mean_poi_score": 82,
+      "pairwise_details": []
+    },
+    {
+      "trial": "didsbury_suburban_4800m",
+      "origin": {
+        "label": "didsbury_suburban",
+        "region": "greater_manchester",
+        "density_class": "suburban",
+        "lat": 53.4115,
+        "lon": -2.2184
+      },
+      "target_distance_m": 4800,
+      "time_budget_min": 60.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 1.073,
+      "n_routes": 3,
+      "route_yield": 0.6,
+      "mean_frechet_m": 2230.0,
+      "min_frechet_m": 2048.3,
+      "max_frechet_m": 2423.6,
+      "mean_length_m": 6196.8,
+      "mean_deviation_pct": 29.1,
+      "mean_diversity_score": null,
+      "mean_poi_score": 81,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 2423.6
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 2218.1
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 2048.3
+        }
+      ]
+    },
+    {
+      "trial": "didsbury_suburban_8000m",
+      "origin": {
+        "label": "didsbury_suburban",
+        "region": "greater_manchester",
+        "density_class": "suburban",
+        "lat": 53.4115,
+        "lon": -2.2184
+      },
+      "target_distance_m": 8000,
+      "time_budget_min": 100.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 1.304,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 2530.5,
+      "min_frechet_m": 331.7,
+      "max_frechet_m": 3808.6,
+      "mean_length_m": 9563.1,
+      "mean_deviation_pct": 19.54,
+      "mean_diversity_score": 0.481,
+      "mean_poi_score": 83.8,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 1663.1
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 3588.5
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 3808.6
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 3591.5
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 3416.4
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 3725.9
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 3416.4
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 890.1
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 873.0
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 331.7
+        }
+      ]
+    },
+    {
+      "trial": "worsley_sparse_2400m",
+      "origin": {
+        "label": "worsley_sparse",
+        "region": "greater_manchester",
+        "density_class": "sparse",
+        "lat": 53.5029,
+        "lon": -2.3884
+      },
+      "target_distance_m": 2400,
+      "time_budget_min": 30.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 1.097,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 974.7,
+      "min_frechet_m": 622.0,
+      "max_frechet_m": 1270.6,
+      "mean_length_m": 2826.2,
+      "mean_deviation_pct": 34.07,
+      "mean_diversity_score": 0.418,
+      "mean_poi_score": 75,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 622.0
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 622.0
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 1152.9
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 1171.4
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 622.0
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 1239.4
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 1270.6
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 971.5
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 1030.0
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 1045.0
+        }
+      ]
+    },
+    {
+      "trial": "worsley_sparse_4800m",
+      "origin": {
+        "label": "worsley_sparse",
+        "region": "greater_manchester",
+        "density_class": "sparse",
+        "lat": 53.5029,
+        "lon": -2.3884
+      },
+      "target_distance_m": 4800,
+      "time_budget_min": 60.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 1.155,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 1902.4,
+      "min_frechet_m": 264.7,
+      "max_frechet_m": 2601.6,
+      "mean_length_m": 5917.8,
+      "mean_deviation_pct": 23.29,
+      "mean_diversity_score": 0.432,
+      "mean_poi_score": 81,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 2430.2
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 2537.0
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 2601.6
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 2235.3
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 884.4
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 830.1
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 2143.0
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 264.7
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 2516.5
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 2581.6
+        }
+      ]
+    },
+    {
+      "trial": "worsley_sparse_8000m",
+      "origin": {
+        "label": "worsley_sparse",
+        "region": "greater_manchester",
+        "density_class": "sparse",
+        "lat": 53.5029,
+        "lon": -2.3884
+      },
+      "target_distance_m": 8000,
+      "time_budget_min": 100.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 1.069,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 3446.9,
+      "min_frechet_m": 894.6,
+      "max_frechet_m": 4247.8,
+      "mean_length_m": 9603.0,
+      "mean_deviation_pct": 20.11,
+      "mean_diversity_score": 0.567,
+      "mean_poi_score": 80.6,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 3531.7
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 3787.9
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 4123.8
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 3039.4
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 4247.8
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 4131.6
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 3640.1
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 3540.7
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 894.6
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 3531.7
+        }
+      ]
+    },
+    {
+      "trial": "liverpool_centre_2400m",
+      "origin": {
+        "label": "liverpool_centre",
+        "region": "merseyside",
+        "density_class": "dense",
+        "lat": 53.4084,
+        "lon": -2.9916
+      },
+      "target_distance_m": 2400,
+      "time_budget_min": 30.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 1.133,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 579.5,
+      "min_frechet_m": 271.9,
+      "max_frechet_m": 871.2,
+      "mean_length_m": 2744.2,
+      "mean_deviation_pct": 14.78,
+      "mean_diversity_score": 0.38,
+      "mean_poi_score": 82,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 518.5
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 688.5
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 871.2
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 808.0
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 581.2
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 732.8
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 682.3
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 271.9
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 328.2
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 312.7
+        }
+      ]
+    },
+    {
+      "trial": "liverpool_centre_4800m",
+      "origin": {
+        "label": "liverpool_centre",
+        "region": "merseyside",
+        "density_class": "dense",
+        "lat": 53.4084,
+        "lon": -2.9916
+      },
+      "target_distance_m": 4800,
+      "time_budget_min": 60.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.328,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 1612.2,
+      "min_frechet_m": 205.6,
+      "max_frechet_m": 2275.5,
+      "mean_length_m": 4531.2,
+      "mean_deviation_pct": 16.88,
+      "mean_diversity_score": 0.441,
+      "mean_poi_score": 80.6,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 2275.5
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 2275.5
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 1609.0
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 2275.5
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 205.6
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 1617.6
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 1524.1
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 1617.6
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 1526.7
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 1195.3
+        }
+      ]
+    },
+    {
+      "trial": "liverpool_centre_8000m",
+      "origin": {
+        "label": "liverpool_centre",
+        "region": "merseyside",
+        "density_class": "dense",
+        "lat": 53.4084,
+        "lon": -2.9916
+      },
+      "target_distance_m": 8000,
+      "time_budget_min": 100.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.371,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 2201.0,
+      "min_frechet_m": 517.7,
+      "max_frechet_m": 3827.5,
+      "mean_length_m": 8679.2,
+      "mean_deviation_pct": 22.51,
+      "mean_diversity_score": 0.477,
+      "mean_poi_score": 82.6,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 3827.5
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 3346.4
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 3701.4
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 3638.0
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 841.7
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 1154.8
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 1363.0
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 1751.1
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 1867.9
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 517.7
+        }
+      ]
+    },
+    {
+      "trial": "wavertree_suburban_2400m",
+      "origin": {
+        "label": "wavertree_suburban",
+        "region": "merseyside",
+        "density_class": "suburban",
+        "lat": 53.405,
+        "lon": -2.931
+      },
+      "target_distance_m": 2400,
+      "time_budget_min": 30.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.324,
+      "n_routes": 4,
+      "route_yield": 0.8,
+      "mean_frechet_m": 569.1,
+      "min_frechet_m": 197.8,
+      "max_frechet_m": 786.5,
+      "mean_length_m": 3564.4,
+      "mean_deviation_pct": 48.52,
+      "mean_diversity_score": null,
+      "mean_poi_score": 80.75,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 197.8
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 786.5
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 428.0
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 786.0
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 429.5
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 786.5
+        }
+      ]
+    },
+    {
+      "trial": "wavertree_suburban_4800m",
+      "origin": {
+        "label": "wavertree_suburban",
+        "region": "merseyside",
+        "density_class": "suburban",
+        "lat": 53.405,
+        "lon": -2.931
+      },
+      "target_distance_m": 4800,
+      "time_budget_min": 60.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.379,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 1508.0,
+      "min_frechet_m": 381.8,
+      "max_frechet_m": 2891.3,
+      "mean_length_m": 6385.0,
+      "mean_deviation_pct": 33.02,
+      "mean_diversity_score": 0.438,
+      "mean_poi_score": 83.2,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 2708.0
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 2891.3
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 2792.6
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 2891.3
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 680.1
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 859.3
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 604.5
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 762.8
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 381.8
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 508.3
+        }
+      ]
+    },
+    {
+      "trial": "wavertree_suburban_8000m",
+      "origin": {
+        "label": "wavertree_suburban",
+        "region": "merseyside",
+        "density_class": "suburban",
+        "lat": 53.405,
+        "lon": -2.931
+      },
+      "target_distance_m": 8000,
+      "time_budget_min": 100.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.42,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 1094.4,
+      "min_frechet_m": 272.1,
+      "max_frechet_m": 1678.4,
+      "mean_length_m": 8826.2,
+      "mean_deviation_pct": 10.33,
+      "mean_diversity_score": 0.378,
+      "mean_poi_score": 83.2,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 633.5
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 1559.4
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 1375.9
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 1414.2
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 1678.4
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 1504.3
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 1549.2
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 401.9
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 554.9
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 272.1
+        }
+      ]
+    },
+    {
+      "trial": "crosby_sparse_2400m",
+      "origin": {
+        "label": "crosby_sparse",
+        "region": "merseyside",
+        "density_class": "sparse",
+        "lat": 53.477,
+        "lon": -3.033
+      },
+      "target_distance_m": 2400,
+      "time_budget_min": 30.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.354,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 769.4,
+      "min_frechet_m": 225.6,
+      "max_frechet_m": 1215.3,
+      "mean_length_m": 3069.6,
+      "mean_deviation_pct": 30.0,
+      "mean_diversity_score": 0.457,
+      "mean_poi_score": 78.2,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 346.6
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 987.2
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 377.3
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 895.8
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 998.7
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 225.6
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 909.8
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 1215.3
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 681.9
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 1056.2
+        }
+      ]
+    },
+    {
+      "trial": "crosby_sparse_4800m",
+      "origin": {
+        "label": "crosby_sparse",
+        "region": "merseyside",
+        "density_class": "sparse",
+        "lat": 53.477,
+        "lon": -3.033
+      },
+      "target_distance_m": 4800,
+      "time_budget_min": 60.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.353,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 1841.4,
+      "min_frechet_m": 881.3,
+      "max_frechet_m": 2709.1,
+      "mean_length_m": 5597.0,
+      "mean_deviation_pct": 16.6,
+      "mean_diversity_score": 0.539,
+      "mean_poi_score": 78.6,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 1562.9
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 2129.1
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 2709.1
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 2454.1
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 1266.2
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 2163.6
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 2020.8
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 1442.7
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 1784.5
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 881.3
+        }
+      ]
+    },
+    {
+      "trial": "crosby_sparse_8000m",
+      "origin": {
+        "label": "crosby_sparse",
+        "region": "merseyside",
+        "density_class": "sparse",
+        "lat": 53.477,
+        "lon": -3.033
+      },
+      "target_distance_m": 8000,
+      "time_budget_min": 100.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.399,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 1879.1,
+      "min_frechet_m": 454.4,
+      "max_frechet_m": 3895.3,
+      "mean_length_m": 9484.7,
+      "mean_deviation_pct": 18.56,
+      "mean_diversity_score": 0.484,
+      "mean_poi_score": 81.2,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 3507.1
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 3895.3
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 3583.9
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 3357.9
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 948.9
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 915.6
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 948.9
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 579.5
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 599.3
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 454.4
+        }
+      ]
+    },
+    {
+      "trial": "chester_centre_2400m",
+      "origin": {
+        "label": "chester_centre",
+        "region": "cheshire",
+        "density_class": "dense",
+        "lat": 53.1905,
+        "lon": -2.891
+      },
+      "target_distance_m": 2400,
+      "time_budget_min": 30.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 2.555,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 1054.7,
+      "min_frechet_m": 419.7,
+      "max_frechet_m": 1305.8,
+      "mean_length_m": 3033.6,
+      "mean_deviation_pct": 26.4,
+      "mean_diversity_score": 0.451,
+      "mean_poi_score": 79.6,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 1305.8
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 1305.8
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 1305.8
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 1305.8
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 1244.0
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 1244.0
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 1011.9
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 513.7
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 419.7
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 890.9
+        }
+      ]
+    },
+    {
+      "trial": "chester_centre_4800m",
+      "origin": {
+        "label": "chester_centre",
+        "region": "cheshire",
+        "density_class": "dense",
+        "lat": 53.1905,
+        "lon": -2.891
+      },
+      "target_distance_m": 4800,
+      "time_budget_min": 60.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.837,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 1925.8,
+      "min_frechet_m": 682.5,
+      "max_frechet_m": 2525.9,
+      "mean_length_m": 6249.5,
+      "mean_deviation_pct": 30.2,
+      "mean_diversity_score": 0.537,
+      "mean_poi_score": 79.2,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 2525.9
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 2525.9
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 2097.1
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 2127.8
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 1518.9
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 2489.9
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 2136.2
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 1565.4
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 1588.5
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 682.5
+        }
+      ]
+    },
+    {
+      "trial": "chester_centre_8000m",
+      "origin": {
+        "label": "chester_centre",
+        "region": "cheshire",
+        "density_class": "dense",
+        "lat": 53.1905,
+        "lon": -2.891
+      },
+      "target_distance_m": 8000,
+      "time_budget_min": 100.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.915,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 3634.2,
+      "min_frechet_m": 2623.0,
+      "max_frechet_m": 4373.7,
+      "mean_length_m": 10022.8,
+      "mean_deviation_pct": 25.28,
+      "mean_diversity_score": 0.574,
+      "mean_poi_score": 82.2,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 3252.3
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 3740.3
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 4373.7
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 3482.4
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 3861.1
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 4373.7
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 3861.1
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 2623.0
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 2855.0
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 3919.8
+        }
+      ]
+    },
+    {
+      "trial": "wilmslow_suburban_2400m",
+      "origin": {
+        "label": "wilmslow_suburban",
+        "region": "cheshire",
+        "density_class": "suburban",
+        "lat": 53.329,
+        "lon": -2.231
+      },
+      "target_distance_m": 2400,
+      "time_budget_min": 30.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.842,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 769.9,
+      "min_frechet_m": 369.4,
+      "max_frechet_m": 1215.4,
+      "mean_length_m": 2859.9,
+      "mean_deviation_pct": 19.16,
+      "mean_diversity_score": 0.422,
+      "mean_poi_score": 76.6,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 456.5
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 369.4
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 549.7
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 1215.4
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 373.5
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 815.2
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 1039.1
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 749.7
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 1140.8
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 990.0
+        }
+      ]
+    },
+    {
+      "trial": "wilmslow_suburban_4800m",
+      "origin": {
+        "label": "wilmslow_suburban",
+        "region": "cheshire",
+        "density_class": "suburban",
+        "lat": 53.329,
+        "lon": -2.231
+      },
+      "target_distance_m": 4800,
+      "time_budget_min": 60.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.809,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 2272.2,
+      "min_frechet_m": 1400.6,
+      "max_frechet_m": 2817.9,
+      "mean_length_m": 6548.5,
+      "mean_deviation_pct": 36.43,
+      "mean_diversity_score": 0.611,
+      "mean_poi_score": 79,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 1710.0
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 1725.5
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 2617.2
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 2151.9
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 1400.6
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 2617.2
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 2496.6
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 2817.9
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 2817.9
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 2366.8
+        }
+      ]
+    },
+    {
+      "trial": "wilmslow_suburban_8000m",
+      "origin": {
+        "label": "wilmslow_suburban",
+        "region": "cheshire",
+        "density_class": "suburban",
+        "lat": 53.329,
+        "lon": -2.231
+      },
+      "target_distance_m": 8000,
+      "time_budget_min": 100.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.897,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 3160.4,
+      "min_frechet_m": 980.0,
+      "max_frechet_m": 4240.2,
+      "mean_length_m": 9759.6,
+      "mean_deviation_pct": 21.99,
+      "mean_diversity_score": 0.617,
+      "mean_poi_score": 80.8,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 3679.5
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 4029.0
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 3229.3
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 3203.2
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 4240.2
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 4110.0
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 4126.4
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 1978.0
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 2028.5
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 980.0
+        }
+      ]
+    },
+    {
+      "trial": "tarporley_sparse_2400m",
+      "origin": {
+        "label": "tarporley_sparse",
+        "region": "cheshire",
+        "density_class": "sparse",
+        "lat": 53.168,
+        "lon": -2.66
+      },
+      "target_distance_m": 2400,
+      "time_budget_min": 30.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.407,
+      "n_routes": 3,
+      "route_yield": 0.6,
+      "mean_frechet_m": 611.5,
+      "min_frechet_m": 302.9,
+      "max_frechet_m": 770.9,
+      "mean_length_m": 2389.3,
+      "mean_deviation_pct": 11.0,
+      "mean_diversity_score": null,
+      "mean_poi_score": 78,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 770.9
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 760.8
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 302.9
+        }
+      ]
+    },
+    {
+      "trial": "tarporley_sparse_4800m",
+      "origin": {
+        "label": "tarporley_sparse",
+        "region": "cheshire",
+        "density_class": "sparse",
+        "lat": 53.168,
+        "lon": -2.66
+      },
+      "target_distance_m": 4800,
+      "time_budget_min": 60.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.499,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 1475.1,
+      "min_frechet_m": 246.9,
+      "max_frechet_m": 2480.5,
+      "mean_length_m": 4408.0,
+      "mean_deviation_pct": 29.65,
+      "mean_diversity_score": null,
+      "mean_poi_score": 73.4,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 2480.5
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 2470.7
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 2470.7
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 2480.5
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 821.3
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 822.7
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 1356.6
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 246.9
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 800.4
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 800.4
+        }
+      ]
+    },
+    {
+      "trial": "tarporley_sparse_8000m",
+      "origin": {
+        "label": "tarporley_sparse",
+        "region": "cheshire",
+        "density_class": "sparse",
+        "lat": 53.168,
+        "lon": -2.66
+      },
+      "target_distance_m": 8000,
+      "time_budget_min": 100.0,
+      "query_text": "cafes restaurants and parks near me",
+      "categories": [
+        "cafe",
+        "restaurant",
+        "park"
+      ],
+      "elapsed_s": 0.71,
+      "n_routes": 5,
+      "route_yield": 1.0,
+      "mean_frechet_m": 3441.1,
+      "min_frechet_m": 1502.8,
+      "max_frechet_m": 4661.6,
+      "mean_length_m": 10665.5,
+      "mean_deviation_pct": 33.32,
+      "mean_diversity_score": 0.618,
+      "mean_poi_score": 79.4,
+      "pairwise_details": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "frechet_m": 4610.5
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "frechet_m": 4661.6
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "frechet_m": 4355.5
+        },
+        {
+          "pair": [
+            0,
+            4
+          ],
+          "frechet_m": 3626.4
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "frechet_m": 3728.2
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "frechet_m": 4522.5
+        },
+        {
+          "pair": [
+            1,
+            4
+          ],
+          "frechet_m": 3665.0
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "frechet_m": 2051.8
+        },
+        {
+          "pair": [
+            2,
+            4
+          ],
+          "frechet_m": 1686.3
+        },
+        {
+          "pair": [
+            3,
+            4
+          ],
+          "frechet_m": 1502.8
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+djangorestframework-gis
+gtfs-kit==5.1.0
+geopandas==0.13.2
+shapely==2.0.2
+django-redis==5.4.0
+redis==5.0.1
+googlemaps==4.10.0
+# JWT Authentication
+djangorestframework-simplejwt==5.3.1
+
+# CORS headers (if not already present)
+django-cors-headers==4.3.1
+
+scipy
+
+sentence-transformers>=2.2.0
+

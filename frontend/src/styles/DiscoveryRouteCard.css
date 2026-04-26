@@ -1,0 +1,362 @@
+/* DiscoveryRouteCard.css */
+
+.discovery-route-card {
+  background: white;
+  border: 2px solid #E0E0E0;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.discovery-route-card:hover {
+  border-color: #4A90E2;
+  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.15);
+  transform: translateY(-2px);
+}
+
+.discovery-route-card.selected {
+  border-color: #4A90E2;
+  background: #F0F7FF;
+  box-shadow: 0 4px 12px rgba(74, 144, 226, 0.2);
+}
+
+/* Header */
+.discovery-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.route-type-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: #F5F5F5;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.route-type-icon {
+  font-size: 14px;
+}
+
+.route-type-label {
+  color: #666;
+}
+
+.route-score {
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.score-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #4A90E2;
+}
+
+.score-label {
+  font-size: 11px;
+  color: #999;
+}
+
+/* Body */
+.discovery-card-body {
+  margin-bottom: 12px;
+}
+
+.route-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 10px 0;
+  line-height: 1.4;
+}
+
+.route-stats {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+}
+
+.stat-icon {
+  font-size: 14px;
+}
+
+.stat-value {
+  font-weight: 600;
+  color: #333;
+}
+
+.stat-divider {
+  color: #CCC;
+  font-size: 12px;
+}
+
+/* POI Lists */
+.route-pois-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.poi-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: white;
+  border: 1px solid #E0E0E0;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.poi-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background: #4A90E2;
+  color: white;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.poi-name {
+  font-weight: 500;
+  color: #333;
+}
+
+/* POIs Along Route */
+.pois-along-route {
+  padding: 10px;
+  background: #F9F9F9;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.pois-along-label {
+  font-size: 12px;
+  color: #666;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.pois-along-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.poi-along-name {
+  font-size: 11px;
+  padding: 4px 8px;
+  background: white;
+  border: 1px solid #E0E0E0;
+  border-radius: 12px;
+  color: #666;
+}
+
+.poi-along-more {
+  font-size: 11px;
+  padding: 4px 8px;
+  background: #4A90E2;
+  color: white;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+/* Footer */
+.discovery-card-footer {
+  border-top: 1px solid #F0F0F0;
+  padding-top: 12px;
+}
+
+.view-route-btn {
+  width: 100%;
+  padding: 10px;
+  background: #4A90E2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.view-route-btn:hover {
+  background: #357ABD;
+}
+
+.discovery-route-card.selected .view-route-btn {
+  background: #357ABD;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .discovery-route-card {
+    padding: 14px;
+  }
+
+  .route-title {
+    font-size: 15px;
+  }
+
+  .route-stats {
+    font-size: 13px;
+  }
+}
+/* One-way indicator */
+.one-way-indicator {
+  margin: 8px 0 4px;
+}
+
+.one-way-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  background: #FFF3E0;
+  color: #E65100;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 500;
+  border: 1px solid #FFCC80;
+}
+
+/* Waterway coverage bar */
+.waterway-coverage {
+  margin: 8px 0 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.waterway-bar-track {
+  flex: 1;
+  height: 6px;
+  background: #E3F2FD;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.waterway-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #1976D2, #42A5F5);
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.waterway-bar-label {
+  font-size: 11px;
+  color: #1976D2;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Transit leg details */
+.transit-legs {
+  margin: 10px 0 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.transit-leg-detail {
+  background: #F0F7FF;
+  border: 1px solid #BBDEFB;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12px;
+}
+
+.transit-leg-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+}
+
+.transit-route-badge {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  background: #1976D2;
+  color: white;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-weight: 700;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.transit-route-number {
+  font-size: 12px;
+}
+
+.transit-route-name {
+  color: #1565C0;
+  font-weight: 500;
+  font-size: 11px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.transit-stops {
+  color: #37474F;
+  margin-bottom: 4px;
+  font-size: 11px;
+}
+
+.transit-stop {
+  font-weight: 500;
+}
+
+.transit-arrow {
+  color: #90A4AE;
+}
+
+.transit-meta {
+  display: flex;
+  gap: 8px;
+  color: #546E7A;
+  font-size: 11px;
+}
+
+.transit-time {
+  font-weight: 500;
+  color: #1976D2;
+}
+
+.transit-stops-count {
+  color: #78909C;
+}
+
+.transit-duration {
+  color: #78909C;
+}
+
+.transit-headsign {
+  color: #78909C;
+  font-size: 10px;
+  font-style: italic;
+  margin-top: 2px;
+}

@@ -1,0 +1,68 @@
+/* App.css – minimal layout */
+html, body, #root { height: 100%; margin: 0; }
+
+.app {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  height: 100vh;
+}
+
+.sidebar {
+  padding: 12px;
+  border-right: 1px solid #e5e5e5;
+  overflow: auto;
+  background: #fff;
+}
+
+.map-wrap {
+  position: relative;
+  height: 100%;
+  background: #eaeaea;
+}
+
+.map {
+  position: absolute;
+  inset: 0;   /* make the map fill its parent */
+}
+
+.filters label { display:block; margin: 8px 0; }
+.hint { font-size: 12px; color: #666; }
+
+/* Layout */
+.layout { display: grid; grid-template-columns: 320px 1fr; height: 100vh; }
+.sidebar { overflow: auto; border-right: 1px solid #e5e7eb; padding: 12px; }
+.map-wrap { position: relative; }
+
+/* Panel */
+.panel-title { margin: 4px 0 12px; }
+.field { margin: 10px 0; }
+.label { font-weight: 600; margin-right: 8px; }
+.input { width: 100%; padding: 8px; border: 1px solid #d1d5db; border-radius: 6px; }
+.btn { padding: 8px 10px; border-radius: 6px; border: 1px solid #d1d5db; background: #fff; cursor: pointer; }
+.btn.primary { background: #2563eb; border-color: #2563eb; color: white; }
+.btn.subtle { font-size: 12px; padding: 4px 8px; margin-left: auto; }
+.btn.link { border: none; background: transparent; text-decoration: underline; padding: 0; }
+.btn.link.danger { color: #b91c1c; }
+.row { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.muted { color: #6b7280; }
+.small { font-size: 12px; }
+.mt-2 { margin-top: 8px; }
+.error { color: #b91c1c; }
+
+/* Start picker */
+.start-picker { position: relative; }
+.suggestions {
+  position: absolute; z-index: 1000; left: 0; right: 0; max-height: 220px;
+  overflow: auto; background: white; border: 1px solid #d1d5db; border-radius: 6px; margin-top: 4px;
+}
+.suggestions li { list-style: none; border-bottom: 1px solid #f1f5f9; }
+.suggestions li:last-child { border-bottom: none; }
+.suggestions button { width: 100%; text-align: left; padding: 8px; background: transparent; border: none; cursor: pointer; }
+.suggestions .title { font-size: 14px; }
+
+/* Map overlay control */
+.map-ui.top-left {
+  position: absolute; top: 12px; left: 12px;
+  display: flex; flex-direction: column; gap: 6px;
+  z-index: 500;
+}

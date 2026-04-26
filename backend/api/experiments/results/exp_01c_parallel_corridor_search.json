@@ -1,0 +1,714 @@
+{
+  "experiment": "exp_01c_parallel_corridor_search",
+  "description": "Searches for route pairs where Jaccard similarity is low (routes share few edges) but Fr\u00e9chet distance is also low (routes trace geometrically similar corridors). These Q1 pairs represent the parallel-corridor failure mode that Fr\u00e9chet is designed to catch but Jaccard cannot detect.",
+  "parameters": {
+    "jaccard_low_threshold": 0.1,
+    "frechet_thresholds_m": [
+      50,
+      100,
+      150,
+      250,
+      500
+    ],
+    "production_threshold_m": 150,
+    "pool_size": 50
+  },
+  "quadrant_definitions": {
+    "Q1": "low Jaccard + low Fr\u00e9chet \u2014 parallel corridor (Fr\u00e9chet catches, Jaccard misses)",
+    "Q2": "low Jaccard + high Fr\u00e9chet \u2014 genuinely diverse (both filters agree: accept)",
+    "Q3": "high Jaccard + low Fr\u00e9chet \u2014 overlapping + similar (both filters would reject)",
+    "Q4": "high Jaccard + high Fr\u00e9chet \u2014 edge overlap but spatially different"
+  },
+  "origins": [
+    {
+      "origin": "manchester_piccadilly",
+      "region": "greater_manchester",
+      "lat": 53.4808,
+      "lon": -2.2426,
+      "target_m": 2400,
+      "rationale": "Dense Victorian grid \u2014 parallel N-S streets (Oldham St/Lever St corridor)",
+      "pool_size": 19,
+      "n_pairs": 171,
+      "low_jac_pairs": 119,
+      "threshold_breakdown": {
+        "50": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 119,
+            "Q3_overlapping_similar": 0,
+            "Q4_overlap_different_shape": 52
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "100": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 119,
+            "Q3_overlapping_similar": 19,
+            "Q4_overlap_different_shape": 33
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "150": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 119,
+            "Q3_overlapping_similar": 33,
+            "Q4_overlap_different_shape": 19
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "250": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 119,
+            "Q3_overlapping_similar": 52,
+            "Q4_overlap_different_shape": 0
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "500": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 119,
+            "Q3_overlapping_similar": 52,
+            "Q4_overlap_different_shape": 0
+          },
+          "q1_found": 0,
+          "best_q1": []
+        }
+      },
+      "saved_examples": []
+    },
+    {
+      "origin": "manchester_deansgate",
+      "region": "greater_manchester",
+      "lat": 53.477,
+      "lon": -2.249,
+      "target_m": 3200,
+      "rationale": "Canal/river chokepoint \u2014 routes funnelled into same spatial band",
+      "pool_size": 41,
+      "n_pairs": 820,
+      "low_jac_pairs": 431,
+      "threshold_breakdown": {
+        "50": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 431,
+            "Q3_overlapping_similar": 28,
+            "Q4_overlap_different_shape": 361
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "100": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 431,
+            "Q3_overlapping_similar": 76,
+            "Q4_overlap_different_shape": 313
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "150": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 431,
+            "Q3_overlapping_similar": 144,
+            "Q4_overlap_different_shape": 245
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "250": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 431,
+            "Q3_overlapping_similar": 177,
+            "Q4_overlap_different_shape": 212
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "500": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 431,
+            "Q3_overlapping_similar": 320,
+            "Q4_overlap_different_shape": 69
+          },
+          "q1_found": 0,
+          "best_q1": []
+        }
+      },
+      "saved_examples": []
+    },
+    {
+      "origin": "salford_mediacity",
+      "region": "greater_manchester",
+      "lat": 53.4727,
+      "lon": -2.2984,
+      "target_m": 3200,
+      "rationale": "Canal corridor \u2014 Bridgewater Way forces route clustering",
+      "pool_size": 7,
+      "n_pairs": 21,
+      "low_jac_pairs": 0,
+      "threshold_breakdown": {
+        "50": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 0,
+            "Q3_overlapping_similar": 10,
+            "Q4_overlap_different_shape": 11
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "100": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 0,
+            "Q3_overlapping_similar": 15,
+            "Q4_overlap_different_shape": 6
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "150": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 0,
+            "Q3_overlapping_similar": 20,
+            "Q4_overlap_different_shape": 1
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "250": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 0,
+            "Q3_overlapping_similar": 21,
+            "Q4_overlap_different_shape": 0
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "500": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 0,
+            "Q3_overlapping_similar": 21,
+            "Q4_overlap_different_shape": 0
+          },
+          "q1_found": 0,
+          "best_q1": []
+        }
+      },
+      "saved_examples": []
+    },
+    {
+      "origin": "liverpool_centre",
+      "region": "merseyside",
+      "lat": 53.4084,
+      "lon": -2.9916,
+      "target_m": 2400,
+      "rationale": "Liverpool grid \u2014 tight street spacing, high candidate density",
+      "pool_size": 42,
+      "n_pairs": 861,
+      "low_jac_pairs": 370,
+      "threshold_breakdown": {
+        "50": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 370,
+            "Q3_overlapping_similar": 10,
+            "Q4_overlap_different_shape": 481
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "100": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 370,
+            "Q3_overlapping_similar": 49,
+            "Q4_overlap_different_shape": 442
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "150": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 370,
+            "Q3_overlapping_similar": 99,
+            "Q4_overlap_different_shape": 392
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "250": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 370,
+            "Q3_overlapping_similar": 208,
+            "Q4_overlap_different_shape": 283
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "500": {
+          "counts": {
+            "Q1_parallel_corridor": 3,
+            "Q2_genuinely_diverse": 367,
+            "Q3_overlapping_similar": 315,
+            "Q4_overlap_different_shape": 176
+          },
+          "q1_found": 3,
+          "best_q1": [
+            {
+              "i": 26,
+              "j": 34,
+              "jaccard": 0.0918,
+              "frechet_m": 256.6
+            },
+            {
+              "i": 36,
+              "j": 41,
+              "jaccard": 0.0156,
+              "frechet_m": 285.1
+            },
+            {
+              "i": 0,
+              "j": 36,
+              "jaccard": 0.0154,
+              "frechet_m": 330.3
+            }
+          ]
+        }
+      },
+      "saved_examples": [
+        "/app/api/experiments/results/exp_01c_examples/liverpool_centre_thresh500m_rank1.geojson",
+        "/app/api/experiments/results/exp_01c_examples/liverpool_centre_thresh500m_rank2.geojson",
+        "/app/api/experiments/results/exp_01c_examples/liverpool_centre_thresh500m_rank3.geojson"
+      ]
+    },
+    {
+      "origin": "wavertree_suburban",
+      "region": "merseyside",
+      "lat": 53.405,
+      "lon": -2.931,
+      "target_m": 4800,
+      "rationale": "Suburban Merseyside \u2014 exp_01b showed high route clustering at this budget",
+      "pool_size": 50,
+      "n_pairs": 1225,
+      "low_jac_pairs": 723,
+      "threshold_breakdown": {
+        "50": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 723,
+            "Q3_overlapping_similar": 16,
+            "Q4_overlap_different_shape": 486
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "100": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 723,
+            "Q3_overlapping_similar": 28,
+            "Q4_overlap_different_shape": 474
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "150": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 723,
+            "Q3_overlapping_similar": 37,
+            "Q4_overlap_different_shape": 465
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "250": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 723,
+            "Q3_overlapping_similar": 123,
+            "Q4_overlap_different_shape": 379
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "500": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 723,
+            "Q3_overlapping_similar": 202,
+            "Q4_overlap_different_shape": 300
+          },
+          "q1_found": 0,
+          "best_q1": []
+        }
+      },
+      "saved_examples": []
+    },
+    {
+      "origin": "birkenhead_peninsula",
+      "region": "merseyside",
+      "lat": 53.393,
+      "lon": -3.014,
+      "target_m": 3200,
+      "rationale": "Peninsula constraint \u2014 limited exit routes create corridor clustering",
+      "pool_size": 44,
+      "n_pairs": 946,
+      "low_jac_pairs": 655,
+      "threshold_breakdown": {
+        "50": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 655,
+            "Q3_overlapping_similar": 6,
+            "Q4_overlap_different_shape": 285
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "100": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 655,
+            "Q3_overlapping_similar": 10,
+            "Q4_overlap_different_shape": 281
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "150": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 655,
+            "Q3_overlapping_similar": 63,
+            "Q4_overlap_different_shape": 228
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "250": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 655,
+            "Q3_overlapping_similar": 133,
+            "Q4_overlap_different_shape": 158
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "500": {
+          "counts": {
+            "Q1_parallel_corridor": 33,
+            "Q2_genuinely_diverse": 622,
+            "Q3_overlapping_similar": 224,
+            "Q4_overlap_different_shape": 67
+          },
+          "q1_found": 33,
+          "best_q1": [
+            {
+              "i": 2,
+              "j": 28,
+              "jaccard": 0.0083,
+              "frechet_m": 250.5
+            },
+            {
+              "i": 15,
+              "j": 28,
+              "jaccard": 0.0084,
+              "frechet_m": 250.5
+            },
+            {
+              "i": 17,
+              "j": 28,
+              "jaccard": 0.0083,
+              "frechet_m": 250.5
+            }
+          ]
+        }
+      },
+      "saved_examples": [
+        "/app/api/experiments/results/exp_01c_examples/birkenhead_peninsula_thresh500m_rank1.geojson",
+        "/app/api/experiments/results/exp_01c_examples/birkenhead_peninsula_thresh500m_rank2.geojson",
+        "/app/api/experiments/results/exp_01c_examples/birkenhead_peninsula_thresh500m_rank3.geojson"
+      ]
+    },
+    {
+      "origin": "chester_centre",
+      "region": "cheshire",
+      "lat": 53.1905,
+      "lon": -2.891,
+      "target_m": 4800,
+      "rationale": "Walled city \u2014 exp_01b showed jaccard=0.691, highest in dataset",
+      "pool_size": 50,
+      "n_pairs": 1225,
+      "low_jac_pairs": 729,
+      "threshold_breakdown": {
+        "50": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 729,
+            "Q3_overlapping_similar": 17,
+            "Q4_overlap_different_shape": 479
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "100": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 729,
+            "Q3_overlapping_similar": 17,
+            "Q4_overlap_different_shape": 479
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "150": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 729,
+            "Q3_overlapping_similar": 43,
+            "Q4_overlap_different_shape": 453
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "250": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 729,
+            "Q3_overlapping_similar": 74,
+            "Q4_overlap_different_shape": 422
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "500": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 729,
+            "Q3_overlapping_similar": 154,
+            "Q4_overlap_different_shape": 342
+          },
+          "q1_found": 0,
+          "best_q1": []
+        }
+      },
+      "saved_examples": []
+    },
+    {
+      "origin": "chester_centre_long",
+      "region": "cheshire",
+      "lat": 53.1905,
+      "lon": -2.891,
+      "target_m": 8000,
+      "rationale": "Chester 8km \u2014 routes forced into ring road / river Dee corridor",
+      "pool_size": 50,
+      "n_pairs": 1225,
+      "low_jac_pairs": 392,
+      "threshold_breakdown": {
+        "50": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 392,
+            "Q3_overlapping_similar": 19,
+            "Q4_overlap_different_shape": 814
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "100": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 392,
+            "Q3_overlapping_similar": 40,
+            "Q4_overlap_different_shape": 793
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "150": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 392,
+            "Q3_overlapping_similar": 41,
+            "Q4_overlap_different_shape": 792
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "250": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 392,
+            "Q3_overlapping_similar": 47,
+            "Q4_overlap_different_shape": 786
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "500": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 392,
+            "Q3_overlapping_similar": 192,
+            "Q4_overlap_different_shape": 641
+          },
+          "q1_found": 0,
+          "best_q1": []
+        }
+      },
+      "saved_examples": []
+    },
+    {
+      "origin": "tarporley_sparse",
+      "region": "cheshire",
+      "lat": 53.168,
+      "lon": -2.66,
+      "target_m": 8000,
+      "rationale": "Rural Cheshire \u2014 limited road network forces corridor reuse",
+      "pool_size": 50,
+      "n_pairs": 1225,
+      "low_jac_pairs": 744,
+      "threshold_breakdown": {
+        "50": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 744,
+            "Q3_overlapping_similar": 12,
+            "Q4_overlap_different_shape": 469
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "100": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 744,
+            "Q3_overlapping_similar": 16,
+            "Q4_overlap_different_shape": 465
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "150": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 744,
+            "Q3_overlapping_similar": 25,
+            "Q4_overlap_different_shape": 456
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "250": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 744,
+            "Q3_overlapping_similar": 38,
+            "Q4_overlap_different_shape": 443
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "500": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 744,
+            "Q3_overlapping_similar": 284,
+            "Q4_overlap_different_shape": 197
+          },
+          "q1_found": 0,
+          "best_q1": []
+        }
+      },
+      "saved_examples": []
+    },
+    {
+      "origin": "warrington_centre",
+      "region": "cheshire",
+      "lat": 53.39,
+      "lon": -2.597,
+      "target_m": 4800,
+      "rationale": "Canal + motorway constraints \u2014 routes funnelled along limited corridors",
+      "pool_size": 50,
+      "n_pairs": 1225,
+      "low_jac_pairs": 668,
+      "threshold_breakdown": {
+        "50": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 668,
+            "Q3_overlapping_similar": 14,
+            "Q4_overlap_different_shape": 543
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "100": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 668,
+            "Q3_overlapping_similar": 29,
+            "Q4_overlap_different_shape": 528
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "150": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 668,
+            "Q3_overlapping_similar": 56,
+            "Q4_overlap_different_shape": 501
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "250": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 668,
+            "Q3_overlapping_similar": 256,
+            "Q4_overlap_different_shape": 301
+          },
+          "q1_found": 0,
+          "best_q1": []
+        },
+        "500": {
+          "counts": {
+            "Q1_parallel_corridor": 0,
+            "Q2_genuinely_diverse": 668,
+            "Q3_overlapping_similar": 493,
+            "Q4_overlap_different_shape": 64
+          },
+          "q1_found": 0,
+          "best_q1": []
+        }
+      },
+      "saved_examples": []
+    }
+  ],
+  "verdict": {
+    "q1_at_production_150m": 0,
+    "q1_at_relaxed_500m": 36
+  }
+}

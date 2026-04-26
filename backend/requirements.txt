@@ -1,0 +1,39 @@
+Django>=5.0
+djangorestframework
+django-cors-headers
+psycopg2-binary
+dj-database-url
+argon2-cffi
+
+# --- Geo / OSM ---
+osmnx==2.0.6
+geopandas==0.13.2
+shapely==2.0.2
+pandas
+gtfs-kit==5.1.0
+
+# GeoJSON serializers for DRF
+djangorestframework-gis
+
+# --- Google Places ---
+googlemaps==4.10.0
+
+# --- Dev / Test ---
+pytest
+pytest-django
+black
+ruff
+bandit
+
+# --- Cache ---
+django-redis==5.4.0
+redis==5.0.1
+
+# JWT Authentication
+djangorestframework-simplejwt==5.3.1
+
+# CORS headers
+django-cors-headers==4.3.1
+
+scipy
+sentence-transformers>=2.2.0

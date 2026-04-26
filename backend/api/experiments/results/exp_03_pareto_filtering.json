@@ -1,0 +1,1285 @@
+{
+  "meta": {
+    "generated_at_epoch_s": 1775748181.908,
+    "duration_s": 9.12,
+    "result_path": "/app/api/experiments/results/exp_03_pareto_filtering.json",
+    "num_scenarios": 8,
+    "frechet_prefilter_m": 100.0
+  },
+  "overall": {
+    "scenarios_total": 8,
+    "scenarios_valid": 7,
+    "mean_candidate_count": 5.0,
+    "mean_pareto_front_size": 3.143,
+    "mean_pareto_elimination_rate": 0.357,
+    "median_pareto_elimination_rate": 0.333,
+    "winner_counts_balance_index": {
+      "pareto": 6,
+      "poi_only": 0,
+      "diversity_only": 1
+    },
+    "winner_counts_bottleneck_index": {
+      "pareto": 7,
+      "poi_only": 0,
+      "diversity_only": 0
+    },
+    "strategy_summary": {
+      "pareto": {
+        "scenario_count": 7,
+        "mean_balance_index": 0.716,
+        "mean_bottleneck_index": 0.472,
+        "mean_avg_poi_score": 81.96,
+        "mean_avg_diversity_score": 0.532,
+        "mean_avg_distance_deviation": 0.368,
+        "mean_min_pairwise_frechet_m": 597.101
+      },
+      "poi_only": {
+        "scenario_count": 7,
+        "mean_balance_index": 0.628,
+        "mean_bottleneck_index": 0.265,
+        "mean_avg_poi_score": 82.413,
+        "mean_avg_diversity_score": 0.265,
+        "mean_avg_distance_deviation": 0.369,
+        "mean_min_pairwise_frechet_m": 391.117
+      },
+      "diversity_only": {
+        "scenario_count": 7,
+        "mean_balance_index": 0.66,
+        "mean_bottleneck_index": 0.329,
+        "mean_avg_poi_score": 81.151,
+        "mean_avg_diversity_score": 0.329,
+        "mean_avg_distance_deviation": 0.324,
+        "mean_min_pairwise_frechet_m": 652.785
+      }
+    },
+    "pairwise_comparisons": {
+      "pareto_vs_poi_only_balance_wins": 7,
+      "pareto_vs_diversity_only_balance_wins": 6,
+      "pareto_vs_poi_only_bottleneck_wins": 7,
+      "pareto_vs_diversity_only_bottleneck_wins": 7
+    }
+  },
+  "by_scenario": [
+    {
+      "scenario": "mcr_food_30m",
+      "region": "greater_manchester",
+      "time_min": 30,
+      "k": 3,
+      "parsed_query": {
+        "categories": [
+          "cafe",
+          "restaurant",
+          "bar"
+        ],
+        "suggested_categories": [],
+        "attributes": [],
+        "negated_categories": [],
+        "negated_attributes": [],
+        "include_multi_poi": true,
+        "seen_poi_ids": []
+      },
+      "candidate_count": 4,
+      "pareto_front_size": 4,
+      "pareto_eliminated": 0,
+      "pareto_elimination_rate": 0.0,
+      "generation_meta": {
+        "top_poi_count": 15,
+        "selected_poi_count": 6,
+        "used_widened_search": false,
+        "frechet_prefilter_rejections": 0,
+        "route_generation_failures": 2
+      },
+      "strategies": {
+        "pareto": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 85.0,
+            "median": 84,
+            "min": 83,
+            "max": 88
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.444,
+            "median": 0.494,
+            "min": 0.345,
+            "max": 0.494
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.273,
+            "median": 0.316,
+            "min": 0.122,
+            "max": 0.38
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 1133.269,
+            "median": 1202.375,
+            "min": 970.251,
+            "max": 1227.182
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.527,
+            "median": 0.54,
+            "min": 0.494,
+            "max": 0.545
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.966,
+            "avg_diversity_score": 0.444,
+            "distance_fidelity": 0.727
+          },
+          "balance_index": 0.712,
+          "bottleneck_index": 0.444
+        },
+        "poi_only": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 85.333,
+            "median": 84,
+            "min": 84,
+            "max": 88
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.381,
+            "median": 0.345,
+            "min": 0.345,
+            "max": 0.453
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.291,
+            "median": 0.316,
+            "min": 0.178,
+            "max": 0.38
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 888.565,
+            "median": 1214.251,
+            "min": 224.262,
+            "max": 1227.182
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.448,
+            "median": 0.453,
+            "min": 0.345,
+            "max": 0.545
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.97,
+            "avg_diversity_score": 0.381,
+            "distance_fidelity": 0.709
+          },
+          "balance_index": 0.686,
+          "bottleneck_index": 0.381
+        },
+        "diversity_only": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 85.0,
+            "median": 84,
+            "min": 83,
+            "max": 88
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.416,
+            "median": 0.45,
+            "min": 0.345,
+            "max": 0.453
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.273,
+            "median": 0.316,
+            "min": 0.122,
+            "max": 0.38
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 1133.269,
+            "median": 1202.375,
+            "min": 970.251,
+            "max": 1227.182
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.497,
+            "median": 0.494,
+            "min": 0.45,
+            "max": 0.545
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.966,
+            "avg_diversity_score": 0.416,
+            "distance_fidelity": 0.727
+          },
+          "balance_index": 0.703,
+          "bottleneck_index": 0.416
+        }
+      },
+      "winner_by_balance_index": "pareto",
+      "winner_by_bottleneck_index": "pareto"
+    },
+    {
+      "scenario": "mcr_parks_45m",
+      "region": "greater_manchester",
+      "time_min": 45,
+      "k": 3,
+      "parsed_query": {
+        "categories": [
+          "park"
+        ],
+        "suggested_categories": [],
+        "attributes": [],
+        "negated_categories": [],
+        "negated_attributes": [],
+        "include_multi_poi": false,
+        "seen_poi_ids": []
+      },
+      "candidate_count": 5,
+      "pareto_front_size": 1,
+      "pareto_eliminated": 4,
+      "pareto_elimination_rate": 0.8,
+      "generation_meta": {
+        "top_poi_count": 15,
+        "selected_poi_count": 6,
+        "used_widened_search": false,
+        "frechet_prefilter_rejections": 0,
+        "route_generation_failures": 0
+      },
+      "strategies": {
+        "pareto": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 79.0,
+            "median": 79,
+            "min": 79,
+            "max": 79
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.543,
+            "median": 0.509,
+            "min": 0.509,
+            "max": 0.611
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.185,
+            "median": 0.215,
+            "min": 0.024,
+            "max": 0.316
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 1395.799,
+            "median": 1555.728,
+            "min": 1044.828,
+            "max": 1586.842
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.579,
+            "median": 0.611,
+            "min": 0.509,
+            "max": 0.617
+          },
+          "balance_components": {
+            "poi_quality_normalized": 1.0,
+            "avg_diversity_score": 0.543,
+            "distance_fidelity": 0.815
+          },
+          "balance_index": 0.786,
+          "bottleneck_index": 0.543
+        },
+        "poi_only": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 79.0,
+            "median": 79,
+            "min": 79,
+            "max": 79
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.382,
+            "median": 0.381,
+            "min": 0.346,
+            "max": 0.419
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.206,
+            "median": 0.274,
+            "min": 0.024,
+            "max": 0.32
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 1325.118,
+            "median": 1284.707,
+            "min": 853.501,
+            "max": 1837.146
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.475,
+            "median": 0.467,
+            "min": 0.381,
+            "max": 0.577
+          },
+          "balance_components": {
+            "poi_quality_normalized": 1.0,
+            "avg_diversity_score": 0.382,
+            "distance_fidelity": 0.794
+          },
+          "balance_index": 0.725,
+          "bottleneck_index": 0.382
+        },
+        "diversity_only": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 79.0,
+            "median": 79,
+            "min": 79,
+            "max": 79
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.406,
+            "median": 0.419,
+            "min": 0.381,
+            "max": 0.419
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.186,
+            "median": 0.215,
+            "min": 0.024,
+            "max": 0.32
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 1575.747,
+            "median": 1837.146,
+            "min": 1044.828,
+            "max": 1845.269
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.525,
+            "median": 0.577,
+            "min": 0.419,
+            "max": 0.579
+          },
+          "balance_components": {
+            "poi_quality_normalized": 1.0,
+            "avg_diversity_score": 0.406,
+            "distance_fidelity": 0.814
+          },
+          "balance_index": 0.74,
+          "bottleneck_index": 0.406
+        }
+      },
+      "winner_by_balance_index": "pareto",
+      "winner_by_bottleneck_index": "pareto"
+    },
+    {
+      "scenario": "liverpool_food_30m",
+      "region": "merseyside",
+      "time_min": 30,
+      "k": 3,
+      "parsed_query": {
+        "categories": [
+          "cafe",
+          "restaurant"
+        ],
+        "suggested_categories": [],
+        "attributes": [],
+        "negated_categories": [],
+        "negated_attributes": [],
+        "include_multi_poi": true,
+        "seen_poi_ids": []
+      },
+      "candidate_count": 6,
+      "pareto_front_size": 4,
+      "pareto_eliminated": 2,
+      "pareto_elimination_rate": 0.333,
+      "generation_meta": {
+        "top_poi_count": 15,
+        "selected_poi_count": 6,
+        "used_widened_search": false,
+        "frechet_prefilter_rejections": 0,
+        "route_generation_failures": 0
+      },
+      "strategies": {
+        "pareto": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 83.0,
+            "median": 83,
+            "min": 82,
+            "max": 84
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.415,
+            "median": 0.438,
+            "min": 0.356,
+            "max": 0.452
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.342,
+            "median": 0.348,
+            "min": 0.282,
+            "max": 0.396
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 839.462,
+            "median": 939.08,
+            "min": 572.057,
+            "max": 1007.25
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.493,
+            "median": 0.501,
+            "min": 0.452,
+            "max": 0.525
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.988,
+            "avg_diversity_score": 0.415,
+            "distance_fidelity": 0.658
+          },
+          "balance_index": 0.687,
+          "bottleneck_index": 0.415
+        },
+        "poi_only": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 84.0,
+            "median": 84,
+            "min": 84,
+            "max": 84
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.195,
+            "median": 0.189,
+            "min": 0.189,
+            "max": 0.207
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.315,
+            "median": 0.348,
+            "min": 0.229,
+            "max": 0.368
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 251.898,
+            "median": 278.27,
+            "min": 192.905,
+            "max": 284.52
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.25,
+            "median": 0.207,
+            "min": 0.189,
+            "max": 0.356
+          },
+          "balance_components": {
+            "poi_quality_normalized": 1.0,
+            "avg_diversity_score": 0.195,
+            "distance_fidelity": 0.685
+          },
+          "balance_index": 0.626,
+          "bottleneck_index": 0.195
+        },
+        "diversity_only": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 82.667,
+            "median": 83,
+            "min": 82,
+            "max": 83
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.33,
+            "median": 0.362,
+            "min": 0.265,
+            "max": 0.362
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.259,
+            "median": 0.282,
+            "min": 0.1,
+            "max": 0.396
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 629.534,
+            "median": 628.079,
+            "min": 572.057,
+            "max": 688.466
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.421,
+            "median": 0.438,
+            "min": 0.362,
+            "max": 0.463
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.984,
+            "avg_diversity_score": 0.33,
+            "distance_fidelity": 0.741
+          },
+          "balance_index": 0.685,
+          "bottleneck_index": 0.33
+        }
+      },
+      "winner_by_balance_index": "pareto",
+      "winner_by_bottleneck_index": "pareto"
+    },
+    {
+      "scenario": "liverpool_bars_45m",
+      "candidate_count": 0,
+      "error": "No candidate routes generated",
+      "generation_meta": {
+        "prepared_candidates": [],
+        "raw_route_count": 0,
+        "top_poi_count": 9,
+        "selected_poi_count": 6,
+        "used_widened_search": true,
+        "rejections": [
+          {
+            "poi_id": 13734,
+            "poi_name": "Keith's",
+            "reason": "route_generation_failed"
+          },
+          {
+            "poi_id": 13767,
+            "poi_name": "Polidor",
+            "reason": "route_generation_failed"
+          },
+          {
+            "poi_id": 13806,
+            "poi_name": "Experiment 625",
+            "reason": "route_generation_failed"
+          },
+          {
+            "poi_id": 13786,
+            "poi_name": "Bar 25",
+            "reason": "route_generation_failed"
+          },
+          {
+            "poi_id": 13736,
+            "poi_name": "Minna",
+            "reason": "route_generation_failed"
+          },
+          {
+            "poi_id": 13735,
+            "poi_name": "Love and Rockets",
+            "reason": "route_generation_failed"
+          }
+        ],
+        "target_distance_m": 3600.0
+      }
+    },
+    {
+      "scenario": "wavertree_food_30m",
+      "region": "merseyside",
+      "time_min": 30,
+      "k": 3,
+      "parsed_query": {
+        "categories": [
+          "cafe",
+          "restaurant"
+        ],
+        "suggested_categories": [],
+        "attributes": [],
+        "negated_categories": [],
+        "negated_attributes": [],
+        "include_multi_poi": true,
+        "seen_poi_ids": []
+      },
+      "candidate_count": 6,
+      "pareto_front_size": 4,
+      "pareto_eliminated": 2,
+      "pareto_elimination_rate": 0.333,
+      "generation_meta": {
+        "top_poi_count": 15,
+        "selected_poi_count": 6,
+        "used_widened_search": false,
+        "frechet_prefilter_rejections": 0,
+        "route_generation_failures": 2
+      },
+      "strategies": {
+        "pareto": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 82.833,
+            "median": 83.0,
+            "min": 82.5,
+            "max": 83.0
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.368,
+            "median": 0.371,
+            "min": 0.34,
+            "max": 0.392
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.602,
+            "median": 0.581,
+            "min": 0.503,
+            "max": 0.72
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 519.853,
+            "median": 527.648,
+            "min": 460.347,
+            "max": 571.565
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.404,
+            "median": 0.406,
+            "min": 0.392,
+            "max": 0.414
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.998,
+            "avg_diversity_score": 0.368,
+            "distance_fidelity": 0.398
+          },
+          "balance_index": 0.588,
+          "bottleneck_index": 0.368
+        },
+        "poi_only": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 82.833,
+            "median": 83,
+            "min": 82.5,
+            "max": 83
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.215,
+            "median": 0.211,
+            "min": 0.211,
+            "max": 0.224
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.602,
+            "median": 0.581,
+            "min": 0.503,
+            "max": 0.72
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 519.853,
+            "median": 527.648,
+            "min": 460.347,
+            "max": 571.565
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.256,
+            "median": 0.254,
+            "min": 0.211,
+            "max": 0.302
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.998,
+            "avg_diversity_score": 0.215,
+            "distance_fidelity": 0.398
+          },
+          "balance_index": 0.537,
+          "bottleneck_index": 0.215
+        },
+        "diversity_only": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 80.167,
+            "median": 79,
+            "min": 79,
+            "max": 82.5
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.32,
+            "median": 0.367,
+            "min": 0.224,
+            "max": 0.367
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.579,
+            "median": 0.56,
+            "min": 0.459,
+            "max": 0.72
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 626.008,
+            "median": 631.14,
+            "min": 460.347,
+            "max": 786.538
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.395,
+            "median": 0.392,
+            "min": 0.367,
+            "max": 0.426
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.966,
+            "avg_diversity_score": 0.32,
+            "distance_fidelity": 0.421
+          },
+          "balance_index": 0.569,
+          "bottleneck_index": 0.32
+        }
+      },
+      "winner_by_balance_index": "pareto",
+      "winner_by_bottleneck_index": "pareto"
+    },
+    {
+      "scenario": "birkenhead_food_30m",
+      "region": "merseyside",
+      "time_min": 30,
+      "k": 3,
+      "parsed_query": {
+        "categories": [
+          "cafe",
+          "restaurant",
+          "bar"
+        ],
+        "suggested_categories": [],
+        "attributes": [],
+        "negated_categories": [],
+        "negated_attributes": [],
+        "include_multi_poi": true,
+        "seen_poi_ids": []
+      },
+      "candidate_count": 3,
+      "pareto_front_size": 2,
+      "pareto_eliminated": 1,
+      "pareto_elimination_rate": 0.333,
+      "generation_meta": {
+        "top_poi_count": 15,
+        "selected_poi_count": 6,
+        "used_widened_search": false,
+        "frechet_prefilter_rejections": 0,
+        "route_generation_failures": 6
+      },
+      "strategies": {
+        "pareto": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 79.556,
+            "median": 79.667,
+            "min": 79.0,
+            "max": 80.0
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "max": 1.0
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.418,
+            "median": 0.418,
+            "min": 0.418,
+            "max": 0.418
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.3,
+            "median": 0.3,
+            "min": 0.3,
+            "max": 0.3
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.994,
+            "avg_diversity_score": 1.0,
+            "distance_fidelity": 0.582
+          },
+          "balance_index": 0.859,
+          "bottleneck_index": 0.582
+        },
+        "poi_only": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 79.556,
+            "median": 79.667,
+            "min": 79.0,
+            "max": 80.0
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.085,
+            "median": 0.07,
+            "min": 0.07,
+            "max": 0.115
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.418,
+            "median": 0.418,
+            "min": 0.418,
+            "max": 0.418
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.123,
+            "median": 0.115,
+            "min": 0.07,
+            "max": 0.185
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.994,
+            "avg_diversity_score": 0.085,
+            "distance_fidelity": 0.582
+          },
+          "balance_index": 0.554,
+          "bottleneck_index": 0.085
+        },
+        "diversity_only": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 79.556,
+            "median": 79.667,
+            "min": 79.0,
+            "max": 80.0
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.085,
+            "median": 0.07,
+            "min": 0.07,
+            "max": 0.115
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.418,
+            "median": 0.418,
+            "min": 0.418,
+            "max": 0.418
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 0.0,
+            "median": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.123,
+            "median": 0.115,
+            "min": 0.07,
+            "max": 0.185
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.994,
+            "avg_diversity_score": 0.085,
+            "distance_fidelity": 0.582
+          },
+          "balance_index": 0.554,
+          "bottleneck_index": 0.085
+        }
+      },
+      "winner_by_balance_index": "pareto",
+      "winner_by_bottleneck_index": "pareto"
+    },
+    {
+      "scenario": "chester_food_45m",
+      "region": "cheshire",
+      "time_min": 45,
+      "k": 3,
+      "parsed_query": {
+        "categories": [
+          "cafe",
+          "restaurant"
+        ],
+        "suggested_categories": [],
+        "attributes": [],
+        "negated_categories": [],
+        "negated_attributes": [],
+        "include_multi_poi": true,
+        "seen_poi_ids": []
+      },
+      "candidate_count": 6,
+      "pareto_front_size": 3,
+      "pareto_eliminated": 3,
+      "pareto_elimination_rate": 0.5,
+      "generation_meta": {
+        "top_poi_count": 15,
+        "selected_poi_count": 6,
+        "used_widened_search": false,
+        "frechet_prefilter_rejections": 0,
+        "route_generation_failures": 1
+      },
+      "strategies": {
+        "pareto": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 82.667,
+            "median": 84,
+            "min": 79,
+            "max": 85
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.483,
+            "median": 0.465,
+            "min": 0.443,
+            "max": 0.541
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.242,
+            "median": 0.235,
+            "min": 0.083,
+            "max": 0.407
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 1357.767,
+            "median": 1508.631,
+            "min": 839.478,
+            "max": 1725.192
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.572,
+            "median": 0.602,
+            "min": 0.468,
+            "max": 0.645
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.973,
+            "avg_diversity_score": 0.483,
+            "distance_fidelity": 0.758
+          },
+          "balance_index": 0.738,
+          "bottleneck_index": 0.483
+        },
+        "poi_only": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 84.5,
+            "median": 84.5,
+            "min": 84,
+            "max": 85
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.3,
+            "median": 0.293,
+            "min": 0.293,
+            "max": 0.315
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.254,
+            "median": 0.235,
+            "min": 0.083,
+            "max": 0.443
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 792.942,
+            "median": 825.289,
+            "min": 714.059,
+            "max": 839.478
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.359,
+            "median": 0.315,
+            "min": 0.293,
+            "max": 0.468
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.994,
+            "avg_diversity_score": 0.3,
+            "distance_fidelity": 0.746
+          },
+          "balance_index": 0.68,
+          "bottleneck_index": 0.3
+        },
+        "diversity_only": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 82.667,
+            "median": 84,
+            "min": 79,
+            "max": 85
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.383,
+            "median": 0.315,
+            "min": 0.293,
+            "max": 0.541
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.242,
+            "median": 0.235,
+            "min": 0.083,
+            "max": 0.407
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 1357.767,
+            "median": 1508.631,
+            "min": 839.478,
+            "max": 1725.192
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.542,
+            "median": 0.555,
+            "min": 0.468,
+            "max": 0.602
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.973,
+            "avg_diversity_score": 0.383,
+            "distance_fidelity": 0.758
+          },
+          "balance_index": 0.704,
+          "bottleneck_index": 0.383
+        }
+      },
+      "winner_by_balance_index": "pareto",
+      "winner_by_bottleneck_index": "pareto"
+    },
+    {
+      "scenario": "chester_parks_60m",
+      "region": "cheshire",
+      "time_min": 60,
+      "k": 3,
+      "parsed_query": {
+        "categories": [
+          "park"
+        ],
+        "suggested_categories": [],
+        "attributes": [],
+        "negated_categories": [],
+        "negated_attributes": [],
+        "include_multi_poi": false,
+        "seen_poi_ids": []
+      },
+      "candidate_count": 5,
+      "pareto_front_size": 4,
+      "pareto_eliminated": 1,
+      "pareto_elimination_rate": 0.2,
+      "generation_meta": {
+        "top_poi_count": 15,
+        "selected_poi_count": 6,
+        "used_widened_search": false,
+        "frechet_prefilter_rejections": 0,
+        "route_generation_failures": 1
+      },
+      "strategies": {
+        "pareto": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 81.667,
+            "median": 82,
+            "min": 79,
+            "max": 84
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.472,
+            "median": 0.359,
+            "min": 0.359,
+            "max": 0.7
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.516,
+            "median": 0.575,
+            "min": 0.38,
+            "max": 0.594
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 1995.803,
+            "median": 2845.538,
+            "min": 292.744,
+            "max": 2849.127
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.586,
+            "median": 0.7,
+            "min": 0.359,
+            "max": 0.7
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.972,
+            "avg_diversity_score": 0.472,
+            "distance_fidelity": 0.484
+          },
+          "balance_index": 0.643,
+          "bottleneck_index": 0.472
+        },
+        "poi_only": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 81.667,
+            "median": 82,
+            "min": 79,
+            "max": 84
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.295,
+            "median": 0.269,
+            "min": 0.269,
+            "max": 0.347
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.497,
+            "median": 0.575,
+            "min": 0.322,
+            "max": 0.594
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 1191.38,
+            "median": 1616.59,
+            "min": 292.744,
+            "max": 1664.807
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.448,
+            "median": 0.533,
+            "min": 0.269,
+            "max": 0.543
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.972,
+            "avg_diversity_score": 0.295,
+            "distance_fidelity": 0.503
+          },
+          "balance_index": 0.59,
+          "bottleneck_index": 0.295
+        },
+        "diversity_only": {
+          "route_count": 3,
+          "poi_score": {
+            "count": 3,
+            "mean": 79.0,
+            "median": 79,
+            "min": 79,
+            "max": 79
+          },
+          "diversity_score": {
+            "count": 3,
+            "mean": 0.364,
+            "median": 0.347,
+            "min": 0.347,
+            "max": 0.4
+          },
+          "distance_deviation": {
+            "count": 3,
+            "mean": 0.311,
+            "median": 0.322,
+            "min": 0.233,
+            "max": 0.38
+          },
+          "pairwise_frechet_m": {
+            "count": 3,
+            "mean": 1769.559,
+            "median": 2136.198,
+            "min": 682.531,
+            "max": 2489.949
+          },
+          "pairwise_composite_diversity": {
+            "count": 3,
+            "mean": 0.452,
+            "median": 0.4,
+            "min": 0.347,
+            "max": 0.61
+          },
+          "balance_components": {
+            "poi_quality_normalized": 0.94,
+            "avg_diversity_score": 0.364,
+            "distance_fidelity": 0.689
+          },
+          "balance_index": 0.664,
+          "bottleneck_index": 0.364
+        }
+      },
+      "winner_by_balance_index": "diversity_only",
+      "winner_by_bottleneck_index": "pareto"
+    }
+  ]
+}

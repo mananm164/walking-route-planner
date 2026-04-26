@@ -1,0 +1,1748 @@
+{
+  "meta": {
+    "generated_at_epoch_s": 1775747921.822,
+    "duration_s": 10.47,
+    "result_path": "/app/api/experiments/results/exp_04_pathfinding_spatial_efficiency.json",
+    "graph_stats": {
+      "cheshire": {
+        "nodes": 222569,
+        "edges": 558228
+      },
+      "greater_manchester": {
+        "nodes": 290559,
+        "edges": 752942
+      },
+      "merseyside": {
+        "nodes": 77068,
+        "edges": 199001
+      }
+    },
+    "config": {
+      "path_samples_per_scenario": 8,
+      "nearest_points_per_scenario": 5,
+      "spatial_query_repeats": 5,
+      "route_latency_repeats": 3
+    }
+  },
+  "pathfinding_benchmark": {
+    "overall": {
+      "pairs_attempted": 40,
+      "pairs_successful": 40,
+      "median_unidirectional_ms": 2.359,
+      "median_bidirectional_ms": 1.759,
+      "median_time_speedup_ratio": 1.292,
+      "mean_time_speedup_ratio": 1.385,
+      "median_unidirectional_expansions": 1205.0,
+      "median_bidirectional_expansions": 645.5,
+      "median_expansion_reduction_ratio": 0.4867,
+      "length_mismatch_pairs": 20
+    },
+    "by_scenario": [
+      {
+        "label": "mcr_city_centre",
+        "class": "dense_city_centre",
+        "lat": 53.4808,
+        "lon": -2.2426,
+        "region": "greater_manchester",
+        "target_m": 2400,
+        "sampled_pairs": 8,
+        "successful_pairs": 8,
+        "median_unidirectional_ms": 6.757,
+        "median_bidirectional_ms": 3.164,
+        "median_time_speedup_ratio": 1.844,
+        "median_unidirectional_expansions": 3053.5,
+        "median_bidirectional_expansions": 1087.5,
+        "median_expansion_reduction_ratio": 0.5802,
+        "path_length_median_m": 3026.2
+      },
+      {
+        "label": "liverpool_city_centre",
+        "class": "dense_city_centre",
+        "lat": 53.4084,
+        "lon": -2.9916,
+        "region": "merseyside",
+        "target_m": 2400,
+        "sampled_pairs": 8,
+        "successful_pairs": 8,
+        "median_unidirectional_ms": 2.037,
+        "median_bidirectional_ms": 1.756,
+        "median_time_speedup_ratio": 1.008,
+        "median_unidirectional_expansions": 1156.0,
+        "median_bidirectional_expansions": 644.0,
+        "median_expansion_reduction_ratio": 0.3017,
+        "path_length_median_m": 2869.2
+      },
+      {
+        "label": "wavertree_suburban",
+        "class": "suburban",
+        "lat": 53.405,
+        "lon": -2.931,
+        "region": "merseyside",
+        "target_m": 2400,
+        "sampled_pairs": 8,
+        "successful_pairs": 8,
+        "median_unidirectional_ms": 1.806,
+        "median_bidirectional_ms": 1.486,
+        "median_time_speedup_ratio": 1.348,
+        "median_unidirectional_expansions": 962.5,
+        "median_bidirectional_expansions": 511.0,
+        "median_expansion_reduction_ratio": 0.5043,
+        "path_length_median_m": 3228.4
+      },
+      {
+        "label": "didsbury_suburban",
+        "class": "suburban",
+        "lat": 53.4165,
+        "lon": -2.2311,
+        "region": "greater_manchester",
+        "target_m": 2600,
+        "sampled_pairs": 8,
+        "successful_pairs": 8,
+        "median_unidirectional_ms": 1.74,
+        "median_bidirectional_ms": 1.305,
+        "median_time_speedup_ratio": 1.163,
+        "median_unidirectional_expansions": 984.0,
+        "median_bidirectional_expansions": 486.0,
+        "median_expansion_reduction_ratio": 0.4167,
+        "path_length_median_m": 3270.6
+      },
+      {
+        "label": "chester_centre",
+        "class": "small_centre",
+        "lat": 53.1905,
+        "lon": -2.891,
+        "region": "cheshire",
+        "target_m": 4200,
+        "sampled_pairs": 8,
+        "successful_pairs": 8,
+        "median_unidirectional_ms": 3.151,
+        "median_bidirectional_ms": 2.696,
+        "median_time_speedup_ratio": 1.192,
+        "median_unidirectional_expansions": 1835.5,
+        "median_bidirectional_expansions": 969.0,
+        "median_expansion_reduction_ratio": 0.4718,
+        "path_length_median_m": 4793.4
+      }
+    ],
+    "pairs": [
+      {
+        "scenario": "mcr_city_centre",
+        "pair_index": 1,
+        "source": 12407862771,
+        "target": 8078097979,
+        "straight_line_m": 2397.7,
+        "path_length_m": 2597.8,
+        "length_match_m": 54.44598,
+        "unidirectional_ms": 1.719,
+        "bidirectional_ms": 1.345,
+        "time_speedup_ratio": 1.279,
+        "unidirectional_expansions": 599,
+        "bidirectional_expansions": 365,
+        "expansion_reduction_ratio": 0.3907,
+        "path_match": false
+      },
+      {
+        "scenario": "mcr_city_centre",
+        "pair_index": 2,
+        "source": 12407862771,
+        "target": 12466179253,
+        "straight_line_m": 2400.3,
+        "path_length_m": 2763.4,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 3.046,
+        "bidirectional_ms": 1.487,
+        "time_speedup_ratio": 2.049,
+        "unidirectional_expansions": 1507,
+        "bidirectional_expansions": 510,
+        "expansion_reduction_ratio": 0.6616,
+        "path_match": true
+      },
+      {
+        "scenario": "mcr_city_centre",
+        "pair_index": 3,
+        "source": 12407862771,
+        "target": 777149693,
+        "straight_line_m": 2400.0,
+        "path_length_m": 2765.5,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 2.665,
+        "bidirectional_ms": 1.067,
+        "time_speedup_ratio": 2.497,
+        "unidirectional_expansions": 1241,
+        "bidirectional_expansions": 331,
+        "expansion_reduction_ratio": 0.7333,
+        "path_match": true
+      },
+      {
+        "scenario": "mcr_city_centre",
+        "pair_index": 4,
+        "source": 12407862771,
+        "target": 13323644645,
+        "straight_line_m": 2401.2,
+        "path_length_m": 3704.6,
+        "length_match_m": 2.056915,
+        "unidirectional_ms": 20.551,
+        "bidirectional_ms": 11.936,
+        "time_speedup_ratio": 1.722,
+        "unidirectional_expansions": 7446,
+        "bidirectional_expansions": 4489,
+        "expansion_reduction_ratio": 0.3971,
+        "path_match": false
+      },
+      {
+        "scenario": "mcr_city_centre",
+        "pair_index": 5,
+        "source": 12407862771,
+        "target": 6508629986,
+        "straight_line_m": 2401.2,
+        "path_length_m": 3044.7,
+        "length_match_m": 0.625916,
+        "unidirectional_ms": 6.416,
+        "bidirectional_ms": 4.639,
+        "time_speedup_ratio": 1.383,
+        "unidirectional_expansions": 2991,
+        "bidirectional_expansions": 1540,
+        "expansion_reduction_ratio": 0.4851,
+        "path_match": false
+      },
+      {
+        "scenario": "mcr_city_centre",
+        "pair_index": 6,
+        "source": 12407862771,
+        "target": 12465709150,
+        "straight_line_m": 2398.7,
+        "path_length_m": 3007.8,
+        "length_match_m": 35.720268,
+        "unidirectional_ms": 7.097,
+        "bidirectional_ms": 3.611,
+        "time_speedup_ratio": 1.965,
+        "unidirectional_expansions": 3116,
+        "bidirectional_expansions": 1222,
+        "expansion_reduction_ratio": 0.6078,
+        "path_match": false
+      },
+      {
+        "scenario": "mcr_city_centre",
+        "pair_index": 7,
+        "source": 12407862771,
+        "target": 1796327349,
+        "straight_line_m": 2400.8,
+        "path_length_m": 3236.8,
+        "length_match_m": 5.447517,
+        "unidirectional_ms": 8.386,
+        "bidirectional_ms": 5.109,
+        "time_speedup_ratio": 1.641,
+        "unidirectional_expansions": 4046,
+        "bidirectional_expansions": 1810,
+        "expansion_reduction_ratio": 0.5526,
+        "path_match": false
+      },
+      {
+        "scenario": "mcr_city_centre",
+        "pair_index": 8,
+        "source": 12407862771,
+        "target": 991125337,
+        "straight_line_m": 2399.2,
+        "path_length_m": 3107.4,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 8.619,
+        "bidirectional_ms": 2.717,
+        "time_speedup_ratio": 3.172,
+        "unidirectional_expansions": 4037,
+        "bidirectional_expansions": 953,
+        "expansion_reduction_ratio": 0.7639,
+        "path_match": true
+      },
+      {
+        "scenario": "liverpool_city_centre",
+        "pair_index": 1,
+        "source": 59997610,
+        "target": 4203049804,
+        "straight_line_m": 2394.0,
+        "path_length_m": 3062.9,
+        "length_match_m": 20.484085,
+        "unidirectional_ms": 3.472,
+        "bidirectional_ms": 1.776,
+        "time_speedup_ratio": 1.955,
+        "unidirectional_expansions": 1638,
+        "bidirectional_expansions": 633,
+        "expansion_reduction_ratio": 0.6136,
+        "path_match": false
+      },
+      {
+        "scenario": "liverpool_city_centre",
+        "pair_index": 2,
+        "source": 59997610,
+        "target": 9554792829,
+        "straight_line_m": 2394.6,
+        "path_length_m": 3075.0,
+        "length_match_m": 71.683136,
+        "unidirectional_ms": 3.052,
+        "bidirectional_ms": 2.48,
+        "time_speedup_ratio": 1.231,
+        "unidirectional_expansions": 1708,
+        "bidirectional_expansions": 905,
+        "expansion_reduction_ratio": 0.4701,
+        "path_match": false
+      },
+      {
+        "scenario": "liverpool_city_centre",
+        "pair_index": 3,
+        "source": 59997610,
+        "target": 1678012551,
+        "straight_line_m": 2400.6,
+        "path_length_m": 2736.7,
+        "length_match_m": 410.803968,
+        "unidirectional_ms": 0.684,
+        "bidirectional_ms": 1.552,
+        "time_speedup_ratio": 0.441,
+        "unidirectional_expansions": 375,
+        "bidirectional_expansions": 535,
+        "expansion_reduction_ratio": -0.4267,
+        "path_match": false
+      },
+      {
+        "scenario": "liverpool_city_centre",
+        "pair_index": 4,
+        "source": 59997610,
+        "target": 4203049806,
+        "straight_line_m": 2405.7,
+        "path_length_m": 3048.1,
+        "length_match_m": 20.484085,
+        "unidirectional_ms": 2.689,
+        "bidirectional_ms": 1.846,
+        "time_speedup_ratio": 1.457,
+        "unidirectional_expansions": 1545,
+        "bidirectional_expansions": 686,
+        "expansion_reduction_ratio": 0.556,
+        "path_match": false
+      },
+      {
+        "scenario": "liverpool_city_centre",
+        "pair_index": 5,
+        "source": 59997610,
+        "target": 9221102253,
+        "straight_line_m": 2395.7,
+        "path_length_m": 2844.6,
+        "length_match_m": 410.803968,
+        "unidirectional_ms": 1.384,
+        "bidirectional_ms": 1.833,
+        "time_speedup_ratio": 0.755,
+        "unidirectional_expansions": 767,
+        "bidirectional_expansions": 670,
+        "expansion_reduction_ratio": 0.1265,
+        "path_match": false
+      },
+      {
+        "scenario": "liverpool_city_centre",
+        "pair_index": 6,
+        "source": 59997610,
+        "target": 9221102256,
+        "straight_line_m": 2400.4,
+        "path_length_m": 2813.2,
+        "length_match_m": 410.803968,
+        "unidirectional_ms": 1.107,
+        "bidirectional_ms": 1.412,
+        "time_speedup_ratio": 0.784,
+        "unidirectional_expansions": 608,
+        "bidirectional_expansions": 527,
+        "expansion_reduction_ratio": 0.1332,
+        "path_match": false
+      },
+      {
+        "scenario": "liverpool_city_centre",
+        "pair_index": 7,
+        "source": 59997610,
+        "target": 4203048476,
+        "straight_line_m": 2399.9,
+        "path_length_m": 2786.2,
+        "length_match_m": 410.803968,
+        "unidirectional_ms": 1.043,
+        "bidirectional_ms": 1.641,
+        "time_speedup_ratio": 0.635,
+        "unidirectional_expansions": 586,
+        "bidirectional_expansions": 616,
+        "expansion_reduction_ratio": -0.0512,
+        "path_match": false
+      },
+      {
+        "scenario": "liverpool_city_centre",
+        "pair_index": 8,
+        "source": 59997610,
+        "target": 1675584291,
+        "straight_line_m": 2401.7,
+        "path_length_m": 2893.9,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 3.427,
+        "bidirectional_ms": 1.736,
+        "time_speedup_ratio": 1.974,
+        "unidirectional_expansions": 1724,
+        "bidirectional_expansions": 655,
+        "expansion_reduction_ratio": 0.6201,
+        "path_match": true
+      },
+      {
+        "scenario": "wavertree_suburban",
+        "pair_index": 1,
+        "source": 297877080,
+        "target": 12459229702,
+        "straight_line_m": 2402.0,
+        "path_length_m": 3169.3,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 1.82,
+        "bidirectional_ms": 1.372,
+        "time_speedup_ratio": 1.327,
+        "unidirectional_expansions": 902,
+        "bidirectional_expansions": 462,
+        "expansion_reduction_ratio": 0.4878,
+        "path_match": true
+      },
+      {
+        "scenario": "wavertree_suburban",
+        "pair_index": 2,
+        "source": 297877080,
+        "target": 6317544190,
+        "straight_line_m": 2397.9,
+        "path_length_m": 3297.6,
+        "length_match_m": 3.871069,
+        "unidirectional_ms": 1.793,
+        "bidirectional_ms": 0.983,
+        "time_speedup_ratio": 1.824,
+        "unidirectional_expansions": 1023,
+        "bidirectional_expansions": 353,
+        "expansion_reduction_ratio": 0.6549,
+        "path_match": false
+      },
+      {
+        "scenario": "wavertree_suburban",
+        "pair_index": 3,
+        "source": 297877080,
+        "target": 288093575,
+        "straight_line_m": 2395.5,
+        "path_length_m": 3902.9,
+        "length_match_m": 136.146106,
+        "unidirectional_ms": 5.92,
+        "bidirectional_ms": 3.724,
+        "time_speedup_ratio": 1.589,
+        "unidirectional_expansions": 3060,
+        "bidirectional_expansions": 1398,
+        "expansion_reduction_ratio": 0.5431,
+        "path_match": false
+      },
+      {
+        "scenario": "wavertree_suburban",
+        "pair_index": 4,
+        "source": 297877080,
+        "target": 457827631,
+        "straight_line_m": 2394.7,
+        "path_length_m": 3232.3,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 1.944,
+        "bidirectional_ms": 1.741,
+        "time_speedup_ratio": 1.116,
+        "unidirectional_expansions": 1100,
+        "bidirectional_expansions": 636,
+        "expansion_reduction_ratio": 0.4218,
+        "path_match": true
+      },
+      {
+        "scenario": "wavertree_suburban",
+        "pair_index": 5,
+        "source": 297877080,
+        "target": 32846114,
+        "straight_line_m": 2399.9,
+        "path_length_m": 3158.6,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 0.98,
+        "bidirectional_ms": 1.601,
+        "time_speedup_ratio": 0.612,
+        "unidirectional_expansions": 567,
+        "bidirectional_expansions": 560,
+        "expansion_reduction_ratio": 0.0123,
+        "path_match": true
+      },
+      {
+        "scenario": "wavertree_suburban",
+        "pair_index": 6,
+        "source": 297877080,
+        "target": 11027673333,
+        "straight_line_m": 2394.8,
+        "path_length_m": 3617.4,
+        "length_match_m": 10.982055,
+        "unidirectional_ms": 4.255,
+        "bidirectional_ms": 3.01,
+        "time_speedup_ratio": 1.414,
+        "unidirectional_expansions": 2423,
+        "bidirectional_expansions": 1110,
+        "expansion_reduction_ratio": 0.5419,
+        "path_match": false
+      },
+      {
+        "scenario": "wavertree_suburban",
+        "pair_index": 7,
+        "source": 297877080,
+        "target": 2188534853,
+        "straight_line_m": 2402.5,
+        "path_length_m": 3201.0,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 1.331,
+        "bidirectional_ms": 1.038,
+        "time_speedup_ratio": 1.282,
+        "unidirectional_expansions": 725,
+        "bidirectional_expansions": 373,
+        "expansion_reduction_ratio": 0.4855,
+        "path_match": true
+      },
+      {
+        "scenario": "wavertree_suburban",
+        "pair_index": 8,
+        "source": 297877080,
+        "target": 8856626619,
+        "straight_line_m": 2395.8,
+        "path_length_m": 3224.6,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 1.342,
+        "bidirectional_ms": 0.98,
+        "time_speedup_ratio": 1.369,
+        "unidirectional_expansions": 793,
+        "bidirectional_expansions": 380,
+        "expansion_reduction_ratio": 0.5208,
+        "path_match": true
+      },
+      {
+        "scenario": "didsbury_suburban",
+        "pair_index": 1,
+        "source": 13506975024,
+        "target": 21624606,
+        "straight_line_m": 2602.5,
+        "path_length_m": 3289.5,
+        "length_match_m": 30.507256,
+        "unidirectional_ms": 1.945,
+        "bidirectional_ms": 1.119,
+        "time_speedup_ratio": 1.739,
+        "unidirectional_expansions": 977,
+        "bidirectional_expansions": 414,
+        "expansion_reduction_ratio": 0.5763,
+        "path_match": false
+      },
+      {
+        "scenario": "didsbury_suburban",
+        "pair_index": 2,
+        "source": 13506975024,
+        "target": 11010367694,
+        "straight_line_m": 2604.9,
+        "path_length_m": 3093.2,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 1.097,
+        "bidirectional_ms": 1.285,
+        "time_speedup_ratio": 0.853,
+        "unidirectional_expansions": 557,
+        "bidirectional_expansions": 429,
+        "expansion_reduction_ratio": 0.2298,
+        "path_match": true
+      },
+      {
+        "scenario": "didsbury_suburban",
+        "pair_index": 3,
+        "source": 13506975024,
+        "target": 2486682358,
+        "straight_line_m": 2594.3,
+        "path_length_m": 3601.4,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 2.053,
+        "bidirectional_ms": 1.903,
+        "time_speedup_ratio": 1.079,
+        "unidirectional_expansions": 1169,
+        "bidirectional_expansions": 755,
+        "expansion_reduction_ratio": 0.3541,
+        "path_match": true
+      },
+      {
+        "scenario": "didsbury_suburban",
+        "pair_index": 4,
+        "source": 13506975024,
+        "target": 25445269,
+        "straight_line_m": 2597.1,
+        "path_length_m": 3064.0,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 1.512,
+        "bidirectional_ms": 1.417,
+        "time_speedup_ratio": 1.067,
+        "unidirectional_expansions": 811,
+        "bidirectional_expansions": 536,
+        "expansion_reduction_ratio": 0.3391,
+        "path_match": true
+      },
+      {
+        "scenario": "didsbury_suburban",
+        "pair_index": 5,
+        "source": 13506975024,
+        "target": 21601071,
+        "straight_line_m": 2599.2,
+        "path_length_m": 3220.8,
+        "length_match_m": 123.653528,
+        "unidirectional_ms": 1.613,
+        "bidirectional_ms": 1.238,
+        "time_speedup_ratio": 1.303,
+        "unidirectional_expansions": 938,
+        "bidirectional_expansions": 454,
+        "expansion_reduction_ratio": 0.516,
+        "path_match": false
+      },
+      {
+        "scenario": "didsbury_suburban",
+        "pair_index": 6,
+        "source": 13506975024,
+        "target": 10059002051,
+        "straight_line_m": 2597.9,
+        "path_length_m": 3251.6,
+        "length_match_m": 123.653528,
+        "unidirectional_ms": 1.653,
+        "bidirectional_ms": 1.325,
+        "time_speedup_ratio": 1.248,
+        "unidirectional_expansions": 991,
+        "bidirectional_expansions": 516,
+        "expansion_reduction_ratio": 0.4793,
+        "path_match": false
+      },
+      {
+        "scenario": "didsbury_suburban",
+        "pair_index": 7,
+        "source": 13506975024,
+        "target": 8509431757,
+        "straight_line_m": 2605.4,
+        "path_length_m": 3338.4,
+        "length_match_m": 28.488574,
+        "unidirectional_ms": 1.828,
+        "bidirectional_ms": 1.2,
+        "time_speedup_ratio": 1.524,
+        "unidirectional_expansions": 1050,
+        "bidirectional_expansions": 456,
+        "expansion_reduction_ratio": 0.5657,
+        "path_match": false
+      },
+      {
+        "scenario": "didsbury_suburban",
+        "pair_index": 8,
+        "source": 13506975024,
+        "target": 13361690811,
+        "straight_line_m": 2595.2,
+        "path_length_m": 3838.3,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 1.879,
+        "bidirectional_ms": 2.166,
+        "time_speedup_ratio": 0.868,
+        "unidirectional_expansions": 1075,
+        "bidirectional_expansions": 850,
+        "expansion_reduction_ratio": 0.2093,
+        "path_match": true
+      },
+      {
+        "scenario": "chester_centre",
+        "pair_index": 1,
+        "source": 5572332391,
+        "target": 8833156319,
+        "straight_line_m": 4196.2,
+        "path_length_m": 4836.9,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 4.773,
+        "bidirectional_ms": 3.899,
+        "time_speedup_ratio": 1.224,
+        "unidirectional_expansions": 2017,
+        "bidirectional_expansions": 1300,
+        "expansion_reduction_ratio": 0.3555,
+        "path_match": true
+      },
+      {
+        "scenario": "chester_centre",
+        "pair_index": 2,
+        "source": 5572332391,
+        "target": 3277695215,
+        "straight_line_m": 4197.9,
+        "path_length_m": 4774.4,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 3.131,
+        "bidirectional_ms": 2.192,
+        "time_speedup_ratio": 1.428,
+        "unidirectional_expansions": 1823,
+        "bidirectional_expansions": 855,
+        "expansion_reduction_ratio": 0.531,
+        "path_match": true
+      },
+      {
+        "scenario": "chester_centre",
+        "pair_index": 3,
+        "source": 5572332391,
+        "target": 3823131743,
+        "straight_line_m": 4203.4,
+        "path_length_m": 4797.5,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 3.171,
+        "bidirectional_ms": 2.917,
+        "time_speedup_ratio": 1.087,
+        "unidirectional_expansions": 1728,
+        "bidirectional_expansions": 968,
+        "expansion_reduction_ratio": 0.4398,
+        "path_match": true
+      },
+      {
+        "scenario": "chester_centre",
+        "pair_index": 4,
+        "source": 5572332391,
+        "target": 482472436,
+        "straight_line_m": 4206.0,
+        "path_length_m": 4863.0,
+        "length_match_m": 72.303772,
+        "unidirectional_ms": 3.51,
+        "bidirectional_ms": 3.184,
+        "time_speedup_ratio": 1.102,
+        "unidirectional_expansions": 2063,
+        "bidirectional_expansions": 1260,
+        "expansion_reduction_ratio": 0.3892,
+        "path_match": false
+      },
+      {
+        "scenario": "chester_centre",
+        "pair_index": 5,
+        "source": 5572332391,
+        "target": 3277695213,
+        "straight_line_m": 4201.9,
+        "path_length_m": 4786.1,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 3.021,
+        "bidirectional_ms": 2.369,
+        "time_speedup_ratio": 1.276,
+        "unidirectional_expansions": 1848,
+        "bidirectional_expansions": 917,
+        "expansion_reduction_ratio": 0.5038,
+        "path_match": true
+      },
+      {
+        "scenario": "chester_centre",
+        "pair_index": 6,
+        "source": 5572332391,
+        "target": 472796676,
+        "straight_line_m": 4198.4,
+        "path_length_m": 4789.2,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 2.869,
+        "bidirectional_ms": 2.476,
+        "time_speedup_ratio": 1.159,
+        "unidirectional_expansions": 1714,
+        "bidirectional_expansions": 970,
+        "expansion_reduction_ratio": 0.4341,
+        "path_match": true
+      },
+      {
+        "scenario": "chester_centre",
+        "pair_index": 7,
+        "source": 5572332391,
+        "target": 3822505734,
+        "straight_line_m": 4207.6,
+        "path_length_m": 4511.0,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 1.56,
+        "bidirectional_ms": 0.851,
+        "time_speedup_ratio": 1.833,
+        "unidirectional_expansions": 907,
+        "bidirectional_expansions": 305,
+        "expansion_reduction_ratio": 0.6637,
+        "path_match": true
+      },
+      {
+        "scenario": "chester_centre",
+        "pair_index": 8,
+        "source": 5572332391,
+        "target": 262414740,
+        "straight_line_m": 4203.0,
+        "path_length_m": 4921.9,
+        "length_match_m": 0.0,
+        "unidirectional_ms": 3.908,
+        "bidirectional_ms": 3.489,
+        "time_speedup_ratio": 1.12,
+        "unidirectional_expansions": 2290,
+        "bidirectional_expansions": 1102,
+        "expansion_reduction_ratio": 0.5188,
+        "path_match": true
+      }
+    ]
+  },
+  "nearest_node_benchmark": {
+    "overall": {
+      "points": 25,
+      "median_linear_ms": 79.821,
+      "median_kd_tree_ms": 0.075,
+      "median_speedup_ratio": 906.704,
+      "same_node_rate": 0.76,
+      "max_distance_gap_m": 16.637394
+    },
+    "by_scenario": [
+      {
+        "scenario": "mcr_city_centre",
+        "class": "dense_city_centre",
+        "points": 5,
+        "median_linear_ms": 102.359,
+        "median_kd_tree_ms": 0.078,
+        "median_speedup_ratio": 1307.863,
+        "same_node_rate": 0.8,
+        "max_distance_gap_m": 1.682921
+      },
+      {
+        "scenario": "liverpool_city_centre",
+        "class": "dense_city_centre",
+        "points": 5,
+        "median_linear_ms": 26.595,
+        "median_kd_tree_ms": 0.051,
+        "median_speedup_ratio": 525.352,
+        "same_node_rate": 0.6,
+        "max_distance_gap_m": 16.637394
+      },
+      {
+        "scenario": "wavertree_suburban",
+        "class": "suburban",
+        "points": 5,
+        "median_linear_ms": 26.584,
+        "median_kd_tree_ms": 0.041,
+        "median_speedup_ratio": 653.051,
+        "same_node_rate": 0.8,
+        "max_distance_gap_m": 0.900652
+      },
+      {
+        "scenario": "didsbury_suburban",
+        "class": "suburban",
+        "points": 5,
+        "median_linear_ms": 102.143,
+        "median_kd_tree_ms": 0.075,
+        "median_speedup_ratio": 1357.864,
+        "same_node_rate": 0.6,
+        "max_distance_gap_m": 4.100288
+      },
+      {
+        "scenario": "chester_centre",
+        "class": "small_centre",
+        "points": 5,
+        "median_linear_ms": 77.731,
+        "median_kd_tree_ms": 0.084,
+        "median_speedup_ratio": 929.98,
+        "same_node_rate": 1.0,
+        "max_distance_gap_m": 0.0
+      }
+    ],
+    "points": [
+      {
+        "scenario": "mcr_city_centre",
+        "point_index": 1,
+        "query_lat": 53.481081,
+        "query_lon": -2.247696,
+        "linear_ms": 108.842,
+        "kd_tree_ms": 0.11,
+        "speedup_ratio": 989.837,
+        "same_node": true,
+        "linear_distance_m": 2.8,
+        "kd_distance_m": 2.8,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "mcr_city_centre",
+        "point_index": 2,
+        "query_lat": 53.488369,
+        "query_lon": -2.241965,
+        "linear_ms": 104.452,
+        "kd_tree_ms": 0.091,
+        "speedup_ratio": 1146.765,
+        "same_node": true,
+        "linear_distance_m": 31.436,
+        "kd_distance_m": 31.436,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "mcr_city_centre",
+        "point_index": 3,
+        "query_lat": 53.479525,
+        "query_lon": -2.24775,
+        "linear_ms": 102.359,
+        "kd_tree_ms": 0.077,
+        "speedup_ratio": 1324.322,
+        "same_node": true,
+        "linear_distance_m": 12.422,
+        "kd_distance_m": 12.422,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "mcr_city_centre",
+        "point_index": 4,
+        "query_lat": 53.479305,
+        "query_lon": -2.240945,
+        "linear_ms": 101.8,
+        "kd_tree_ms": 0.076,
+        "speedup_ratio": 1340.933,
+        "same_node": false,
+        "linear_distance_m": 38.869,
+        "kd_distance_m": 40.552,
+        "distance_gap_m": 1.682921
+      },
+      {
+        "scenario": "mcr_city_centre",
+        "point_index": 5,
+        "query_lat": 53.477053,
+        "query_lon": -2.237318,
+        "linear_ms": 101.523,
+        "kd_tree_ms": 0.078,
+        "speedup_ratio": 1307.863,
+        "same_node": true,
+        "linear_distance_m": 6.654,
+        "kd_distance_m": 6.654,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "liverpool_city_centre",
+        "point_index": 1,
+        "query_lat": 53.407151,
+        "query_lon": -2.993877,
+        "linear_ms": 26.595,
+        "kd_tree_ms": 0.058,
+        "speedup_ratio": 459.852,
+        "same_node": true,
+        "linear_distance_m": 34.771,
+        "kd_distance_m": 34.771,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "liverpool_city_centre",
+        "point_index": 2,
+        "query_lat": 53.405908,
+        "query_lon": -2.997799,
+        "linear_ms": 26.352,
+        "kd_tree_ms": 0.048,
+        "speedup_ratio": 545.69,
+        "same_node": false,
+        "linear_distance_m": 9.738,
+        "kd_distance_m": 14.74,
+        "distance_gap_m": 5.001955
+      },
+      {
+        "scenario": "liverpool_city_centre",
+        "point_index": 3,
+        "query_lat": 53.40752,
+        "query_lon": -2.984852,
+        "linear_ms": 26.625,
+        "kd_tree_ms": 0.058,
+        "speedup_ratio": 459.707,
+        "same_node": false,
+        "linear_distance_m": 34.319,
+        "kd_distance_m": 50.956,
+        "distance_gap_m": 16.637394
+      },
+      {
+        "scenario": "liverpool_city_centre",
+        "point_index": 4,
+        "query_lat": 53.4125,
+        "query_lon": -2.996472,
+        "linear_ms": 26.727,
+        "kd_tree_ms": 0.051,
+        "speedup_ratio": 525.352,
+        "same_node": true,
+        "linear_distance_m": 8.385,
+        "kd_distance_m": 8.385,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "liverpool_city_centre",
+        "point_index": 5,
+        "query_lat": 53.40424,
+        "query_lon": -2.993596,
+        "linear_ms": 26.483,
+        "kd_tree_ms": 0.04,
+        "speedup_ratio": 665.559,
+        "same_node": true,
+        "linear_distance_m": 7.29,
+        "kd_distance_m": 7.29,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "wavertree_suburban",
+        "point_index": 1,
+        "query_lat": 53.397471,
+        "query_lon": -2.931137,
+        "linear_ms": 26.49,
+        "kd_tree_ms": 0.04,
+        "speedup_ratio": 660.861,
+        "same_node": true,
+        "linear_distance_m": 40.644,
+        "kd_distance_m": 40.644,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "wavertree_suburban",
+        "point_index": 2,
+        "query_lat": 53.40867,
+        "query_lon": -2.927781,
+        "linear_ms": 26.463,
+        "kd_tree_ms": 0.039,
+        "speedup_ratio": 681.452,
+        "same_node": true,
+        "linear_distance_m": 24.813,
+        "kd_distance_m": 24.813,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "wavertree_suburban",
+        "point_index": 3,
+        "query_lat": 53.40969,
+        "query_lon": -2.924524,
+        "linear_ms": 26.584,
+        "kd_tree_ms": 0.041,
+        "speedup_ratio": 653.051,
+        "same_node": true,
+        "linear_distance_m": 7.829,
+        "kd_distance_m": 7.829,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "wavertree_suburban",
+        "point_index": 4,
+        "query_lat": 53.404047,
+        "query_lon": -2.927441,
+        "linear_ms": 46.605,
+        "kd_tree_ms": 0.283,
+        "speedup_ratio": 164.417,
+        "same_node": true,
+        "linear_distance_m": 9.092,
+        "kd_distance_m": 9.092,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "wavertree_suburban",
+        "point_index": 5,
+        "query_lat": 53.40967,
+        "query_lon": -2.930089,
+        "linear_ms": 141.715,
+        "kd_tree_ms": 1.01,
+        "speedup_ratio": 140.272,
+        "same_node": false,
+        "linear_distance_m": 14.831,
+        "kd_distance_m": 15.732,
+        "distance_gap_m": 0.900652
+      },
+      {
+        "scenario": "didsbury_suburban",
+        "point_index": 1,
+        "query_lat": 53.408353,
+        "query_lon": -2.230135,
+        "linear_ms": 116.536,
+        "kd_tree_ms": 0.16,
+        "speedup_ratio": 727.597,
+        "same_node": false,
+        "linear_distance_m": 18.721,
+        "kd_distance_m": 19.731,
+        "distance_gap_m": 1.009892
+      },
+      {
+        "scenario": "didsbury_suburban",
+        "point_index": 2,
+        "query_lat": 53.42239,
+        "query_lon": -2.232728,
+        "linear_ms": 102.752,
+        "kd_tree_ms": 0.088,
+        "speedup_ratio": 1167.638,
+        "same_node": false,
+        "linear_distance_m": 11.744,
+        "kd_distance_m": 15.845,
+        "distance_gap_m": 4.100288
+      },
+      {
+        "scenario": "didsbury_suburban",
+        "point_index": 3,
+        "query_lat": 53.412509,
+        "query_lon": -2.229049,
+        "linear_ms": 102.143,
+        "kd_tree_ms": 0.072,
+        "speedup_ratio": 1422.765,
+        "same_node": true,
+        "linear_distance_m": 22.34,
+        "kd_distance_m": 22.34,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "didsbury_suburban",
+        "point_index": 4,
+        "query_lat": 53.41904,
+        "query_lon": -2.234553,
+        "linear_ms": 101.783,
+        "kd_tree_ms": 0.075,
+        "speedup_ratio": 1357.864,
+        "same_node": true,
+        "linear_distance_m": 24.548,
+        "kd_distance_m": 24.548,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "didsbury_suburban",
+        "point_index": 5,
+        "query_lat": 53.409328,
+        "query_lon": -2.22768,
+        "linear_ms": 101.855,
+        "kd_tree_ms": 0.075,
+        "speedup_ratio": 1359.573,
+        "same_node": true,
+        "linear_distance_m": 8.505,
+        "kd_distance_m": 8.505,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "chester_centre",
+        "point_index": 1,
+        "query_lat": 53.196077,
+        "query_lon": -2.886194,
+        "linear_ms": 77.731,
+        "kd_tree_ms": 0.084,
+        "speedup_ratio": 929.98,
+        "same_node": true,
+        "linear_distance_m": 17.093,
+        "kd_distance_m": 17.093,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "chester_centre",
+        "point_index": 2,
+        "query_lat": 53.189733,
+        "query_lon": -2.893434,
+        "linear_ms": 79.821,
+        "kd_tree_ms": 0.131,
+        "speedup_ratio": 608.352,
+        "same_node": true,
+        "linear_distance_m": 18.604,
+        "kd_distance_m": 18.604,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "chester_centre",
+        "point_index": 3,
+        "query_lat": 53.193728,
+        "query_lon": -2.889833,
+        "linear_ms": 82.17,
+        "kd_tree_ms": 0.091,
+        "speedup_ratio": 906.704,
+        "same_node": true,
+        "linear_distance_m": 11.704,
+        "kd_distance_m": 11.704,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "chester_centre",
+        "point_index": 4,
+        "query_lat": 53.190056,
+        "query_lon": -2.884507,
+        "linear_ms": 77.228,
+        "kd_tree_ms": 0.074,
+        "speedup_ratio": 1047.158,
+        "same_node": true,
+        "linear_distance_m": 5.942,
+        "kd_distance_m": 5.942,
+        "distance_gap_m": 0.0
+      },
+      {
+        "scenario": "chester_centre",
+        "point_index": 5,
+        "query_lat": 53.189168,
+        "query_lon": -2.88927,
+        "linear_ms": 77.202,
+        "kd_tree_ms": 0.074,
+        "speedup_ratio": 1041.515,
+        "same_node": true,
+        "linear_distance_m": 6.837,
+        "kd_distance_m": 6.837,
+        "distance_gap_m": 0.0
+      }
+    ]
+  },
+  "spatial_query_benchmark": {
+    "overall": {
+      "scenarios": 4,
+      "median_indexed_hot_path_ms": 2.07,
+      "median_spatial_only_ms": 2.042,
+      "median_forced_seqscan_ms": 105.832,
+      "median_speedup_indexed_vs_spatial_only": 0.986,
+      "median_speedup_indexed_vs_forced_seqscan": 45.487
+    },
+    "by_scenario": [
+      {
+        "scenario": "mcr_city_centre",
+        "class": "dense_city_centre",
+        "route_length_m": 2906.5,
+        "buffer_m": 150.0,
+        "tile_count": 12,
+        "indexed_hot_path": {
+          "timings_ms": [
+            102.67,
+            6.848,
+            5.934,
+            6.021,
+            5.725
+          ],
+          "median_ms": 6.021,
+          "mean_ms": 25.44,
+          "rows_returned": 113,
+          "speedup_vs_no_tile": 0.926,
+          "speedup_vs_forced_seqscan": 17.447,
+          "explain": {
+            "planning_time_ms": 0.769,
+            "execution_time_ms": 5.602,
+            "plan": {
+              "top_node": "Limit",
+              "node_types": [
+                "Limit",
+                "Result",
+                "Sort",
+                "Bitmap Heap Scan",
+                "BitmapAnd",
+                "Bitmap Index Scan",
+                "Bitmap Index Scan",
+                "Bitmap Index Scan"
+              ],
+              "actual_rows": 113,
+              "plan_rows": 1
+            }
+          }
+        },
+        "spatial_only_baseline": {
+          "timings_ms": [
+            5.587,
+            5.609,
+            5.566,
+            5.522,
+            5.575
+          ],
+          "median_ms": 5.575,
+          "mean_ms": 5.572,
+          "rows_returned": 113,
+          "slowdown_vs_indexed": 0.926,
+          "explain": {
+            "planning_time_ms": 0.745,
+            "execution_time_ms": 4.823,
+            "plan": {
+              "top_node": "Limit",
+              "node_types": [
+                "Limit",
+                "Result",
+                "Sort",
+                "Bitmap Heap Scan",
+                "BitmapAnd",
+                "Bitmap Index Scan",
+                "Bitmap Index Scan"
+              ],
+              "actual_rows": 113,
+              "plan_rows": 1
+            }
+          }
+        },
+        "forced_seqscan_baseline": {
+          "timings_ms": [
+            492.551,
+            107.105,
+            105.05,
+            103.476,
+            104.778
+          ],
+          "median_ms": 105.05,
+          "mean_ms": 182.592,
+          "rows_returned": 113,
+          "slowdown_vs_indexed": 17.447,
+          "explain": {
+            "planning_time_ms": 0.664,
+            "execution_time_ms": 106.754,
+            "plan": {
+              "top_node": "Limit",
+              "node_types": [
+                "Limit",
+                "Result",
+                "Sort",
+                "Seq Scan"
+              ],
+              "actual_rows": 113,
+              "plan_rows": 1
+            }
+          }
+        }
+      },
+      {
+        "scenario": "liverpool_city_centre",
+        "class": "dense_city_centre",
+        "route_length_m": 3147.5,
+        "buffer_m": 150.0,
+        "tile_count": 12,
+        "indexed_hot_path": {
+          "timings_ms": [
+            2.612,
+            2.261,
+            2.189,
+            2.119,
+            2.091
+          ],
+          "median_ms": 2.189,
+          "mean_ms": 2.254,
+          "rows_returned": 27,
+          "speedup_vs_no_tile": 0.991,
+          "speedup_vs_forced_seqscan": 48.704,
+          "explain": {
+            "planning_time_ms": 0.851,
+            "execution_time_ms": 1.42,
+            "plan": {
+              "top_node": "Limit",
+              "node_types": [
+                "Limit",
+                "Result",
+                "Sort",
+                "Bitmap Heap Scan",
+                "BitmapAnd",
+                "Bitmap Index Scan",
+                "Bitmap Index Scan"
+              ],
+              "actual_rows": 27,
+              "plan_rows": 1
+            }
+          }
+        },
+        "spatial_only_baseline": {
+          "timings_ms": [
+            2.388,
+            2.316,
+            2.169,
+            2.166,
+            2.125
+          ],
+          "median_ms": 2.169,
+          "mean_ms": 2.233,
+          "rows_returned": 27,
+          "slowdown_vs_indexed": 0.991,
+          "explain": {
+            "planning_time_ms": 0.707,
+            "execution_time_ms": 5.008,
+            "plan": {
+              "top_node": "Limit",
+              "node_types": [
+                "Limit",
+                "Result",
+                "Sort",
+                "Bitmap Heap Scan",
+                "BitmapAnd",
+                "Bitmap Index Scan",
+                "Bitmap Index Scan"
+              ],
+              "actual_rows": 27,
+              "plan_rows": 1
+            }
+          }
+        },
+        "forced_seqscan_baseline": {
+          "timings_ms": [
+            99.644,
+            103.669,
+            107.739,
+            107.169,
+            106.613
+          ],
+          "median_ms": 106.613,
+          "mean_ms": 104.967,
+          "rows_returned": 27,
+          "slowdown_vs_indexed": 48.704,
+          "explain": {
+            "planning_time_ms": 0.747,
+            "execution_time_ms": 107.87,
+            "plan": {
+              "top_node": "Limit",
+              "node_types": [
+                "Limit",
+                "Result",
+                "Sort",
+                "Seq Scan"
+              ],
+              "actual_rows": 27,
+              "plan_rows": 1
+            }
+          }
+        }
+      },
+      {
+        "scenario": "wavertree_suburban",
+        "class": "suburban",
+        "route_length_m": 3181.8,
+        "buffer_m": 150.0,
+        "tile_count": 12,
+        "indexed_hot_path": {
+          "timings_ms": [
+            2.901,
+            1.59,
+            1.46,
+            1.442,
+            1.373
+          ],
+          "median_ms": 1.46,
+          "mean_ms": 1.753,
+          "rows_returned": 11,
+          "speedup_vs_no_tile": 1.02,
+          "speedup_vs_forced_seqscan": 106.313,
+          "explain": {
+            "planning_time_ms": 0.758,
+            "execution_time_ms": 0.452,
+            "plan": {
+              "top_node": "Limit",
+              "node_types": [
+                "Limit",
+                "Result",
+                "Sort",
+                "Bitmap Heap Scan",
+                "BitmapAnd",
+                "Bitmap Index Scan",
+                "Bitmap Index Scan"
+              ],
+              "actual_rows": 11,
+              "plan_rows": 1
+            }
+          }
+        },
+        "spatial_only_baseline": {
+          "timings_ms": [
+            1.447,
+            1.492,
+            1.493,
+            1.489,
+            1.439
+          ],
+          "median_ms": 1.489,
+          "mean_ms": 1.472,
+          "rows_returned": 11,
+          "slowdown_vs_indexed": 1.02,
+          "explain": {
+            "planning_time_ms": 0.632,
+            "execution_time_ms": 0.65,
+            "plan": {
+              "top_node": "Limit",
+              "node_types": [
+                "Limit",
+                "Result",
+                "Sort",
+                "Bitmap Heap Scan",
+                "BitmapAnd",
+                "Bitmap Index Scan",
+                "Bitmap Index Scan"
+              ],
+              "actual_rows": 11,
+              "plan_rows": 1
+            }
+          }
+        },
+        "forced_seqscan_baseline": {
+          "timings_ms": [
+            166.003,
+            164.832,
+            155.217,
+            153.553,
+            153.409
+          ],
+          "median_ms": 155.217,
+          "mean_ms": 158.603,
+          "rows_returned": 11,
+          "slowdown_vs_indexed": 106.313,
+          "explain": {
+            "planning_time_ms": 0.629,
+            "execution_time_ms": 151.72,
+            "plan": {
+              "top_node": "Limit",
+              "node_types": [
+                "Limit",
+                "Result",
+                "Sort",
+                "Seq Scan"
+              ],
+              "actual_rows": 11,
+              "plan_rows": 1
+            }
+          }
+        }
+      },
+      {
+        "scenario": "didsbury_suburban",
+        "class": "suburban",
+        "route_length_m": 3589.2,
+        "buffer_m": 150.0,
+        "tile_count": 16,
+        "indexed_hot_path": {
+          "timings_ms": [
+            3.755,
+            2.03,
+            1.95,
+            1.917,
+            1.894
+          ],
+          "median_ms": 1.95,
+          "mean_ms": 2.309,
+          "rows_returned": 27,
+          "speedup_vs_no_tile": 0.982,
+          "speedup_vs_forced_seqscan": 42.271,
+          "explain": {
+            "planning_time_ms": 0.838,
+            "execution_time_ms": 1.23,
+            "plan": {
+              "top_node": "Limit",
+              "node_types": [
+                "Limit",
+                "Result",
+                "Sort",
+                "Bitmap Heap Scan",
+                "BitmapAnd",
+                "Bitmap Index Scan",
+                "Bitmap Index Scan"
+              ],
+              "actual_rows": 27,
+              "plan_rows": 1
+            }
+          }
+        },
+        "spatial_only_baseline": {
+          "timings_ms": [
+            1.924,
+            1.899,
+            1.914,
+            1.916,
+            1.913
+          ],
+          "median_ms": 1.914,
+          "mean_ms": 1.913,
+          "rows_returned": 27,
+          "slowdown_vs_indexed": 0.982,
+          "explain": {
+            "planning_time_ms": 0.679,
+            "execution_time_ms": 1.254,
+            "plan": {
+              "top_node": "Limit",
+              "node_types": [
+                "Limit",
+                "Result",
+                "Sort",
+                "Bitmap Heap Scan",
+                "BitmapAnd",
+                "Bitmap Index Scan",
+                "Bitmap Index Scan"
+              ],
+              "actual_rows": 27,
+              "plan_rows": 1
+            }
+          }
+        },
+        "forced_seqscan_baseline": {
+          "timings_ms": [
+            82.428,
+            82.765,
+            81.783,
+            81.189,
+            85.448
+          ],
+          "median_ms": 82.428,
+          "mean_ms": 82.723,
+          "rows_returned": 27,
+          "slowdown_vs_indexed": 42.271,
+          "explain": {
+            "planning_time_ms": 0.628,
+            "execution_time_ms": 85.308,
+            "plan": {
+              "top_node": "Limit",
+              "node_types": [
+                "Limit",
+                "Result",
+                "Sort",
+                "Seq Scan"
+              ],
+              "actual_rows": 27,
+              "plan_rows": 1
+            }
+          }
+        }
+      }
+    ]
+  },
+  "origin_latency_benchmark": {
+    "by_scenario": [
+      {
+        "scenario": "dense_mcr_centre",
+        "class": "dense_city_centre",
+        "resolved_origin": "mcr_city_centre",
+        "region": "greater_manchester",
+        "target_m": 2400,
+        "local_nodes_500m": 602,
+        "route_generation_ms": {
+          "count": 3,
+          "mean": 356.255,
+          "median": 346.8,
+          "min": 342.272,
+          "max": 379.693,
+          "stdev": 16.676
+        },
+        "returned_routes": {
+          "count": 3,
+          "mean": 2.0,
+          "median": 2,
+          "min": 2,
+          "max": 2,
+          "stdev": 0.0
+        },
+        "detour_factor": {
+          "count": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null,
+          "stdev": null
+        }
+      },
+      {
+        "scenario": "suburban_wavertree",
+        "class": "suburban",
+        "resolved_origin": "wavertree",
+        "region": "merseyside",
+        "target_m": 2400,
+        "local_nodes_500m": 225,
+        "route_generation_ms": {
+          "count": 3,
+          "mean": 58.883,
+          "median": 57.917,
+          "min": 57.804,
+          "max": 60.928,
+          "stdev": 1.447
+        },
+        "returned_routes": {
+          "count": 3,
+          "mean": 3.0,
+          "median": 3,
+          "min": 3,
+          "max": 3,
+          "stdev": 0.0
+        },
+        "detour_factor": {
+          "count": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null,
+          "stdev": null
+        }
+      },
+      {
+        "scenario": "sparse_semi_rural_cheshire",
+        "class": "sparse_semi_rural",
+        "resolved_origin": "delamere_forest",
+        "region": "cheshire",
+        "target_m": 3600,
+        "local_nodes_500m": 38,
+        "route_generation_ms": {
+          "count": 3,
+          "mean": 24.304,
+          "median": 23.849,
+          "min": 23.741,
+          "max": 25.322,
+          "stdev": 0.721
+        },
+        "returned_routes": {
+          "count": 3,
+          "mean": 3.0,
+          "median": 3,
+          "min": 3,
+          "max": 3,
+          "stdev": 0.0
+        },
+        "detour_factor": {
+          "count": 0,
+          "mean": null,
+          "median": null,
+          "min": null,
+          "max": null,
+          "stdev": null
+        }
+      }
+    ],
+    "by_class": [
+      {
+        "class": "dense_city_centre",
+        "scenarios": 1,
+        "median_route_generation_ms": 346.8,
+        "median_local_nodes_500m": 602,
+        "median_returned_routes": 2,
+        "median_detour_factor": null
+      },
+      {
+        "class": "suburban",
+        "scenarios": 1,
+        "median_route_generation_ms": 57.917,
+        "median_local_nodes_500m": 225,
+        "median_returned_routes": 3,
+        "median_detour_factor": null
+      },
+      {
+        "class": "sparse_semi_rural",
+        "scenarios": 1,
+        "median_route_generation_ms": 23.849,
+        "median_local_nodes_500m": 38,
+        "median_returned_routes": 3,
+        "median_detour_factor": null
+      }
+    ]
+  },
+  "cache_benchmark": {
+    "by_run": [
+      {
+        "endpoint": "pois.near",
+        "scenario": "mcr_city_centre",
+        "class": "dense_city_centre",
+        "cold_ms": 18.375,
+        "warm_ms": 0.297,
+        "speedup_ratio": 61.782,
+        "features_returned": 30,
+        "cached_payload_equal": true
+      },
+      {
+        "endpoint": "pois.near",
+        "scenario": "liverpool_city_centre",
+        "class": "dense_city_centre",
+        "cold_ms": 3.578,
+        "warm_ms": 0.276,
+        "speedup_ratio": 12.973,
+        "features_returned": 30,
+        "cached_payload_equal": true
+      },
+      {
+        "endpoint": "pois.near",
+        "scenario": "wavertree_suburban",
+        "class": "suburban",
+        "cold_ms": 2.012,
+        "warm_ms": 0.156,
+        "speedup_ratio": 12.861,
+        "features_returned": 5,
+        "cached_payload_equal": true
+      },
+      {
+        "endpoint": "pois.along_route",
+        "scenario": "mcr_city_centre_generated_line",
+        "class": "corridor_query",
+        "cold_ms": 20.137,
+        "warm_ms": 0.475,
+        "speedup_ratio": 42.409,
+        "features_returned": 30,
+        "cached_payload_equal": true
+      }
+    ],
+    "by_endpoint": {
+      "pois.along_route": {
+        "runs": 1,
+        "median_cold_ms": 20.137,
+        "median_warm_ms": 0.475,
+        "median_speedup_ratio": 42.409
+      },
+      "pois.near": {
+        "runs": 3,
+        "median_cold_ms": 3.578,
+        "median_warm_ms": 0.276,
+        "median_speedup_ratio": 12.973
+      }
+    }
+  }
+}

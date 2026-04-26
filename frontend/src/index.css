@@ -1,0 +1,74 @@
+/* index.css — Global design tokens & base styles */
+
+:root {
+  /* Font */
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color-scheme: light;
+
+  /* Brand colours */
+  --color-primary:        #0d9488;
+  --color-primary-light:  #14b8a6;
+  --color-primary-dark:   #0f766e;
+  --color-primary-bg:     #f0fdfa;
+  --color-primary-border: #99f6e4;
+
+  /* Surfaces */
+  --color-surface:        #ffffff;
+  --color-surface-2:      #f7fffe;
+  --color-surface-3:      #f0fdfb;
+
+  /* Borders */
+  --color-border:         #e4e7f0;
+  --color-border-strong:  #c9cfe0;
+
+  /* Text */
+  --color-text-primary:   #0f172a;
+  --color-text-secondary: #475569;
+  --color-text-muted:     #94a3b8;
+
+  /* Semantic */
+  --color-success:        #10b981;
+  --color-success-bg:     #ecfdf5;
+  --color-success-border: #a7f3d0;
+  --color-error:          #ef4444;
+  --color-error-bg:       #fef2f2;
+  --color-error-border:   #fecaca;
+  --color-amber:          #f59e0b;
+  --color-amber-bg:       #fffbeb;
+  --color-amber-border:   #fde68a;
+
+  /* Walk / transit accent */
+  --color-walk:           #0d9488;
+  --color-walk-bg:        #f0fdfa;
+  --color-transit:        #f59e0b;
+  --color-transit-bg:     #fffbeb;
+
+  /* Shadows */
+  --shadow-sm:   0 1px 3px rgba(15,23,42,0.08), 0 1px 2px rgba(15,23,42,0.04);
+  --shadow-md:   0 4px 16px rgba(15,23,42,0.10), 0 2px 6px rgba(15,23,42,0.06);
+  --shadow-lg:   0 12px 40px rgba(15,23,42,0.14), 0 4px 12px rgba(15,23,42,0.08);
+  --shadow-blue: 0 4px 20px rgba(13,148,136,0.25);
+
+  /* Radii */
+  --radius-sm:  6px;
+  --radius-md:  10px;
+  --radius-lg:  14px;
+  --radius-xl:  20px;
+  --radius-pill: 999px;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.2s ease;
+  --transition-slow: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html, body, #root { height: 100%; margin: 0; }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  color: var(--color-text-primary);
+  background: var(--color-surface-2);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

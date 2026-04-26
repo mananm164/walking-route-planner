@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Environment / local
+.env
+.env.*
+*.sqlite3
+
+# Large generated data
+backend/data/
+backend/cache/
+data/
+*.graphml
+*.osm
+*.pkl
+*.pickle
+*.zip
+*.sql
+
+# Specific large timetable/data files
+backend/data/RJTTF*.txt
+
+# Recovery / temporary
+.recovery_artifacts/
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

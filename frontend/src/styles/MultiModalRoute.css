@@ -1,0 +1,345 @@
+/* Multi-Modal Route Cards */
+.multimodal-card {
+  border-left: 4px solid #F5A623;
+  background: #FFF8F0;
+  position: relative;
+  overflow: hidden;
+}
+
+.multimodal-card.selected {
+  background: #FFF0D9;
+  box-shadow: 0 4px 12px rgba(245, 166, 35, 0.3);
+}
+
+.route-type-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+}
+
+.route-type-badge.transit {
+  background: #F5A623;
+  color: white;
+}
+
+.route-type-badge.circular {
+  background: #7ED321;
+  color: white;
+}
+
+/* Journey Visualization */
+.journey-visual {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.journey-icon {
+  font-size: 20px;
+}
+
+.journey-arrow {
+  color: #999;
+  font-size: 14px;
+}
+
+.journey-text {
+  font-weight: 600;
+  color: #333;
+  font-size: 16px;
+}
+
+/* Route Stats */
+.route-stats {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+  color: #666;
+}
+
+.stat-item.primary {
+  color: #333;
+  font-weight: 600;
+}
+
+.stat-icon {
+  font-size: 16px;
+}
+
+.stat-value {
+  font-weight: 500;
+}
+
+/* Destination */
+.route-destination {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.destination-label {
+  color: #999;
+  margin-right: 6px;
+}
+
+.destination-name {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Timing */
+.route-timing {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #666;
+}
+
+.timing-label {
+  color: #999;
+}
+
+.timing-value {
+  font-weight: 600;
+  color: #333;
+}
+
+.timing-separator {
+  color: #999;
+}
+
+/* Route Color Bar */
+.route-color-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+}
+
+/* Route Detail Panel */
+.route-detail-panel {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  border-top: 1px solid #ddd;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.1);
+  max-height: 60vh;
+  overflow-y: auto;
+  z-index: 1000;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.detail-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 1;
+}
+
+.detail-panel-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.close-button {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #999;
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.close-button:hover {
+  background: #f5f5f5;
+  color: #333;
+}
+
+.detail-panel-content {
+  padding: 16px;
+}
+
+/* Detail Summary */
+.detail-summary {
+  background: #f9f9f9;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.summary-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.summary-label {
+  font-size: 12px;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.summary-value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Legs List */
+.legs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.leg-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  border-left: 3px solid #ddd;
+}
+
+.leg-item:first-child {
+  border-left-color: #4A90E2;
+}
+
+.leg-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.leg-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.leg-title {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+}
+
+.leg-details {
+  font-size: 13px;
+  color: #666;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.detail-separator {
+  margin: 0 6px;
+  color: #ccc;
+}
+
+/* Transit-specific details */
+.transit-stops {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.stop-name {
+  font-weight: 500;
+  color: #333;
+}
+
+.stop-arrow {
+  color: #999;
+}
+
+.transit-times {
+  display: flex;
+  gap: 8px;
+  color: #666;
+  font-size: 12px;
+}
+
+/* Map markers */
+.transit-stop-marker {
+  background: none;
+  border: none;
+}
+
+.stop-marker {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .route-detail-panel {
+    max-height: 70vh;
+  }
+
+  .route-stats {
+    gap: 12px;
+  }
+
+  .detail-summary {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .legs-list {
+    gap: 8px;
+  }
+
+  .leg-item {
+    padding: 10px;
+  }
+}

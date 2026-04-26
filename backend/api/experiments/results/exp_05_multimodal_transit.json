@@ -1,0 +1,2137 @@
+{
+  "meta": {
+    "generated_at_epoch_s": 1776694673.855,
+    "duration_s": 204.67,
+    "result_path": "/app/api/experiments/results/exp_05_multimodal_transit.json"
+  },
+  "experiment_5a_csa_correctness": {
+    "total_pairs": 15,
+    "csa_found_route": 13,
+    "csa_no_route": 2,
+    "errors": 0,
+    "connection_builder": {
+      "uses_spatial_scoping_when_stop_coordinates_exist": true,
+      "spatially_scoped_cases": 15,
+      "unscoped_cases": 0,
+      "arrival_match_tolerance_seconds": 60
+    },
+    "overall": {
+      "exact_match_rate": 1.0,
+      "mean_arrival_error_seconds": 26180.077,
+      "transfer_match_rate": 0.692
+    },
+    "by_class": {
+      "direct": {
+        "count": 8,
+        "exact_match_rate": 1.0,
+        "mean_error_seconds": 10615.625
+      },
+      "one_transfer": {
+        "count": 5,
+        "exact_match_rate": 1.0,
+        "mean_error_seconds": 51083.2
+      }
+    },
+    "cases": [
+      {
+        "id": "direct_01",
+        "class": "direct",
+        "origin_stop_id": "146955",
+        "dest_stop_id": "149062",
+        "depart_time": "12:04",
+        "expected_arrival": "12:38",
+        "expected_route": "610",
+        "expected_transfers": 0,
+        "trip_id": "13401_31",
+        "origin_stop_name": "Marus Bridge Retail Park",
+        "dest_stop_name": "Norwood Avenue",
+        "n_stops_between": 36,
+        "note": "Auto-sampled from trip 13401_31 on route 610",
+        "csa_arrival": "12:38",
+        "csa_transfers": 0,
+        "arrival_match": true,
+        "arrival_error_seconds": 49,
+        "arrival_comparision": "exact",
+        "transfer_match": true,
+        "csa_found_route": true,
+        "build_connections_ms": 2827.1,
+        "csa_scan_ms": 27.0,
+        "spatial_scope_used": true,
+        "transit_connections_loaded": 22651,
+        "footpath_connections_loaded": 105010,
+        "csa_connections_used": 36
+      },
+      {
+        "id": "direct_02",
+        "class": "direct",
+        "origin_stop_id": "50980",
+        "dest_stop_id": "77165",
+        "depart_time": "09:33",
+        "expected_arrival": "09:57",
+        "expected_route": "219",
+        "expected_transfers": 0,
+        "trip_id": "12656_84",
+        "origin_stop_name": "Kay Street",
+        "dest_stop_name": "Oxford Park Sports Centre",
+        "n_stops_between": 23,
+        "note": "Auto-sampled from trip 12656_84 on route 219",
+        "csa_arrival": "09:57",
+        "csa_transfers": 0,
+        "arrival_match": true,
+        "arrival_error_seconds": 31,
+        "arrival_comparision": "exact",
+        "transfer_match": true,
+        "csa_found_route": true,
+        "build_connections_ms": 4898.7,
+        "csa_scan_ms": 76.5,
+        "spatial_scope_used": true,
+        "transit_connections_loaded": 80147,
+        "footpath_connections_loaded": 160440,
+        "csa_connections_used": 23
+      },
+      {
+        "id": "direct_03",
+        "class": "direct",
+        "origin_stop_id": "146026",
+        "dest_stop_id": "146768",
+        "depart_time": "15:22",
+        "expected_arrival": "15:46",
+        "expected_route": "949",
+        "expected_transfers": 0,
+        "trip_id": "12972_1",
+        "origin_stop_name": "Peter Street",
+        "dest_stop_name": "Marus Avenue",
+        "n_stops_between": 19,
+        "note": "Auto-sampled from trip 12972_1 on route 949",
+        "csa_arrival": "15:46",
+        "csa_transfers": 0,
+        "arrival_match": true,
+        "arrival_error_seconds": 48,
+        "arrival_comparision": "exact",
+        "transfer_match": true,
+        "csa_found_route": true,
+        "build_connections_ms": 806.2,
+        "csa_scan_ms": 16.0,
+        "spatial_scope_used": true,
+        "transit_connections_loaded": 13463,
+        "footpath_connections_loaded": 63562,
+        "csa_connections_used": 19
+      },
+      {
+        "id": "direct_04",
+        "class": "direct",
+        "origin_stop_id": "2800S61044A",
+        "dest_stop_id": "2800S60096A",
+        "depart_time": "19:26",
+        "expected_arrival": "19:46",
+        "expected_route": "46",
+        "expected_transfers": 0,
+        "trip_id": "9971",
+        "origin_stop_name": "Shaws Avenue, ",
+        "dest_stop_name": "Meols Cop Station, ",
+        "n_stops_between": 20,
+        "note": "Auto-sampled from trip 9971 on route 46",
+        "csa_arrival": "19:46",
+        "csa_transfers": 0,
+        "arrival_match": true,
+        "arrival_error_seconds": 0,
+        "arrival_comparision": "exact",
+        "transfer_match": true,
+        "csa_found_route": true,
+        "build_connections_ms": 734.6,
+        "csa_scan_ms": 7.1,
+        "spatial_scope_used": true,
+        "transit_connections_loaded": 2309,
+        "footpath_connections_loaded": 17086,
+        "csa_connections_used": 18
+      },
+      {
+        "id": "direct_05",
+        "class": "direct",
+        "origin_stop_id": "BRKNHDN",
+        "dest_stop_id": "BRKNHDN",
+        "depart_time": "19:04",
+        "expected_arrival": "19:32",
+        "expected_route": "ME",
+        "expected_transfers": 0,
+        "trip_id": "trip_1377",
+        "origin_stop_name": "Birkenhead North",
+        "dest_stop_name": "Birkenhead North",
+        "n_stops_between": 12,
+        "note": "Auto-sampled from trip trip_1377 on route ME",
+        "csa_arrival": "19:04",
+        "csa_transfers": 0,
+        "arrival_match": true,
+        "arrival_error_seconds": 84720,
+        "arrival_comparision": "csa_found_better",
+        "transfer_match": true,
+        "csa_found_route": true,
+        "build_connections_ms": 636.8,
+        "csa_scan_ms": 4.5,
+        "spatial_scope_used": true,
+        "transit_connections_loaded": 3675,
+        "footpath_connections_loaded": 17382,
+        "csa_connections_used": 0
+      },
+      {
+        "id": "direct_06",
+        "class": "direct",
+        "origin_stop_id": "131262",
+        "dest_stop_id": "131376",
+        "depart_time": "18:00",
+        "expected_arrival": "18:25",
+        "expected_route": "85A",
+        "expected_transfers": 0,
+        "trip_id": "11520_27",
+        "origin_stop_name": "Royal Northern College of Music",
+        "dest_stop_name": "Cundiff Road",
+        "n_stops_between": 22,
+        "note": "Auto-sampled from trip 11520_27 on route 85A",
+        "csa_arrival": "18:25",
+        "csa_transfers": 0,
+        "arrival_match": true,
+        "arrival_error_seconds": 1,
+        "arrival_comparision": "exact",
+        "transfer_match": true,
+        "csa_found_route": true,
+        "build_connections_ms": 2452.4,
+        "csa_scan_ms": 65.3,
+        "spatial_scope_used": true,
+        "transit_connections_loaded": 52543,
+        "footpath_connections_loaded": 108084,
+        "csa_connections_used": 22
+      },
+      {
+        "id": "direct_07",
+        "class": "direct",
+        "origin_stop_id": "127903",
+        "dest_stop_id": "143234",
+        "depart_time": "10:43",
+        "expected_arrival": "11:21",
+        "expected_route": "22",
+        "expected_transfers": 0,
+        "trip_id": "13391_100",
+        "origin_stop_name": "Bindloss Avenue",
+        "dest_stop_name": "Edward Street",
+        "n_stops_between": 45,
+        "note": "Auto-sampled from trip 13391_100 on route 22",
+        "csa_arrival": "11:21",
+        "csa_transfers": 0,
+        "arrival_match": true,
+        "arrival_error_seconds": 25,
+        "arrival_comparision": "exact",
+        "transfer_match": true,
+        "csa_found_route": true,
+        "build_connections_ms": 2898.5,
+        "csa_scan_ms": 62.4,
+        "spatial_scope_used": true,
+        "transit_connections_loaded": 51981,
+        "footpath_connections_loaded": 133046,
+        "csa_connections_used": 45
+      },
+      {
+        "id": "direct_08",
+        "class": "direct",
+        "origin_stop_id": "95920",
+        "dest_stop_id": "99310",
+        "depart_time": "20:39",
+        "expected_arrival": "21:02",
+        "expected_route": "135",
+        "expected_transfers": 0,
+        "trip_id": "13291_262",
+        "origin_stop_name": "Bignor Street",
+        "dest_stop_name": "Blackford Bridge",
+        "n_stops_between": 30,
+        "note": "Auto-sampled from trip 13291_262 on route 135",
+        "csa_arrival": "21:02",
+        "csa_transfers": 0,
+        "arrival_match": true,
+        "arrival_error_seconds": 51,
+        "arrival_comparision": "exact",
+        "transfer_match": true,
+        "csa_found_route": true,
+        "build_connections_ms": 2667.0,
+        "csa_scan_ms": 51.0,
+        "spatial_scope_used": true,
+        "transit_connections_loaded": 37326,
+        "footpath_connections_loaded": 176126,
+        "csa_connections_used": 30
+      },
+      {
+        "id": "transfer_01",
+        "class": "one_transfer",
+        "origin_stop_id": "2800S41208A",
+        "dest_stop_id": "2800S40071B",
+        "depart_time": "08:48",
+        "expected_arrival": "10:05",
+        "expected_route": "86A \u2192 82",
+        "expected_transfers": 1,
+        "transfer_stop_from": "2800S43098B",
+        "transfer_stop_to": "2800S43045B",
+        "transfer_walk_seconds": 289,
+        "origin_stop_name": "Sandon Street, ",
+        "dest_stop_name": "Florence Street, ",
+        "od_distance_m": 4175,
+        "ground_truth_source": "StopTime records",
+        "leg1_trip_id": "12204",
+        "leg2_trip_id": "4518",
+        "transfer_ready_time": "09:09",
+        "note": "Leg 1: 86A trip 12204, board Sandon Street,  08:48, alight Wembley Road,  09:05. Walk 289s. Leg 2: 82 trip 4518, board Reedale Road,  09:18, alight Florence Street,  10:05.",
+        "csa_arrival": "09:17",
+        "csa_transfers": 2,
+        "arrival_match": true,
+        "arrival_error_seconds": 83544,
+        "arrival_comparision": "csa_found_better",
+        "transfer_match": false,
+        "csa_found_route": true,
+        "build_connections_ms": 1602.9,
+        "csa_scan_ms": 21.5,
+        "spatial_scope_used": true,
+        "transit_connections_loaded": 32257,
+        "footpath_connections_loaded": 61052,
+        "csa_connections_used": 9
+      },
+      {
+        "id": "transfer_02",
+        "class": "one_transfer",
+        "origin_stop_id": "131353",
+        "dest_stop_id": "137496",
+        "depart_time": "11:47",
+        "expected_arrival": "12:52",
+        "expected_route": "85 \u2192 15",
+        "expected_transfers": 1,
+        "transfer_stop_from": "130019",
+        "transfer_stop_to": "131283",
+        "transfer_walk_seconds": 288,
+        "origin_stop_name": "Wyverne Road",
+        "dest_stop_name": "Barton Road",
+        "od_distance_m": 6675,
+        "ground_truth_source": "StopTime records",
+        "leg1_trip_id": "11521_668",
+        "leg2_trip_id": "12951_100",
+        "transfer_ready_time": "12:04",
+        "note": "Leg 1: 85 trip 11521_668, board Wyverne Road 11:47, alight Hulme High Street Retail Park 11:59. Walk 288s. Leg 2: 15 trip 12951_100, board Princess Road 12:20, alight Barton Road 12:52.",
+        "csa_arrival": "12:28",
+        "csa_transfers": 2,
+        "arrival_match": true,
+        "arrival_error_seconds": 84971,
+        "arrival_comparision": "csa_found_better",
+        "transfer_match": false,
+        "csa_found_route": true,
+        "build_connections_ms": 2411.8,
+        "csa_scan_ms": 37.7,
+        "spatial_scope_used": true,
+        "transit_connections_loaded": 54445,
+        "footpath_connections_loaded": 91678,
+        "csa_connections_used": 25
+      },
+      {
+        "id": "transfer_03",
+        "class": "one_transfer",
+        "origin_stop_id": "130050",
+        "dest_stop_id": "123407",
+        "depart_time": "10:39",
+        "expected_arrival": "11:31",
+        "expected_route": "101 \u2192 Navy Line",
+        "expected_transfers": 1,
+        "transfer_stop_from": "132510",
+        "transfer_stop_to": "123371",
+        "transfer_walk_seconds": 114,
+        "origin_stop_name": "Boundary Lane",
+        "dest_stop_name": "Shadowmoss (Manchester Metrolink)",
+        "od_distance_m": 10609,
+        "ground_truth_source": "StopTime records",
+        "leg1_trip_id": "11516_269",
+        "leg2_trip_id": "13558_108",
+        "transfer_ready_time": "11:12",
+        "note": "Leg 1: 101 trip 11516_269, board Boundary Lane 10:39, alight Roundthorn Road 11:10. Walk 114s. Leg 2: Navy Line trip 13558_108, board Roundthorn (Manchester Metrolink) 11:16, alight Shadowmoss (Manchester Metrolink) 11:31.",
+        "csa_arrival": "11:47",
+        "csa_transfers": 1,
+        "arrival_match": true,
+        "arrival_error_seconds": 981,
+        "arrival_comparision": "csa_found_better",
+        "transfer_match": true,
+        "csa_found_route": true,
+        "build_connections_ms": 4260.4,
+        "csa_scan_ms": 83.2,
+        "spatial_scope_used": true,
+        "transit_connections_loaded": 92092,
+        "footpath_connections_loaded": 177988,
+        "csa_connections_used": 30
+      },
+      {
+        "id": "transfer_04",
+        "class": "one_transfer",
+        "origin_stop_id": "069000014270",
+        "dest_stop_id": "138648",
+        "depart_time": "14:04",
+        "expected_arrival": "14:45",
+        "expected_route": "10A \u2192 5A",
+        "expected_transfers": 1,
+        "transfer_stop_from": "069000010280",
+        "transfer_stop_to": "44282",
+        "transfer_walk_seconds": 144,
+        "origin_stop_name": "Farnworth Road, ",
+        "dest_stop_name": "Ackers Lane",
+        "od_distance_m": 19639,
+        "ground_truth_source": "StopTime records",
+        "leg1_trip_id": "3553",
+        "leg2_trip_id": "12996_10",
+        "transfer_ready_time": "13:54",
+        "note": "Leg 1: 10A trip 3553, board Farnworth Road,  14:04, alight Town Hall,  13:52. Walk 144s. Leg 2: 5A trip 12996_10, board Legh Street 13:55, alight Ackers Lane 14:45.",
+        "csa_arrival": null,
+        "csa_transfers": null,
+        "arrival_match": false,
+        "arrival_error_seconds": null,
+        "arrival_comparison": null,
+        "transfer_match": null,
+        "csa_found_route": false,
+        "build_connections_ms": 5452.8,
+        "csa_scan_ms": 38.1,
+        "spatial_scope_used": true,
+        "transit_connections_loaded": 109595,
+        "footpath_connections_loaded": 285948
+      },
+      {
+        "id": "transfer_05",
+        "class": "one_transfer",
+        "origin_stop_id": "135501",
+        "dest_stop_id": "MNCRPIC",
+        "depart_time": "08:52",
+        "expected_arrival": "09:16",
+        "expected_route": "384 \u2192 NT",
+        "expected_transfers": 1,
+        "transfer_stop_from": "135497",
+        "transfer_stop_to": "BREDBRY",
+        "transfer_walk_seconds": 164,
+        "origin_stop_name": "Morrisons",
+        "dest_stop_name": "Manchester Piccadilly",
+        "od_distance_m": 9630,
+        "ground_truth_source": "StopTime records",
+        "leg1_trip_id": "11534_36",
+        "leg2_trip_id": "trip_2110",
+        "transfer_ready_time": "08:56",
+        "note": "Leg 1: 384 trip 11534_36, board Morrisons 08:52, alight Stockport Road East 08:54. Walk 164s. Leg 2: NT trip trip_2110, board Bredbury 08:59, alight Manchester Piccadilly 09:16.",
+        "csa_arrival": "09:32",
+        "csa_transfers": 0,
+        "arrival_match": true,
+        "arrival_error_seconds": 960,
+        "arrival_comparision": "csa_found_better",
+        "transfer_match": false,
+        "csa_found_route": true,
+        "build_connections_ms": 5568.2,
+        "csa_scan_ms": 55.6,
+        "spatial_scope_used": true,
+        "transit_connections_loaded": 122199,
+        "footpath_connections_loaded": 261700,
+        "csa_connections_used": 4
+      },
+      {
+        "id": "transfer_06",
+        "class": "one_transfer",
+        "origin_stop_id": "2800S24003F",
+        "dest_stop_id": "2800S23003A",
+        "depart_time": "14:55",
+        "expected_arrival": "15:30",
+        "expected_route": "410 \u2192 432",
+        "expected_transfers": 1,
+        "transfer_stop_from": "2800S24005G",
+        "transfer_stop_to": "2800S24006A",
+        "transfer_walk_seconds": 293,
+        "origin_stop_name": "Dominick House, ",
+        "dest_stop_name": "Cressingham Road, ",
+        "od_distance_m": 2137,
+        "ground_truth_source": "StopTime records",
+        "leg1_trip_id": "14063",
+        "leg2_trip_id": "13192",
+        "transfer_ready_time": "15:00",
+        "note": "Leg 1: 410 trip 14063, board Dominick House,  14:55, alight Rullerton Road,  14:56. Walk 293s. Leg 2: 432 trip 13192, board Seaview Avenue,  15:24, alight Cressingham Road,  15:30.",
+        "csa_arrival": "15:06",
+        "csa_transfers": 0,
+        "arrival_match": true,
+        "arrival_error_seconds": 84960,
+        "arrival_comparision": "csa_found_better",
+        "transfer_match": false,
+        "csa_found_route": true,
+        "build_connections_ms": 1538.9,
+        "csa_scan_ms": 11.0,
+        "spatial_scope_used": true,
+        "transit_connections_loaded": 23192,
+        "footpath_connections_loaded": 51350,
+        "csa_connections_used": 7
+      },
+      {
+        "id": "transfer_07",
+        "class": "one_transfer",
+        "origin_stop_id": "51280",
+        "dest_stop_id": "62277",
+        "depart_time": "09:54",
+        "expected_arrival": "11:08",
+        "expected_route": "182 \u2192 57",
+        "expected_transfers": 1,
+        "transfer_stop_from": "62597",
+        "transfer_stop_to": "62310",
+        "transfer_walk_seconds": 138,
+        "origin_stop_name": "Ten Acres Lane",
+        "dest_stop_name": "Manor Street",
+        "od_distance_m": 8846,
+        "ground_truth_source": "StopTime records",
+        "leg1_trip_id": "11250_22",
+        "leg2_trip_id": "8686_29",
+        "transfer_ready_time": "10:43",
+        "note": "Leg 1: 182 trip 11250_22, board Ten Acres Lane 09:54, alight Chancery Lane 10:41. Walk 138s. Leg 2: 57 trip 8686_29, board King Albert Street 10:47, alight Manor Street 11:08.",
+        "csa_arrival": null,
+        "csa_transfers": null,
+        "arrival_match": false,
+        "arrival_error_seconds": null,
+        "arrival_comparison": null,
+        "transfer_match": null,
+        "csa_found_route": false,
+        "build_connections_ms": 3969.6,
+        "csa_scan_ms": 82.8,
+        "spatial_scope_used": true,
+        "transit_connections_loaded": 84880,
+        "footpath_connections_loaded": 191558
+      }
+    ]
+  },
+  "experiment_5b_spatial_scoping": {
+    "by_band": {
+      "short_1_2km": {
+        "pairs": 3,
+        "mean_scoped_connections": 54340.0,
+        "mean_unscoped_connections": 268943.0,
+        "mean_connection_reduction": 0.798,
+        "mean_scoped_time_ms": 2553.9,
+        "mean_unscoped_time_ms": 1623.8,
+        "mean_speedup": 0.68
+      },
+      "medium_5_8km": {
+        "pairs": 3,
+        "mean_scoped_connections": 59380.0,
+        "mean_unscoped_connections": 268943.0,
+        "mean_connection_reduction": 0.779,
+        "mean_scoped_time_ms": 3008.3,
+        "mean_unscoped_time_ms": 1780.8,
+        "mean_speedup": 0.68
+      },
+      "long_12_18km": {
+        "pairs": 3,
+        "mean_scoped_connections": 60023.0,
+        "mean_unscoped_connections": 268943.0,
+        "mean_connection_reduction": 0.777,
+        "mean_scoped_time_ms": 2907.1,
+        "mean_unscoped_time_ms": 1401.6,
+        "mean_speedup": 12.87
+      },
+      "cross_region_20km": {
+        "pairs": 3,
+        "mean_scoped_connections": 195781.0,
+        "mean_unscoped_connections": 268943.0,
+        "mean_connection_reduction": 0.272,
+        "mean_scoped_time_ms": 10958.1,
+        "mean_unscoped_time_ms": 1542.4,
+        "mean_speedup": 0.22
+      }
+    },
+    "cases": [
+      {
+        "id": "short_01",
+        "band": "short_1_2km",
+        "origin": [
+          53.4808,
+          -2.2426
+        ],
+        "dest": [
+          53.487,
+          -2.23
+        ],
+        "note": "Manchester Piccadilly \u2192 Northern Quarter ~1.2km",
+        "straight_line_m": 1082,
+        "scoped": {
+          "transit_connections": 53392,
+          "footpath_connections": 95838,
+          "unique_stops": 1954,
+          "build_time_ms": 2388.3
+        },
+        "unscoped": {
+          "transit_connections": 268943,
+          "footpath_connections": 5932222,
+          "unique_stops": 19317,
+          "build_time_ms": 1592.6
+        },
+        "connection_reduction_ratio": 0.801,
+        "time_speedup_factor": 0.67
+      },
+      {
+        "id": "short_02",
+        "band": "short_1_2km",
+        "origin": [
+          53.4084,
+          -2.9916
+        ],
+        "dest": [
+          53.402,
+          -2.98
+        ],
+        "note": "Liverpool centre \u2192 south ~1.5km",
+        "straight_line_m": 1048,
+        "scoped": {
+          "transit_connections": 27281,
+          "footpath_connections": 48170,
+          "unique_stops": 1099,
+          "build_time_ms": 1549.1
+        },
+        "unscoped": {
+          "transit_connections": 268943,
+          "footpath_connections": 5932222,
+          "unique_stops": 19317,
+          "build_time_ms": 1269.9
+        },
+        "connection_reduction_ratio": 0.899,
+        "time_speedup_factor": 0.82
+      },
+      {
+        "id": "short_03",
+        "band": "short_1_2km",
+        "origin": [
+          53.4808,
+          -2.2426
+        ],
+        "dest": [
+          53.475,
+          -2.255
+        ],
+        "note": "Manchester Piccadilly \u2192 Deansgate ~1.0km",
+        "straight_line_m": 1044,
+        "scoped": {
+          "transit_connections": 82346,
+          "footpath_connections": 151928,
+          "unique_stops": 3415,
+          "build_time_ms": 3724.3
+        },
+        "unscoped": {
+          "transit_connections": 268943,
+          "footpath_connections": 5932222,
+          "unique_stops": 19317,
+          "build_time_ms": 2008.9
+        },
+        "connection_reduction_ratio": 0.694,
+        "time_speedup_factor": 0.54
+      },
+      {
+        "id": "medium_01",
+        "band": "medium_5_8km",
+        "origin": [
+          53.4808,
+          -2.2426
+        ],
+        "dest": [
+          53.4165,
+          -2.2311
+        ],
+        "note": "Manchester centre \u2192 Didsbury ~7km",
+        "straight_line_m": 7190,
+        "scoped": {
+          "transit_connections": 81760,
+          "footpath_connections": 149308,
+          "unique_stops": 3298,
+          "build_time_ms": 3899.4
+        },
+        "unscoped": {
+          "transit_connections": 268943,
+          "footpath_connections": 5932222,
+          "unique_stops": 19317,
+          "build_time_ms": 1749.6
+        },
+        "connection_reduction_ratio": 0.696,
+        "time_speedup_factor": 0.45
+      },
+      {
+        "id": "medium_02",
+        "band": "medium_5_8km",
+        "origin": [
+          53.4084,
+          -2.9916
+        ],
+        "dest": [
+          53.371,
+          -2.947
+        ],
+        "note": "Liverpool centre \u2192 Aigburth ~5km",
+        "straight_line_m": 5103,
+        "scoped": {
+          "transit_connections": 27811,
+          "footpath_connections": 48500,
+          "unique_stops": 1131,
+          "build_time_ms": 1804.2
+        },
+        "unscoped": {
+          "transit_connections": 268943,
+          "footpath_connections": 5932222,
+          "unique_stops": 19317,
+          "build_time_ms": 2031.5
+        },
+        "connection_reduction_ratio": 0.897,
+        "time_speedup_factor": 1.13
+      },
+      {
+        "id": "medium_03",
+        "band": "medium_5_8km",
+        "origin": [
+          53.4808,
+          -2.2426
+        ],
+        "dest": [
+          53.5333,
+          -2.2833
+        ],
+        "note": "Manchester centre \u2192 Prestwich ~6km",
+        "straight_line_m": 6428,
+        "scoped": {
+          "transit_connections": 68569,
+          "footpath_connections": 136340,
+          "unique_stops": 3071,
+          "build_time_ms": 3321.4
+        },
+        "unscoped": {
+          "transit_connections": 268943,
+          "footpath_connections": 5932222,
+          "unique_stops": 19317,
+          "build_time_ms": 1561.3
+        },
+        "connection_reduction_ratio": 0.745,
+        "time_speedup_factor": 0.47
+      },
+      {
+        "id": "long_01",
+        "band": "long_12_18km",
+        "origin": [
+          53.4808,
+          -2.2426
+        ],
+        "dest": [
+          53.329,
+          -2.231
+        ],
+        "note": "Manchester centre \u2192 Wilmslow ~17km",
+        "straight_line_m": 16897,
+        "scoped": {
+          "transit_connections": 127730,
+          "footpath_connections": 282694,
+          "unique_stops": 6975,
+          "build_time_ms": 6294.4
+        },
+        "unscoped": {
+          "transit_connections": 268943,
+          "footpath_connections": 5932222,
+          "unique_stops": 19317,
+          "build_time_ms": 1648.9
+        },
+        "connection_reduction_ratio": 0.525,
+        "time_speedup_factor": 0.26
+      },
+      {
+        "id": "long_02",
+        "band": "long_12_18km",
+        "origin": [
+          53.477,
+          -3.033
+        ],
+        "dest": [
+          53.371,
+          -2.947
+        ],
+        "note": "Crosby \u2192 Aigburth ~13km",
+        "straight_line_m": 13092,
+        "scoped": {
+          "transit_connections": 52163,
+          "footpath_connections": 96242,
+          "unique_stops": 2469,
+          "build_time_ms": 2394.0
+        },
+        "unscoped": {
+          "transit_connections": 268943,
+          "footpath_connections": 5932222,
+          "unique_stops": 19317,
+          "build_time_ms": 1316.4
+        },
+        "connection_reduction_ratio": 0.806,
+        "time_speedup_factor": 0.55
+      },
+      {
+        "id": "long_03",
+        "band": "long_12_18km",
+        "origin": [
+          53.1905,
+          -2.891
+        ],
+        "dest": [
+          53.168,
+          -2.66
+        ],
+        "note": "Chester centre \u2192 Tarporley ~16km",
+        "straight_line_m": 15596,
+        "scoped": {
+          "transit_connections": 176,
+          "footpath_connections": 18,
+          "unique_stops": 20,
+          "build_time_ms": 32.8
+        },
+        "unscoped": {
+          "transit_connections": 268943,
+          "footpath_connections": 5932222,
+          "unique_stops": 19317,
+          "build_time_ms": 1239.6
+        },
+        "connection_reduction_ratio": 0.999,
+        "time_speedup_factor": 37.79
+      },
+      {
+        "id": "cross_01",
+        "band": "cross_region_20km",
+        "origin": [
+          53.4808,
+          -2.2426
+        ],
+        "dest": [
+          53.4084,
+          -2.9916
+        ],
+        "note": "Manchester \u2192 Liverpool ~50km",
+        "straight_line_m": 50253,
+        "scoped": {
+          "transit_connections": 263421,
+          "footpath_connections": 692604,
+          "unique_stops": 18485,
+          "build_time_ms": 15667.7
+        },
+        "unscoped": {
+          "transit_connections": 268943,
+          "footpath_connections": 5932222,
+          "unique_stops": 19317,
+          "build_time_ms": 1652.7
+        },
+        "connection_reduction_ratio": 0.021,
+        "time_speedup_factor": 0.11
+      },
+      {
+        "id": "cross_02",
+        "band": "cross_region_20km",
+        "origin": [
+          53.4808,
+          -2.2426
+        ],
+        "dest": [
+          53.1905,
+          -2.891
+        ],
+        "note": "Manchester \u2192 Chester ~55km",
+        "straight_line_m": 53809,
+        "scoped": {
+          "transit_connections": 263671,
+          "footpath_connections": 693054,
+          "unique_stops": 18523,
+          "build_time_ms": 14038.5
+        },
+        "unscoped": {
+          "transit_connections": 268943,
+          "footpath_connections": 5932222,
+          "unique_stops": 19317,
+          "build_time_ms": 1642.0
+        },
+        "connection_reduction_ratio": 0.02,
+        "time_speedup_factor": 0.12
+      },
+      {
+        "id": "cross_03",
+        "band": "cross_region_20km",
+        "origin": [
+          53.4084,
+          -2.9916
+        ],
+        "dest": [
+          53.1905,
+          -2.891
+        ],
+        "note": "Liverpool \u2192 Chester ~30km",
+        "straight_line_m": 25135,
+        "scoped": {
+          "transit_connections": 60250,
+          "footpath_connections": 136944,
+          "unique_stops": 3417,
+          "build_time_ms": 3168.1
+        },
+        "unscoped": {
+          "transit_connections": 268943,
+          "footpath_connections": 5932222,
+          "unique_stops": 19317,
+          "build_time_ms": 1332.5
+        },
+        "connection_reduction_ratio": 0.776,
+        "time_speedup_factor": 0.42
+      }
+    ]
+  },
+  "experiment_5c_mode_diverse_selection": {
+    "search_radius_m": 600,
+    "max_per_type": {
+      "bus": 4,
+      "tram": 2,
+      "train": 2
+    },
+    "max_total": 8,
+    "min_spread_m": 150.0,
+    "summary": {
+      "origins_tested": 9,
+      "mean_diverse_distinct_types": 1.56,
+      "mean_naive_distinct_types": 1.22,
+      "mean_diverse_spread_m": 435.3,
+      "mean_naive_spread_m": 342.3,
+      "origins_with_tram_diverse": 2,
+      "origins_with_tram_naive": 1,
+      "origins_with_train_diverse": 5,
+      "origins_with_train_naive": 3,
+      "route_probes_with_tram_or_train_diverse": 5,
+      "route_probes_with_tram_or_train_naive": 5
+    },
+    "cases": [
+      {
+        "origin": {
+          "label": "mcr_piccadilly",
+          "class": "dense_city_centre",
+          "lat": 53.4808,
+          "lon": -2.2426
+        },
+        "diverse": {
+          "count": 7,
+          "type_distribution": {
+            "bus": 4,
+            "tram": 2,
+            "train": 1
+          },
+          "distinct_types": 3,
+          "mean_pairwise_spread_m": 340.3,
+          "stop_names": [
+            "Cheapside",
+            "Manchester Town Hall",
+            "Mosley Street",
+            "St James Square",
+            "Market Street (Manchester Metrolink)",
+            "St Peter's Square (Manchester Metrolink)",
+            "Chorlton Street Coach Station"
+          ]
+        },
+        "naive": {
+          "count": 8,
+          "type_distribution": {
+            "bus": 8
+          },
+          "distinct_types": 1,
+          "mean_pairwise_spread_m": 243.4,
+          "stop_names": [
+            "Cheapside",
+            "Cheapside",
+            "Manchester Town Hall",
+            "Mosley Street",
+            "Chinatown",
+            "St James Square",
+            "George Street",
+            "St James Square"
+          ]
+        },
+        "route_probe": {
+          "destination": {
+            "lat": 53.4165,
+            "lon": -2.2311,
+            "label": "Didsbury"
+          },
+          "diverse": {
+            "routes_found": 1,
+            "transit_routes_found": 1,
+            "fallback_routes_found": 0,
+            "transit_stop_types_used": [
+              "tram"
+            ],
+            "origin_boarding_stop_types_used": [
+              "tram"
+            ],
+            "uses_tram_or_train_from_origin": true,
+            "errors": []
+          },
+          "naive": {
+            "routes_found": 1,
+            "transit_routes_found": 1,
+            "fallback_routes_found": 0,
+            "transit_stop_types_used": [
+              "tram"
+            ],
+            "origin_boarding_stop_types_used": [
+              "tram"
+            ],
+            "uses_tram_or_train_from_origin": true,
+            "errors": []
+          }
+        }
+      },
+      {
+        "origin": {
+          "label": "liverpool_centre",
+          "class": "dense_city_centre",
+          "lat": 53.4084,
+          "lon": -2.9916
+        },
+        "diverse": {
+          "count": 6,
+          "type_distribution": {
+            "bus": 4,
+            "train": 2
+          },
+          "distinct_types": 2,
+          "mean_pairwise_spread_m": 261.1,
+          "stop_names": [
+            "Bixteth Street, ",
+            "Old Hall Street, ",
+            "North John Street, ",
+            "Moorfields",
+            "Fenwick Street, ",
+            "Liverpool James Street"
+          ]
+        },
+        "naive": {
+          "count": 8,
+          "type_distribution": {
+            "bus": 6,
+            "train": 2
+          },
+          "distinct_types": 2,
+          "mean_pairwise_spread_m": 141.5,
+          "stop_names": [
+            "Bixteth Street, ",
+            "Old Hall Street, ",
+            "Moorfields Station, ",
+            "Moorfields, ",
+            "North John Street, ",
+            "Moorfields",
+            "Moorfields",
+            "Moorefields, "
+          ]
+        },
+        "route_probe": {
+          "destination": {
+            "lat": 53.371,
+            "lon": -2.947,
+            "label": "Aigburth"
+          },
+          "diverse": {
+            "routes_found": 1,
+            "transit_routes_found": 1,
+            "fallback_routes_found": 0,
+            "transit_stop_types_used": [
+              "bus",
+              "train"
+            ],
+            "origin_boarding_stop_types_used": [
+              "train"
+            ],
+            "uses_tram_or_train_from_origin": true,
+            "errors": []
+          },
+          "naive": {
+            "routes_found": 1,
+            "transit_routes_found": 1,
+            "fallback_routes_found": 0,
+            "transit_stop_types_used": [
+              "bus",
+              "train"
+            ],
+            "origin_boarding_stop_types_used": [
+              "train"
+            ],
+            "uses_tram_or_train_from_origin": true,
+            "errors": []
+          }
+        }
+      },
+      {
+        "origin": {
+          "label": "chester_centre",
+          "class": "small_centre",
+          "lat": 53.1905,
+          "lon": -2.891
+        },
+        "diverse": {
+          "count": 0,
+          "type_distribution": {},
+          "distinct_types": 0,
+          "mean_pairwise_spread_m": null,
+          "stop_names": []
+        },
+        "naive": {
+          "count": 0,
+          "type_distribution": {},
+          "distinct_types": 0,
+          "mean_pairwise_spread_m": null,
+          "stop_names": []
+        },
+        "route_probe": {
+          "destination": {
+            "lat": 53.278,
+            "lon": -2.901,
+            "label": "Ellesmere Port corridor"
+          },
+          "diverse": {
+            "routes_found": 1,
+            "transit_routes_found": 0,
+            "fallback_routes_found": 1,
+            "transit_stop_types_used": [],
+            "origin_boarding_stop_types_used": [],
+            "uses_tram_or_train_from_origin": false,
+            "errors": []
+          },
+          "naive": {
+            "routes_found": 1,
+            "transit_routes_found": 0,
+            "fallback_routes_found": 1,
+            "transit_stop_types_used": [],
+            "origin_boarding_stop_types_used": [],
+            "uses_tram_or_train_from_origin": false,
+            "errors": []
+          }
+        }
+      },
+      {
+        "origin": {
+          "label": "didsbury_suburban",
+          "class": "suburban",
+          "lat": 53.4165,
+          "lon": -2.2311
+        },
+        "diverse": {
+          "count": 5,
+          "type_distribution": {
+            "bus": 4,
+            "tram": 1
+          },
+          "distinct_types": 2,
+          "mean_pairwise_spread_m": 252.9,
+          "stop_names": [
+            "Didsbury Village",
+            "Didsbury Village (Manchester Metrolink)",
+            "School Lane",
+            "Didsbury Library",
+            "Belfield Road"
+          ]
+        },
+        "naive": {
+          "count": 8,
+          "type_distribution": {
+            "bus": 6,
+            "tram": 2
+          },
+          "distinct_types": 2,
+          "mean_pairwise_spread_m": 183.8,
+          "stop_names": [
+            "Didsbury Village",
+            "Didsbury Village",
+            "Grange Lane",
+            "Didsbury Village (Manchester Metrolink)",
+            "Didsbury Village (Manchester Metrolink)",
+            "School Lane",
+            "Grange Lane",
+            "School Lane"
+          ]
+        },
+        "route_probe": {
+          "destination": {
+            "lat": 53.4808,
+            "lon": -2.2426,
+            "label": "Manchester Piccadilly"
+          },
+          "diverse": {
+            "routes_found": 1,
+            "transit_routes_found": 1,
+            "fallback_routes_found": 0,
+            "transit_stop_types_used": [
+              "tram"
+            ],
+            "origin_boarding_stop_types_used": [
+              "tram"
+            ],
+            "uses_tram_or_train_from_origin": true,
+            "errors": []
+          },
+          "naive": {
+            "routes_found": 1,
+            "transit_routes_found": 1,
+            "fallback_routes_found": 0,
+            "transit_stop_types_used": [
+              "tram"
+            ],
+            "origin_boarding_stop_types_used": [
+              "tram"
+            ],
+            "uses_tram_or_train_from_origin": true,
+            "errors": []
+          }
+        }
+      },
+      {
+        "origin": {
+          "label": "wavertree_suburban",
+          "class": "suburban",
+          "lat": 53.405,
+          "lon": -2.931
+        },
+        "diverse": {
+          "count": 5,
+          "type_distribution": {
+            "bus": 4,
+            "train": 1
+          },
+          "distinct_types": 2,
+          "mean_pairwise_spread_m": 712.5,
+          "stop_names": [
+            "Kempton Road, ",
+            "Cecil Street, ",
+            "Wavertree Station, ",
+            "Wavertree Technology Park",
+            "Milton Road, "
+          ]
+        },
+        "naive": {
+          "count": 8,
+          "type_distribution": {
+            "bus": 7,
+            "train": 1
+          },
+          "distinct_types": 2,
+          "mean_pairwise_spread_m": 613.8,
+          "stop_names": [
+            "Kempton Road, ",
+            "Picton Crescent, ",
+            "Cecil Street, ",
+            "Salisbury Road, ",
+            "Wavertree Station, ",
+            "Wavertree Station, ",
+            "Wavertree Technology Park",
+            "Milton Road, "
+          ]
+        },
+        "route_probe": {
+          "destination": {
+            "lat": 53.4084,
+            "lon": -2.9916,
+            "label": "Liverpool centre"
+          },
+          "diverse": {
+            "routes_found": 1,
+            "transit_routes_found": 1,
+            "fallback_routes_found": 0,
+            "transit_stop_types_used": [
+              "bus",
+              "train"
+            ],
+            "origin_boarding_stop_types_used": [
+              "bus"
+            ],
+            "uses_tram_or_train_from_origin": false,
+            "errors": []
+          },
+          "naive": {
+            "routes_found": 1,
+            "transit_routes_found": 1,
+            "fallback_routes_found": 0,
+            "transit_stop_types_used": [
+              "bus",
+              "train"
+            ],
+            "origin_boarding_stop_types_used": [
+              "bus"
+            ],
+            "uses_tram_or_train_from_origin": false,
+            "errors": []
+          }
+        }
+      },
+      {
+        "origin": {
+          "label": "wilmslow_suburban",
+          "class": "suburban",
+          "lat": 53.329,
+          "lon": -2.231
+        },
+        "diverse": {
+          "count": 6,
+          "type_distribution": {
+            "bus": 4,
+            "train": 2
+          },
+          "distinct_types": 2,
+          "mean_pairwise_spread_m": 438.4,
+          "stop_names": [
+            "Mill Road",
+            "Mill Street",
+            "Bank Square",
+            "Alderley Road",
+            "Railway Station",
+            "Fire Station"
+          ]
+        },
+        "naive": {
+          "count": 8,
+          "type_distribution": {
+            "bus": 7,
+            "train": 1
+          },
+          "distinct_types": 2,
+          "mean_pairwise_spread_m": 320.9,
+          "stop_names": [
+            "Mill Road",
+            "Mill Street",
+            "Bank Square",
+            "Bollin Valley Link",
+            "Bank Square",
+            "Alderley Road",
+            "Railway Station",
+            "Alderley Road"
+          ]
+        },
+        "route_probe": {
+          "destination": {
+            "lat": 53.4808,
+            "lon": -2.2426,
+            "label": "Manchester Piccadilly"
+          },
+          "diverse": {
+            "routes_found": 1,
+            "transit_routes_found": 1,
+            "fallback_routes_found": 0,
+            "transit_stop_types_used": [
+              "train"
+            ],
+            "origin_boarding_stop_types_used": [
+              "train"
+            ],
+            "uses_tram_or_train_from_origin": true,
+            "errors": []
+          },
+          "naive": {
+            "routes_found": 1,
+            "transit_routes_found": 1,
+            "fallback_routes_found": 0,
+            "transit_stop_types_used": [
+              "train"
+            ],
+            "origin_boarding_stop_types_used": [
+              "train"
+            ],
+            "uses_tram_or_train_from_origin": true,
+            "errors": []
+          }
+        }
+      },
+      {
+        "origin": {
+          "label": "worsley_sparse",
+          "class": "sparse",
+          "lat": 53.5029,
+          "lon": -2.3884
+        },
+        "diverse": {
+          "count": 4,
+          "type_distribution": {
+            "bus": 4
+          },
+          "distinct_types": 1,
+          "mean_pairwise_spread_m": 517.6,
+          "stop_names": [
+            "Walkden Road",
+            "M60",
+            "The Coppice",
+            "Worsley Court House"
+          ]
+        },
+        "naive": {
+          "count": 8,
+          "type_distribution": {
+            "bus": 8
+          },
+          "distinct_types": 1,
+          "mean_pairwise_spread_m": 461.3,
+          "stop_names": [
+            "Walkden Road",
+            "Walkden Road",
+            "M60",
+            "M60",
+            "The Coppice",
+            "The Coppice",
+            "Worsley Court House",
+            "Worsley Court House"
+          ]
+        },
+        "route_probe": {
+          "destination": {
+            "lat": 53.4808,
+            "lon": -2.2426,
+            "label": "Manchester Piccadilly"
+          },
+          "diverse": {
+            "routes_found": 1,
+            "transit_routes_found": 1,
+            "fallback_routes_found": 0,
+            "transit_stop_types_used": [
+              "bus",
+              "train",
+              "tram"
+            ],
+            "origin_boarding_stop_types_used": [
+              "bus"
+            ],
+            "uses_tram_or_train_from_origin": false,
+            "errors": []
+          },
+          "naive": {
+            "routes_found": 1,
+            "transit_routes_found": 1,
+            "fallback_routes_found": 0,
+            "transit_stop_types_used": [
+              "bus",
+              "train",
+              "tram"
+            ],
+            "origin_boarding_stop_types_used": [
+              "bus"
+            ],
+            "uses_tram_or_train_from_origin": false,
+            "errors": []
+          }
+        }
+      },
+      {
+        "origin": {
+          "label": "tarporley_sparse",
+          "class": "sparse",
+          "lat": 53.168,
+          "lon": -2.66
+        },
+        "diverse": {
+          "count": 0,
+          "type_distribution": {},
+          "distinct_types": 0,
+          "mean_pairwise_spread_m": null,
+          "stop_names": []
+        },
+        "naive": {
+          "count": 0,
+          "type_distribution": {},
+          "distinct_types": 0,
+          "mean_pairwise_spread_m": null,
+          "stop_names": []
+        },
+        "route_probe": {
+          "destination": {
+            "lat": 53.1905,
+            "lon": -2.891,
+            "label": "Chester centre"
+          },
+          "diverse": {
+            "routes_found": 1,
+            "transit_routes_found": 0,
+            "fallback_routes_found": 1,
+            "transit_stop_types_used": [],
+            "origin_boarding_stop_types_used": [],
+            "uses_tram_or_train_from_origin": false,
+            "errors": []
+          },
+          "naive": {
+            "routes_found": 1,
+            "transit_routes_found": 0,
+            "fallback_routes_found": 1,
+            "transit_stop_types_used": [],
+            "origin_boarding_stop_types_used": [],
+            "uses_tram_or_train_from_origin": false,
+            "errors": []
+          }
+        }
+      },
+      {
+        "origin": {
+          "label": "crosby_sparse",
+          "class": "sparse",
+          "lat": 53.477,
+          "lon": -3.033
+        },
+        "diverse": {
+          "count": 5,
+          "type_distribution": {
+            "bus": 4,
+            "train": 1
+          },
+          "distinct_types": 2,
+          "mean_pairwise_spread_m": 524.0,
+          "stop_names": [
+            "Blucher Street, ",
+            "Courtenay Road, ",
+            "Duke Street, ",
+            "Brooke Road West, ",
+            "Waterloo (Merseyside)"
+          ]
+        },
+        "naive": {
+          "count": 8,
+          "type_distribution": {
+            "bus": 8
+          },
+          "distinct_types": 1,
+          "mean_pairwise_spread_m": 431.5,
+          "stop_names": [
+            "Blucher Street, ",
+            "Wellington Street, ",
+            "Courtenay Road, ",
+            "Sandheys Avenue, ",
+            "Duke Street, ",
+            "Brooke Road West, ",
+            "South Road, ",
+            "Brooke Road West, "
+          ]
+        },
+        "route_probe": {
+          "destination": {
+            "lat": 53.4084,
+            "lon": -2.9916,
+            "label": "Liverpool centre"
+          },
+          "diverse": {
+            "routes_found": 1,
+            "transit_routes_found": 1,
+            "fallback_routes_found": 0,
+            "transit_stop_types_used": [
+              "train"
+            ],
+            "origin_boarding_stop_types_used": [
+              "train"
+            ],
+            "uses_tram_or_train_from_origin": true,
+            "errors": []
+          },
+          "naive": {
+            "routes_found": 1,
+            "transit_routes_found": 1,
+            "fallback_routes_found": 0,
+            "transit_stop_types_used": [
+              "train"
+            ],
+            "origin_boarding_stop_types_used": [
+              "train"
+            ],
+            "uses_tram_or_train_from_origin": true,
+            "errors": []
+          }
+        }
+      }
+    ]
+  },
+  "experiment_5d_reachability": {
+    "time_budgets_min": [
+      30,
+      45,
+      60
+    ],
+    "by_budget": {
+      "30min": {
+        "origins": 9,
+        "mean_walk_max_m": 2429.0,
+        "mean_multimodal_max_m": 3461.0,
+        "mean_extension_ratio": 1.43,
+        "median_extension_ratio": 1.5,
+        "mean_transit_time_fraction": 0.401
+      },
+      "45min": {
+        "origins": 9,
+        "mean_walk_max_m": 3655.0,
+        "mean_multimodal_max_m": 6203.0,
+        "mean_extension_ratio": 1.7,
+        "median_extension_ratio": 1.51,
+        "mean_transit_time_fraction": 0.381
+      },
+      "60min": {
+        "origins": 9,
+        "mean_walk_max_m": 4822.0,
+        "mean_multimodal_max_m": 8061.0,
+        "mean_extension_ratio": 1.67,
+        "median_extension_ratio": 1.66,
+        "mean_transit_time_fraction": 0.346
+      }
+    },
+    "cases": [
+      {
+        "origin": {
+          "label": "mcr_piccadilly",
+          "class": "dense_city_centre",
+          "lat": 53.4808,
+          "lon": -2.2426
+        },
+        "time_budget_min": 30,
+        "walk_only": {
+          "routes_returned": 2,
+          "max_geodesic_m": 2400.1
+        },
+        "multimodal": {
+          "total_routes": 7,
+          "transit_routes": 5,
+          "max_geodesic_m": 3098.6,
+          "transit_only_max_geodesic_m": 3098.6,
+          "transit_time_fraction": 0.453
+        },
+        "extension_ratio": 1.29
+      },
+      {
+        "origin": {
+          "label": "mcr_piccadilly",
+          "class": "dense_city_centre",
+          "lat": 53.4808,
+          "lon": -2.2426
+        },
+        "time_budget_min": 45,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 3648.2
+        },
+        "multimodal": {
+          "total_routes": 8,
+          "transit_routes": 5,
+          "max_geodesic_m": 5503.7,
+          "transit_only_max_geodesic_m": 5503.7,
+          "transit_time_fraction": 0.36
+        },
+        "extension_ratio": 1.51
+      },
+      {
+        "origin": {
+          "label": "mcr_piccadilly",
+          "class": "dense_city_centre",
+          "lat": 53.4808,
+          "lon": -2.2426
+        },
+        "time_budget_min": 60,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 4803.6
+        },
+        "multimodal": {
+          "total_routes": 8,
+          "transit_routes": 5,
+          "max_geodesic_m": 7979.7,
+          "transit_only_max_geodesic_m": 7979.7,
+          "transit_time_fraction": 0.37
+        },
+        "extension_ratio": 1.66
+      },
+      {
+        "origin": {
+          "label": "liverpool_centre",
+          "class": "dense_city_centre",
+          "lat": 53.4084,
+          "lon": -2.9916
+        },
+        "time_budget_min": 30,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 2413.2
+        },
+        "multimodal": {
+          "total_routes": 8,
+          "transit_routes": 5,
+          "max_geodesic_m": 4392.7,
+          "transit_only_max_geodesic_m": 4392.7,
+          "transit_time_fraction": 0.387
+        },
+        "extension_ratio": 1.82
+      },
+      {
+        "origin": {
+          "label": "liverpool_centre",
+          "class": "dense_city_centre",
+          "lat": 53.4084,
+          "lon": -2.9916
+        },
+        "time_budget_min": 45,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 3631.9
+        },
+        "multimodal": {
+          "total_routes": 8,
+          "transit_routes": 5,
+          "max_geodesic_m": 9629.4,
+          "transit_only_max_geodesic_m": 9629.4,
+          "transit_time_fraction": 0.427
+        },
+        "extension_ratio": 2.65
+      },
+      {
+        "origin": {
+          "label": "liverpool_centre",
+          "class": "dense_city_centre",
+          "lat": 53.4084,
+          "lon": -2.9916
+        },
+        "time_budget_min": 60,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 4793.7
+        },
+        "multimodal": {
+          "total_routes": 8,
+          "transit_routes": 5,
+          "max_geodesic_m": 15390.4,
+          "transit_only_max_geodesic_m": 15390.4,
+          "transit_time_fraction": 0.384
+        },
+        "extension_ratio": 3.21
+      },
+      {
+        "origin": {
+          "label": "chester_centre",
+          "class": "small_centre",
+          "lat": 53.1905,
+          "lon": -2.891
+        },
+        "time_budget_min": 30,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 2409.8
+        },
+        "multimodal": {
+          "total_routes": 3,
+          "transit_routes": 0,
+          "max_geodesic_m": 2409.8,
+          "transit_only_max_geodesic_m": 0.0,
+          "transit_time_fraction": null
+        },
+        "extension_ratio": 1.0
+      },
+      {
+        "origin": {
+          "label": "chester_centre",
+          "class": "small_centre",
+          "lat": 53.1905,
+          "lon": -2.891
+        },
+        "time_budget_min": 45,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 3616.7
+        },
+        "multimodal": {
+          "total_routes": 3,
+          "transit_routes": 0,
+          "max_geodesic_m": 3616.7,
+          "transit_only_max_geodesic_m": 0.0,
+          "transit_time_fraction": null
+        },
+        "extension_ratio": 1.0
+      },
+      {
+        "origin": {
+          "label": "chester_centre",
+          "class": "small_centre",
+          "lat": 53.1905,
+          "lon": -2.891
+        },
+        "time_budget_min": 60,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 4809.6
+        },
+        "multimodal": {
+          "total_routes": 3,
+          "transit_routes": 0,
+          "max_geodesic_m": 4809.6,
+          "transit_only_max_geodesic_m": 0.0,
+          "transit_time_fraction": null
+        },
+        "extension_ratio": 1.0
+      },
+      {
+        "origin": {
+          "label": "didsbury_suburban",
+          "class": "suburban",
+          "lat": 53.4165,
+          "lon": -2.2311
+        },
+        "time_budget_min": 30,
+        "walk_only": {
+          "routes_returned": 1,
+          "max_geodesic_m": 2372.2
+        },
+        "multimodal": {
+          "total_routes": 6,
+          "transit_routes": 5,
+          "max_geodesic_m": 3691.8,
+          "transit_only_max_geodesic_m": 3691.8,
+          "transit_time_fraction": 0.46
+        },
+        "extension_ratio": 1.56
+      },
+      {
+        "origin": {
+          "label": "didsbury_suburban",
+          "class": "suburban",
+          "lat": 53.4165,
+          "lon": -2.2311
+        },
+        "time_budget_min": 45,
+        "walk_only": {
+          "routes_returned": 2,
+          "max_geodesic_m": 3613.7
+        },
+        "multimodal": {
+          "total_routes": 7,
+          "transit_routes": 5,
+          "max_geodesic_m": 5056.2,
+          "transit_only_max_geodesic_m": 5056.2,
+          "transit_time_fraction": 0.411
+        },
+        "extension_ratio": 1.4
+      },
+      {
+        "origin": {
+          "label": "didsbury_suburban",
+          "class": "suburban",
+          "lat": 53.4165,
+          "lon": -2.2311
+        },
+        "time_budget_min": 60,
+        "walk_only": {
+          "routes_returned": 2,
+          "max_geodesic_m": 4786.9
+        },
+        "multimodal": {
+          "total_routes": 7,
+          "transit_routes": 5,
+          "max_geodesic_m": 7067.1,
+          "transit_only_max_geodesic_m": 7067.1,
+          "transit_time_fraction": 0.378
+        },
+        "extension_ratio": 1.48
+      },
+      {
+        "origin": {
+          "label": "wavertree_suburban",
+          "class": "suburban",
+          "lat": 53.405,
+          "lon": -2.931
+        },
+        "time_budget_min": 30,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 2414.1
+        },
+        "multimodal": {
+          "total_routes": 8,
+          "transit_routes": 5,
+          "max_geodesic_m": 4195.8,
+          "transit_only_max_geodesic_m": 4195.8,
+          "transit_time_fraction": 0.44
+        },
+        "extension_ratio": 1.74
+      },
+      {
+        "origin": {
+          "label": "wavertree_suburban",
+          "class": "suburban",
+          "lat": 53.405,
+          "lon": -2.931
+        },
+        "time_budget_min": 45,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 3653.5
+        },
+        "multimodal": {
+          "total_routes": 8,
+          "transit_routes": 5,
+          "max_geodesic_m": 7248.7,
+          "transit_only_max_geodesic_m": 7248.7,
+          "transit_time_fraction": 0.409
+        },
+        "extension_ratio": 1.98
+      },
+      {
+        "origin": {
+          "label": "wavertree_suburban",
+          "class": "suburban",
+          "lat": 53.405,
+          "lon": -2.931
+        },
+        "time_budget_min": 60,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 4898.2
+        },
+        "multimodal": {
+          "total_routes": 8,
+          "transit_routes": 5,
+          "max_geodesic_m": 8348.9,
+          "transit_only_max_geodesic_m": 8348.9,
+          "transit_time_fraction": 0.37
+        },
+        "extension_ratio": 1.7
+      },
+      {
+        "origin": {
+          "label": "wilmslow_suburban",
+          "class": "suburban",
+          "lat": 53.329,
+          "lon": -2.231
+        },
+        "time_budget_min": 30,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 2431.6
+        },
+        "multimodal": {
+          "total_routes": 8,
+          "transit_routes": 5,
+          "max_geodesic_m": 4694.5,
+          "transit_only_max_geodesic_m": 4694.5,
+          "transit_time_fraction": 0.433
+        },
+        "extension_ratio": 1.93
+      },
+      {
+        "origin": {
+          "label": "wilmslow_suburban",
+          "class": "suburban",
+          "lat": 53.329,
+          "lon": -2.231
+        },
+        "time_budget_min": 45,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 3648.1
+        },
+        "multimodal": {
+          "total_routes": 8,
+          "transit_routes": 5,
+          "max_geodesic_m": 8756.6,
+          "transit_only_max_geodesic_m": 8756.6,
+          "transit_time_fraction": 0.438
+        },
+        "extension_ratio": 2.4
+      },
+      {
+        "origin": {
+          "label": "wilmslow_suburban",
+          "class": "suburban",
+          "lat": 53.329,
+          "lon": -2.231
+        },
+        "time_budget_min": 60,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 4805.7
+        },
+        "multimodal": {
+          "total_routes": 8,
+          "transit_routes": 5,
+          "max_geodesic_m": 8756.6,
+          "transit_only_max_geodesic_m": 8756.6,
+          "transit_time_fraction": 0.403
+        },
+        "extension_ratio": 1.82
+      },
+      {
+        "origin": {
+          "label": "worsley_sparse",
+          "class": "sparse",
+          "lat": 53.5029,
+          "lon": -2.3884
+        },
+        "time_budget_min": 30,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 2476.9
+        },
+        "multimodal": {
+          "total_routes": 8,
+          "transit_routes": 5,
+          "max_geodesic_m": 3719.8,
+          "transit_only_max_geodesic_m": 3719.8,
+          "transit_time_fraction": 0.367
+        },
+        "extension_ratio": 1.5
+      },
+      {
+        "origin": {
+          "label": "worsley_sparse",
+          "class": "sparse",
+          "lat": 53.5029,
+          "lon": -2.3884
+        },
+        "time_budget_min": 45,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 3688.3
+        },
+        "multimodal": {
+          "total_routes": 8,
+          "transit_routes": 5,
+          "max_geodesic_m": 8622.1,
+          "transit_only_max_geodesic_m": 8622.1,
+          "transit_time_fraction": 0.444
+        },
+        "extension_ratio": 2.34
+      },
+      {
+        "origin": {
+          "label": "worsley_sparse",
+          "class": "sparse",
+          "lat": 53.5029,
+          "lon": -2.3884
+        },
+        "time_budget_min": 60,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 4878.7
+        },
+        "multimodal": {
+          "total_routes": 8,
+          "transit_routes": 5,
+          "max_geodesic_m": 10581.2,
+          "transit_only_max_geodesic_m": 10581.2,
+          "transit_time_fraction": 0.363
+        },
+        "extension_ratio": 2.17
+      },
+      {
+        "origin": {
+          "label": "tarporley_sparse",
+          "class": "sparse",
+          "lat": 53.168,
+          "lon": -2.66
+        },
+        "time_budget_min": 30,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 2565.4
+        },
+        "multimodal": {
+          "total_routes": 3,
+          "transit_routes": 0,
+          "max_geodesic_m": 2565.4,
+          "transit_only_max_geodesic_m": 0.0,
+          "transit_time_fraction": null
+        },
+        "extension_ratio": 1.0
+      },
+      {
+        "origin": {
+          "label": "tarporley_sparse",
+          "class": "sparse",
+          "lat": 53.168,
+          "lon": -2.66
+        },
+        "time_budget_min": 45,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 3787.2
+        },
+        "multimodal": {
+          "total_routes": 3,
+          "transit_routes": 0,
+          "max_geodesic_m": 3787.2,
+          "transit_only_max_geodesic_m": 0.0,
+          "transit_time_fraction": null
+        },
+        "extension_ratio": 1.0
+      },
+      {
+        "origin": {
+          "label": "tarporley_sparse",
+          "class": "sparse",
+          "lat": 53.168,
+          "lon": -2.66
+        },
+        "time_budget_min": 60,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 4806.4
+        },
+        "multimodal": {
+          "total_routes": 3,
+          "transit_routes": 0,
+          "max_geodesic_m": 4806.4,
+          "transit_only_max_geodesic_m": 0.0,
+          "transit_time_fraction": null
+        },
+        "extension_ratio": 1.0
+      },
+      {
+        "origin": {
+          "label": "crosby_sparse",
+          "class": "sparse",
+          "lat": 53.477,
+          "lon": -3.033
+        },
+        "time_budget_min": 30,
+        "walk_only": {
+          "routes_returned": 2,
+          "max_geodesic_m": 2381.5
+        },
+        "multimodal": {
+          "total_routes": 3,
+          "transit_routes": 1,
+          "max_geodesic_m": 2381.5,
+          "transit_only_max_geodesic_m": 1752.4,
+          "transit_time_fraction": 0.267
+        },
+        "extension_ratio": 1.0
+      },
+      {
+        "origin": {
+          "label": "crosby_sparse",
+          "class": "sparse",
+          "lat": 53.477,
+          "lon": -3.033
+        },
+        "time_budget_min": 45,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 3610.5
+        },
+        "multimodal": {
+          "total_routes": 4,
+          "transit_routes": 1,
+          "max_geodesic_m": 3610.5,
+          "transit_only_max_geodesic_m": 1752.4,
+          "transit_time_fraction": 0.178
+        },
+        "extension_ratio": 1.0
+      },
+      {
+        "origin": {
+          "label": "crosby_sparse",
+          "class": "sparse",
+          "lat": 53.477,
+          "lon": -3.033
+        },
+        "time_budget_min": 60,
+        "walk_only": {
+          "routes_returned": 3,
+          "max_geodesic_m": 4812.7
+        },
+        "multimodal": {
+          "total_routes": 4,
+          "transit_routes": 1,
+          "max_geodesic_m": 4812.7,
+          "transit_only_max_geodesic_m": 3464.7,
+          "transit_time_fraction": 0.151
+        },
+        "extension_ratio": 1.0
+      }
+    ]
+  }
+}

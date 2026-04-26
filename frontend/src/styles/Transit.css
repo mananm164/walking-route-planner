@@ -1,0 +1,433 @@
+/**
+ * Transit Styles
+ * Styles for transit layer, controls, and departure panel
+ */
+
+
+
+.transit-marker {
+  border: none;
+  background: transparent;
+}
+
+.transit-marker-inner {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.transit-marker-inner:hover {
+  transform: scale(1.2);
+}
+
+.transit-icon {
+  font-size: 16px;
+}
+
+/* Transit Popup */
+.transit-popup {
+  min-width: 200px;
+}
+
+.transit-popup-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.transit-popup-icon {
+  font-size: 24px;
+}
+
+.transit-popup-name {
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+}
+
+.transit-popup-type {
+  font-size: 11px;
+  color: #666;
+  font-weight: 500;
+}
+
+.transit-popup-button {
+  width: 100%;
+  padding: 8px 16px;
+  background-color: #0066CC;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.transit-popup-button:hover {
+  background-color: #0052A3;
+}
+
+/* ========================================
+   Transit Controls
+   ======================================== */
+
+.transit-controls {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.transit-control-section {
+  margin-bottom: 12px;
+}
+
+.transit-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.transit-toggle input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.transit-toggle-label {
+  user-select: none;
+}
+
+.transit-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 12px;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+}
+
+.transit-filters-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.transit-filter-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background-color: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 14px;
+  user-select: none;
+}
+
+.transit-filter-button:hover {
+  border-color: #0066CC;
+  background-color: #f0f7ff;
+}
+
+.transit-filter-button input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.transit-filter-button input[type="checkbox"]:checked + .filter-icon,
+.transit-filter-button input[type="checkbox"]:checked ~ .filter-label {
+  opacity: 1;
+}
+
+.transit-filter-button input[type="checkbox"]:not(:checked) + .filter-icon,
+.transit-filter-button input[type="checkbox"]:not(:checked) ~ .filter-label {
+  opacity: 0.4;
+}
+
+.filter-icon {
+  font-size: 18px;
+}
+
+.filter-label {
+  font-weight: 500;
+}
+
+/* Type-specific colors */
+.bus-filter:hover {
+  border-color: #0066CC;
+}
+
+.tram-filter:hover {
+  border-color: #00A651;
+}
+
+.train-filter:hover {
+  border-color: #DC143C;
+}
+
+/* ========================================
+   Next Departures Panel
+   ======================================== */
+
+.next-departures-panel {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  max-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.departures-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e0e0e0;
+  background-color: #f8f9fa;
+}
+
+.departures-header-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.departures-icon {
+  font-size: 32px;
+}
+
+.departures-stop-name {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  color: #333;
+}
+
+.departures-stop-type {
+  font-size: 12px;
+  color: #666;
+  margin: 4px 0 0 0;
+  font-weight: 500;
+}
+
+.departures-close {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #666;
+  cursor: pointer;
+  padding: 4px 8px;
+  line-height: 1;
+  transition: color 0.2s;
+}
+
+.departures-close:hover {
+  color: #333;
+}
+
+.departures-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 20px;
+}
+
+.departures-loading,
+.departures-error,
+.departures-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+  color: #666;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #0066CC;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 16px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.departures-error button,
+.departures-footer .refresh-button {
+  margin-top: 12px;
+  padding: 8px 16px;
+  background-color: #0066CC;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.departures-error button:hover,
+.departures-footer .refresh-button:hover {
+  background-color: #0052A3;
+}
+
+.departures-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.departure-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.departure-item:hover {
+  background-color: #f0f0f0;
+}
+
+.departure-route {
+  min-width: 50px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 14px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.departure-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.departure-headsign {
+  font-weight: 500;
+  font-size: 14px;
+  color: #333;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.departure-time {
+  font-size: 16px;
+  font-weight: 600;
+  color: #0066CC;
+  margin-top: 4px;
+}
+
+.departures-footer {
+  padding: 12px 20px;
+  border-top: 1px solid #e0e0e0;
+  background-color: #f8f9fa;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #666;
+}
+
+.refresh-button {
+  margin-top: 0 !important;
+  padding: 6px 12px !important;
+  font-size: 12px !important;
+}
+
+.refresh-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ========================================
+   Loading/Error States
+   ======================================== */
+
+.transit-loading,
+.transit-error {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  background: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  font-size: 14px;
+}
+
+.transit-loading {
+  background-color: #E6F0FF;
+  color: #0066CC;
+}
+
+.transit-error {
+  background-color: #FFE6E6;
+  color: #DC143C;
+}
+
+/* ========================================
+   Responsive Styles
+   ======================================== */
+
+@media (min-width: 768px) {
+  .next-departures-panel {
+    left: auto;
+    right: 20px;
+    bottom: 20px;
+    width: 400px;
+    max-height: 600px;
+    border-radius: 12px;
+  }
+  
+  @keyframes slideUp {
+    from {
+      transform: translateX(100%);
+    }
+    to {
+      transform: translateX(0);
+    }
+  }
+}

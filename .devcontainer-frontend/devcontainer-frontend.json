@@ -1,0 +1,25 @@
+{
+  "name": "Route App (Frontend)",
+  "dockerComposeFile": ["../docker-compose.dev.yml"],
+  "service": "frontend",                  
+  "workspaceFolder": "/app",
+  "shutdownAction": "none",               
+  "overrideCommand": false,
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "ms-vscode.vscode-typescript-next",
+        "bradlc.vscode-tailwindcss"
+      ],
+      "settings": {
+        "editor.formatOnSave": true,
+        "prettier.requireConfig": false
+      }
+    }
+  },
+
+  "remoteUser": "root"
+}
